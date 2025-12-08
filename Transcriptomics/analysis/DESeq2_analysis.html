@@ -7,7 +7,7 @@
 
         <meta name="author" content="Cedric K. Brinkmann brinkmac@students.uni-marburg.de" />
     
-        <meta name="date" content="2025-12-07" />
+        <meta name="date" content="2025-12-08" />
     
     <title>TKS RNAseq - Quality Control</title>
 
@@ -910,7 +910,7 @@ margin-left: 0 !important;
 
       <!-- html_clean authors -->
          <h4 class="author"><em>Cedric K. Brinkmann <a href="mailto:brinkmac@students.uni-marburg.de" class="email">brinkmac@students.uni-marburg.de</a></em></h4>
-            <h4 class="date"><em>2025-12-07</em></h4>
+            <h4 class="date"><em>2025-12-08</em></h4>
       
       
    
@@ -1075,18 +1075,27 @@ margin-left: 0 !important;
 </div>
 <div id="export-data" class="section level1">
 <h1>Export Data</h1>
-<div class="sourceCode" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" tabindex="-1"></a><span class="co"># Calculate summary stats</span></span>
+<div class="sourceCode" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" tabindex="-1"></a><span class="co"># Calculate summary stats using variance stabilizing transformation</span></span>
 <span id="cb15-2"><a href="#cb15-2" tabindex="-1"></a>vsd_means <span class="ot">&lt;-</span> <span class="fu">rowMeans2</span>(vsd_mat)</span>
 <span id="cb15-3"><a href="#cb15-3" tabindex="-1"></a>vsd_sds <span class="ot">&lt;-</span> <span class="fu">rowSds</span>(vsd_mat)</span>
 <span id="cb15-4"><a href="#cb15-4" tabindex="-1"></a></span>
-<span id="cb15-5"><a href="#cb15-5" tabindex="-1"></a><span class="co"># Create output directory if it doesn&#39;t exist</span></span>
-<span id="cb15-6"><a href="#cb15-6" tabindex="-1"></a><span class="cf">if</span>(<span class="sc">!</span><span class="fu">dir.exists</span>(<span class="st">&quot;../processed_data&quot;</span>)) <span class="fu">dir.create</span>(<span class="st">&quot;../processed_data&quot;</span>)</span>
-<span id="cb15-7"><a href="#cb15-7" tabindex="-1"></a></span>
-<span id="cb15-8"><a href="#cb15-8" tabindex="-1"></a><span class="fu">write.csv</span>(umap_plot_df, <span class="st">&quot;../processed_data/umap.csv&quot;</span>)</span>
-<span id="cb15-9"><a href="#cb15-9" tabindex="-1"></a><span class="fu">write.csv</span>(pcaData, <span class="st">&quot;../processed_data/pca.csv&quot;</span>)</span>
-<span id="cb15-10"><a href="#cb15-10" tabindex="-1"></a><span class="fu">write.csv</span>(counts, <span class="st">&quot;../processed_data/counts.csv&quot;</span>)</span>
-<span id="cb15-11"><a href="#cb15-11" tabindex="-1"></a><span class="fu">write.csv</span>(vsd_means, <span class="st">&quot;../processed_data/vst_means.csv&quot;</span>)</span>
-<span id="cb15-12"><a href="#cb15-12" tabindex="-1"></a><span class="fu">write.csv</span>(vsd_sds, <span class="st">&quot;../processed_data/vst_std.csv&quot;</span>)</span></code></pre></div>
+<span id="cb15-5"><a href="#cb15-5" tabindex="-1"></a><span class="co"># Calculate summary stats using regularized logarithm</span></span>
+<span id="cb15-6"><a href="#cb15-6" tabindex="-1"></a>rld <span class="ot">&lt;-</span> <span class="fu">rlog</span>(dds, <span class="at">blind =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb15-7"><a href="#cb15-7" tabindex="-1"></a>rld_mat <span class="ot">&lt;-</span> <span class="fu">assay</span>(rld)</span>
+<span id="cb15-8"><a href="#cb15-8" tabindex="-1"></a>rlog_sds <span class="ot">&lt;-</span> <span class="fu">rowSds</span>(rld_mat)</span>
+<span id="cb15-9"><a href="#cb15-9" tabindex="-1"></a>rlog_means <span class="ot">&lt;-</span> <span class="fu">rowMeans2</span>(rld_mat)</span>
+<span id="cb15-10"><a href="#cb15-10" tabindex="-1"></a></span>
+<span id="cb15-11"><a href="#cb15-11" tabindex="-1"></a><span class="co"># Create output directory if it doesn&#39;t exist</span></span>
+<span id="cb15-12"><a href="#cb15-12" tabindex="-1"></a><span class="cf">if</span>(<span class="sc">!</span><span class="fu">dir.exists</span>(<span class="st">&quot;../processed_data&quot;</span>)) <span class="fu">dir.create</span>(<span class="st">&quot;../processed_data&quot;</span>)</span>
+<span id="cb15-13"><a href="#cb15-13" tabindex="-1"></a></span>
+<span id="cb15-14"><a href="#cb15-14" tabindex="-1"></a><span class="fu">write.csv</span>(umap_plot_df, <span class="st">&quot;../processed_data/umap.csv&quot;</span>)</span>
+<span id="cb15-15"><a href="#cb15-15" tabindex="-1"></a><span class="fu">write.csv</span>(pcaData, <span class="st">&quot;../processed_data/pca.csv&quot;</span>)</span>
+<span id="cb15-16"><a href="#cb15-16" tabindex="-1"></a><span class="fu">write.csv</span>(counts, <span class="st">&quot;../processed_data/counts.csv&quot;</span>)</span>
+<span id="cb15-17"><a href="#cb15-17" tabindex="-1"></a></span>
+<span id="cb15-18"><a href="#cb15-18" tabindex="-1"></a><span class="fu">write.csv</span>(vsd_means, <span class="st">&quot;../processed_data/vst_means.csv&quot;</span>)</span>
+<span id="cb15-19"><a href="#cb15-19" tabindex="-1"></a><span class="fu">write.csv</span>(vsd_sds, <span class="st">&quot;../processed_data/vst_std.csv&quot;</span>)</span>
+<span id="cb15-20"><a href="#cb15-20" tabindex="-1"></a><span class="fu">write.csv</span>(rlog_means, <span class="st">&quot;../processed_data/rlog_means.csv&quot;</span>)</span>
+<span id="cb15-21"><a href="#cb15-21" tabindex="-1"></a><span class="fu">write.csv</span>(rlog_sds, <span class="st">&quot;../processed_data/rlog_std.csv&quot;</span>)</span></code></pre></div>
 </div>
 <div id="session-information" class="section level1">
 <h1>Session Information</h1>

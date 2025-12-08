@@ -210,9 +210,15 @@ plotMA(results(dds), ylim = c(-2, 2), main = "MA Plot")
 # Export Data
 
 ```{r export}
-# Calculate summary stats
+# Calculate summary stats using variance stabilizing transformation
 vsd_means <- rowMeans2(vsd_mat)
 vsd_sds <- rowSds(vsd_mat)
+
+# Calculate summary stats using regularized logarithm
+rld <- rlog(dds, blind = FALSE)
+rld_mat <- assay(rld)
+rlog_sds <- rowSds(rld_mat)
+rlog_means <- rowMeans2(rld_mat)
 
 # Create output directory if it doesn't exist
 if(!dir.exists("../processed_data")) dir.create("../processed_data")
@@ -220,10 +226,13 @@ if(!dir.exists("../processed_data")) dir.create("../processed_data")
 write.csv(umap_plot_df, "../processed_data/umap.csv")
 write.csv(pcaData, "../processed_data/pca.csv")
 write.csv(counts, "../processed_data/counts.csv")
+
 write.csv(vsd_means, "../processed_data/vst_means.csv")
 write.csv(vsd_sds, "../processed_data/vst_std.csv")
-```
+write.csv(rlog_means, "../processed_data/rlog_means.csv")
+write.csv(rlog_sds, "../processed_data/rlog_std.csv")
 
+``` 
 
 # Session Information
 
