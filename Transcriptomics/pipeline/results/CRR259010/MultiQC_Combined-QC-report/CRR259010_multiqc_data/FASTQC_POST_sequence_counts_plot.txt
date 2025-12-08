@@ -1,0 +1,3 @@
+Sample	Unique Reads	Duplicate Reads
+CRR259010_1_post	11270201.0	23503635.0
+CRR259010_2_post	11469107.0	23304729.0

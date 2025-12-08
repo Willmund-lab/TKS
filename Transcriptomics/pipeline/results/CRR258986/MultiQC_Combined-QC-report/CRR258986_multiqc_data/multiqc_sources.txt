@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+FastQC - Pre-trimming	all_sections	CRR258986_1_pre	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986_1_pre.fastq.gz_fastqc_data.txt
+FastQC - Pre-trimming	all_sections	CRR258986_2_pre	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986_2_pre.fastq.gz_fastqc_data.txt
+fastp - Adapter Removal	all_sections	CRR258986	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986.fastp.json
+FastQC - Post-trimming	all_sections	CRR258986_1_post	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986_1_post.fastq.gz_fastqc_data.txt
+FastQC - Post-trimming	all_sections	CRR258986_2_post	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986_2_post.fastq.gz_fastqc_data.txt
+Salmon - Quantification	all_sections	CRR258986	/mnt/monod/public/projects/TKS/publication/pipeline/work/86/d4f8c7e6cf89bf0261f629de17cb2d/logs/CRR258986/libParams/flenDist.txt

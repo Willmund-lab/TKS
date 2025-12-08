@@ -1,0 +1,6 @@
+Sample	fastp - Adapter Removal	Salmon - Quantification	falco	fastp	salmon
+Salmon - Quantification		1.10.3			
+falco			1.2.5		
+fastp				1.0.1	
+fastp - Adapter Removal	1.0.1				
+salmon					1.10.3

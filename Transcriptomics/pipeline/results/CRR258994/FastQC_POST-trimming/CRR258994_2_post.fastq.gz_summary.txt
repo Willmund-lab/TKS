@@ -1,0 +1,11 @@
+PASS	Basic Statistics	CRR258994_2_post.fastq.gz
+PASS	Per base sequence quality	CRR258994_2_post.fastq.gz
+FAIL	Per tile sequence quality	CRR258994_2_post.fastq.gz
+PASS	Per sequence quality scores	CRR258994_2_post.fastq.gz
+FAIL	Per base sequence content	CRR258994_2_post.fastq.gz
+PASS	Per sequence GC content	CRR258994_2_post.fastq.gz
+PASS	Per base N content	CRR258994_2_post.fastq.gz
+WARN	Sequence Length Distribution	CRR258994_2_post.fastq.gz
+FAIL	Sequence Duplication Levels	CRR258994_2_post.fastq.gz
+PASS	Overrepresented sequences	CRR258994_2_post.fastq.gz
+PASS	Adapter Content	CRR258994_2_post.fastq.gz

@@ -1,0 +1,3 @@
+Sample	Unique Reads	Duplicate Reads
+CRR258989_1_post	10573152.0	16087812.0
+CRR258989_2_post	10572752.0	16088212.0

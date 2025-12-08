@@ -1,0 +1,22 @@
+{
+    "read_files": "[ CRR258985_trimmed_1.fastq.gz, CRR258985_trimmed_2.fastq.gz]",
+    "expected_format": "IU",
+    "compatible_fragment_ratio": 1.0,
+    "num_compatible_fragments": 20478270,
+    "num_assigned_fragments": 20478270,
+    "num_frags_with_concordant_consistent_mappings": 20007610,
+    "num_frags_with_inconsistent_or_orphan_mappings": 555836,
+    "strand_mapping_bias": 0.49869979472810596,
+    "MSF": 0,
+    "OSF": 0,
+    "ISF": 9977791,
+    "MSR": 0,
+    "OSR": 0,
+    "ISR": 10029819,
+    "SF": 264491,
+    "SR": 291345,
+    "MU": 0,
+    "OU": 0,
+    "IU": 0,
+    "U": 0
+}

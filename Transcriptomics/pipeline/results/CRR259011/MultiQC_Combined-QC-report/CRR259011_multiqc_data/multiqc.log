@@ -1,0 +1,172 @@
+[2025-12-05 19:04:10,292] root                                               [DEBUG  ]  Logging to file: /tmp/tmp722x72l2/multiqc.log
+[2025-12-05 19:04:10,293] multiqc.core.update_config                         [DEBUG  ]  This is MultiQC v1.31
+[2025-12-05 19:04:10,293] multiqc.core.update_config                         [DEBUG  ]  Running Python 3.12.11 (main, Aug 12 2025, 22:46:48) [GCC 14.2.0]
+[2025-12-05 19:04:10,493] multiqc.config                                     [INFO   ]  Loading config settings from: multiqc_config.yaml
+[2025-12-05 19:04:10,493] multiqc.config                                     [DEBUG  ]  New config: {'module_order': [{'fastqc': {'name': 'FastQC - Pre-trimming', 'anchor': 'FASTQC_PRE', 'target': 'FASTQC', 'path_filters': ['./logs/*_pre*_fastqc_data.txt'], 'path_filters_exclude': ['./logs/*_post*_fastqc_data.txt']}}, {'fastp': {'name': 'fastp - Adapter Removal', 'anchor': 'FASTP', 'target': 'FASTP'}}, {'fastqc': {'name': 'FastQC - Post-trimming', 'anchor': 'FASTQC_POST', 'target': 'FASTQC', 'path_filters': ['./logs/*_post*_fastqc_data.txt'], 'path_filters_exclude': ['./logs/*_pre*_fastqc_data.txt']}}, {'salmon': {'name': 'Salmon - Quantification', 'anchor': 'SALMON_QUANT', 'target': 'SALMON_QUANT'}}], 'run_modules': ['fastqc', 'fastp', 'salmon'], 'plots_force_interactive': True, 'show_analysis_time': False, 'show_analysis_paths': False, 'software_versions': {'falco': '1.2.5', 'fastp': '1.0.1', 'salmon': '1.10.3'}}
+[2025-12-05 19:04:10,493] multiqc.config                                     [DEBUG  ]  Added to filename patterns: [{'fastqc/data': {'fn': '*fastqc_data.txt'}}]
+[2025-12-05 19:04:10,496] urllib3.connectionpool                             [DEBUG  ]  Starting new HTTPS connection (1): api.multiqc.info:443
+[2025-12-05 19:04:10,607] urllib3.connectionpool                             [DEBUG  ]  https://api.multiqc.info:443 "GET /version?version_multiqc=1.31&version_python=3.12.11&operating_system=Linux&is_docker=True&is_singularity=False&is_conda=False&is_ci=False&is_notebook=False&ai_summary=False&ai_summary_full=False&ai_provider=seqera HTTP/1.1" 200 178
+[2025-12-05 19:04:10,607] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.32 now available!
+[2025-12-05 19:04:10,608] multiqc.core.version_check                         [DEBUG  ]  Latest MultiQC version is v1.32, released 2025-10-25
+[2025-12-05 19:04:10,609] multiqc.multiqc                                    [DEBUG  ]  Working dir : /mnt/monod/public/projects/TKS/publication/pipeline/work/d4/c6d0e5f68a29631a404c103d058cc5
+[2025-12-05 19:04:10,609] multiqc.multiqc                                    [DEBUG  ]  Template    : default
+[2025-12-05 19:04:10,609] multiqc.multiqc                                    [DEBUG  ]  Command used: /usr/local/bin/multiqc --config multiqc_config.yaml .
+[2025-12-05 19:04:10,609] multiqc.core.file_search                           [INFO   ]  Search path: /mnt/monod/public/projects/TKS/publication/pipeline/work/d4/c6d0e5f68a29631a404c103d058cc5
+[2025-12-05 19:04:10,610] multiqc.core.file_search                           [INFO   ]  Only using modules: fastqc, fastp, fastqc, salmon
+[2025-12-05 19:04:10,610] multiqc.core.file_search                           [DEBUG  ]  Analysing modules: fastqc, fastp, fastqc, salmon
+[2025-12-05 19:04:10,610] multiqc.core.file_search                           [DEBUG  ]  Search keys: fastp, fastqc, fastqc, multiqc_data, salmon, software_versions
+[2025-12-05 19:04:10,611] multiqc.report                                     [DEBUG  ]  Ignored 360 search patterns that didn't match running modules
+[2025-12-05 19:04:10,788] multiqc.report                                     [DEBUG  ]  Summary of files that were skipped by the search: |skipped_module_specific_max_filesize: 5|, |skipped_no_match: 24|
+[2025-12-05 19:04:10,791] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastqc
+[2025-12-05 19:04:10,805] multiqc.base_module                                [DEBUG  ]  fastqc/data - Skipping 'logs/CRR259011_1_post.fastq.gz_fastqc_data.txt' as it matched the path_filters_exclude for 'FastQC - Pre-trimming'
+[2025-12-05 19:04:10,806] multiqc.base_module                                [DEBUG  ]  fastqc/data - Selecting 'logs/CRR259011_1_pre.fastq.gz_fastqc_data.txt' as it matched the path_filters for 'FastQC - Pre-trimming'
+[2025-12-05 19:04:10,833] multiqc.base_module                                [DEBUG  ]  fastqc/data - Skipping 'logs/CRR259011_2_post.fastq.gz_fastqc_data.txt' as it matched the path_filters_exclude for 'FastQC - Pre-trimming'
+[2025-12-05 19:04:10,833] multiqc.base_module                                [DEBUG  ]  fastqc/data - Selecting 'logs/CRR259011_2_pre.fastq.gz_fastqc_data.txt' as it matched the path_filters for 'FastQC - Pre-trimming'
+[2025-12-05 19:04:10,854] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 2 reports
+[2025-12-05 19:04:10,959] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_sequence_counts_plot: found old_data = False
+[2025-12-05 19:04:10,959] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_sequence_counts_plot: no old data or empty, using new data only
+[2025-12-05 19:04:10,988] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_base_sequence_quality_plot: found old_data = False
+[2025-12-05 19:04:10,989] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_base_sequence_quality_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,056] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_sequence_quality_scores_plot: found old_data = False
+[2025-12-05 19:04:11,056] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_sequence_quality_scores_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,074] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_sequence_gc_content_plot: found old_data = False
+[2025-12-05 19:04:11,074] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_sequence_gc_content_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,090] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_base_n_content_plot: found old_data = False
+[2025-12-05 19:04:11,090] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_per_base_n_content_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,114] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_sequence_duplication_levels_plot: found old_data = False
+[2025-12-05 19:04:11,114] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_sequence_duplication_levels_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,129] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'FASTQC_PRE_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,129] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'FASTQC_PRE_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,129] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'FASTQC_PRE_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,129] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_top_overrepresented_sequences_table: found old_data = False
+[2025-12-05 19:04:11,129] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2025-12-05 19:04:11,131] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE-status-check-heatmap: found old_data = False
+[2025-12-05 19:04:11,131] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_PRE-status-check-heatmap: no old data or empty, using new data only
+[2025-12-05 19:04:11,143] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc_FASTQC_PRE.txt
+[2025-12-05 19:04:11,143] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc_FASTQC_PRE.json
+[2025-12-05 19:04:11,144] multiqc.base_module                                [DEBUG  ]  FASTQC_PRE: deleting attribute self.order_of_duplication_levels
+[2025-12-05 19:04:11,144] multiqc.base_module                                [DEBUG  ]  FASTQC_PRE: deleting attribute self.status_colours
+[2025-12-05 19:04:11,144] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastp
+[2025-12-05 19:04:11,153] multiqc.modules.fastp.fastp                        [INFO   ]  Found 1 reports
+[2025-12-05 19:04:11,154] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: CRR259011
+[2025-12-05 19:04:11,154] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: CRR259011
+[2025-12-05 19:04:11,154] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: CRR259011
+[2025-12-05 19:04:11,154] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: CRR259011
+[2025-12-05 19:04:11,158] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp_FASTP.txt
+[2025-12-05 19:04:11,170] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp_FASTP.json
+[2025-12-05 19:04:11,172] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: found old_data = False
+[2025-12-05 19:04:11,172] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,185] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: found old_data = False
+[2025-12-05 19:04:11,185] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,186] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: found old_data = False
+[2025-12-05 19:04:11,186] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,196] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: found old_data = False
+[2025-12-05 19:04:11,196] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,207] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: found old_data = False
+[2025-12-05 19:04:11,207] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,221] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: found old_data = False
+[2025-12-05 19:04:11,221] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,231] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: found old_data = False
+[2025-12-05 19:04:11,231] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,231] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,231] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,232] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,232] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: found old_data = False
+[2025-12-05 19:04:11,232] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2025-12-05 19:04:11,232] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_data
+[2025-12-05 19:04:11,232] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_duplication_plotdata
+[2025-12-05 19:04:11,232] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_insert_size_data
+[2025-12-05 19:04:11,232] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_all_data
+[2025-12-05 19:04:11,232] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_qual_plotdata
+[2025-12-05 19:04:11,233] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_gc_content_data
+[2025-12-05 19:04:11,233] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_n_content_data
+[2025-12-05 19:04:11,233] multiqc.base_module                                [DEBUG  ]  FASTP: deleting attribute self.fastp_overrepresented_sequences
+[2025-12-05 19:04:11,233] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastqc
+[2025-12-05 19:04:11,234] multiqc.base_module                                [DEBUG  ]  fastqc/data - Selecting 'logs/CRR259011_1_post.fastq.gz_fastqc_data.txt' as it matched the path_filters for 'FastQC - Post-trimming'
+[2025-12-05 19:04:11,285] multiqc.base_module                                [DEBUG  ]  fastqc/data - Skipping 'logs/CRR259011_1_pre.fastq.gz_fastqc_data.txt' as it matched the path_filters_exclude for 'FastQC - Post-trimming'
+[2025-12-05 19:04:11,285] multiqc.base_module                                [DEBUG  ]  fastqc/data - Selecting 'logs/CRR259011_2_post.fastq.gz_fastqc_data.txt' as it matched the path_filters for 'FastQC - Post-trimming'
+[2025-12-05 19:04:11,324] multiqc.base_module                                [DEBUG  ]  fastqc/data - Skipping 'logs/CRR259011_2_pre.fastq.gz_fastqc_data.txt' as it matched the path_filters_exclude for 'FastQC - Post-trimming'
+[2025-12-05 19:04:11,324] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 2 reports
+[2025-12-05 19:04:11,325] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_sequence_counts_plot: found old_data = False
+[2025-12-05 19:04:11,325] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_sequence_counts_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,339] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_base_sequence_quality_plot: found old_data = False
+[2025-12-05 19:04:11,339] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_base_sequence_quality_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,364] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_sequence_quality_scores_plot: found old_data = False
+[2025-12-05 19:04:11,364] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_sequence_quality_scores_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,379] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_sequence_gc_content_plot: found old_data = False
+[2025-12-05 19:04:11,379] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_sequence_gc_content_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,389] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_base_n_content_plot: found old_data = False
+[2025-12-05 19:04:11,390] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_per_base_n_content_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,401] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_length_distribution_plot: found old_data = False
+[2025-12-05 19:04:11,402] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastqc_sequence_length_distribution_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,411] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_sequence_duplication_levels_plot: found old_data = False
+[2025-12-05 19:04:11,411] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_sequence_duplication_levels_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,422] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'FASTQC_POST_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,422] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'FASTQC_POST_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,422] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'FASTQC_POST_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2025-12-05 19:04:11,422] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_top_overrepresented_sequences_table: found old_data = False
+[2025-12-05 19:04:11,422] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2025-12-05 19:04:11,424] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST-status-check-heatmap: found old_data = False
+[2025-12-05 19:04:11,424] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for FASTQC_POST-status-check-heatmap: no old data or empty, using new data only
+[2025-12-05 19:04:11,436] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc_FASTQC_POST.txt
+[2025-12-05 19:04:11,437] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastqc_FASTQC_POST.json
+[2025-12-05 19:04:11,437] multiqc.base_module                                [DEBUG  ]  FASTQC_POST: deleting attribute self.order_of_duplication_levels
+[2025-12-05 19:04:11,437] multiqc.base_module                                [DEBUG  ]  FASTQC_POST: deleting attribute self.status_colours
+[2025-12-05 19:04:11,437] multiqc.core.exec_modules                          [DEBUG  ]  Running module: salmon
+[2025-12-05 19:04:11,461] multiqc.modules.salmon.salmon                      [INFO   ]  Found 1 meta reports
+[2025-12-05 19:04:11,461] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon_SALMON_QUANT.txt
+[2025-12-05 19:04:11,462] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon_SALMON_QUANT.json
+[2025-12-05 19:04:11,462] multiqc.modules.salmon.salmon                      [INFO   ]  Found 1 fragment length distributions
+[2025-12-05 19:04:11,462] multiqc.modules.salmon.salmon                      [INFO   ]  Found 1 library format counts reports
+[2025-12-05 19:04:11,463] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: found old_data = False
+[2025-12-05 19:04:11,464] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: no old data or empty, using new data only
+[2025-12-05 19:04:11,473] multiqc.base_module                                [DEBUG  ]  SALMON_QUANT: deleting attribute self.salmon_meta
+[2025-12-05 19:04:11,473] multiqc.base_module                                [DEBUG  ]  SALMON_QUANT: deleting attribute self.salmon_fld
+[2025-12-05 19:04:11,473] multiqc.base_module                                [DEBUG  ]  SALMON_QUANT: deleting attribute self.salmon_lfc
+[2025-12-05 19:04:11,473] multiqc.core.software_versions                     [DEBUG  ]  Reading software versions from config.software_versions
+[2025-12-05 19:04:11,476] multiqc.core.file_search                           [INFO   ]  Only using modules: fastqc, fastp, fastqc, salmon
+[2025-12-05 19:04:11,477] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_software_versions.txt
+[2025-12-05 19:04:11,477] multiqc.core.write_results                         [DEBUG  ]  Rendering plots
+[2025-12-05 19:04:11,489] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: found old_data = False
+[2025-12-05 19:04:11,489] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: no old data or empty, using new data only
+[2025-12-05 19:04:11,513] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.txt
+[2025-12-05 19:04:11,514] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.json
+[2025-12-05 19:04:11,521] multiqc.core.ai                                    [DEBUG  ]  Saved AI prompt to multiqc_data/llms-full.txt
+[2025-12-05 19:04:11,528] multiqc.core.write_results                         [DEBUG  ]  Exporting plot data to files
+[2025-12-05 19:04:11,529] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_sequence_counts_plot.txt
+[2025-12-05 19:04:11,529] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_per_base_sequence_quality_plot.txt
+[2025-12-05 19:04:11,530] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_per_sequence_quality_scores_plot.txt
+[2025-12-05 19:04:11,530] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_per_sequence_gc_content_plot_Percentages.txt
+[2025-12-05 19:04:11,531] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_per_sequence_gc_content_plot_Counts.txt
+[2025-12-05 19:04:11,531] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_per_base_n_content_plot.txt
+[2025-12-05 19:04:11,532] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE_sequence_duplication_levels_plot.txt
+[2025-12-05 19:04:11,532] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_PRE-status-check-heatmap.txt
+[2025-12-05 19:04:11,532] multiqc.report                                     [DEBUG  ]  Wrote data file fastp_filtered_reads_plot.txt
+[2025-12-05 19:04:11,533] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-insert-size-plot.txt
+[2025-12-05 19:04:11,533] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_Before_filtering.txt
+[2025-12-05 19:04:11,534] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_After_filtering.txt
+[2025-12-05 19:04:11,534] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_Before_filtering.txt
+[2025-12-05 19:04:11,534] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_After_filtering.txt
+[2025-12-05 19:04:11,535] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_Before_filtering.txt
+[2025-12-05 19:04:11,535] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_After_filtering.txt
+[2025-12-05 19:04:11,536] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_Before_filtering.txt
+[2025-12-05 19:04:11,536] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_After_filtering.txt
+[2025-12-05 19:04:11,537] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_Before_filtering.txt
+[2025-12-05 19:04:11,537] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_After_filtering.txt
+[2025-12-05 19:04:11,537] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_Before_filtering.txt
+[2025-12-05 19:04:11,538] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_After_filtering.txt
+[2025-12-05 19:04:11,538] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_sequence_counts_plot.txt
+[2025-12-05 19:04:11,539] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_per_base_sequence_quality_plot.txt
+[2025-12-05 19:04:11,539] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_per_sequence_quality_scores_plot.txt
+[2025-12-05 19:04:11,539] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_per_sequence_gc_content_plot_Percentages.txt
+[2025-12-05 19:04:11,540] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_per_sequence_gc_content_plot_Counts.txt
+[2025-12-05 19:04:11,540] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_per_base_n_content_plot.txt
+[2025-12-05 19:04:11,541] multiqc.report                                     [DEBUG  ]  Wrote data file fastqc_sequence_length_distribution_plot.txt
+[2025-12-05 19:04:11,541] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST_sequence_duplication_levels_plot.txt
+[2025-12-05 19:04:11,541] multiqc.report                                     [DEBUG  ]  Wrote data file FASTQC_POST-status-check-heatmap.txt
+[2025-12-05 19:04:11,542] multiqc.report                                     [DEBUG  ]  Wrote data file salmon_plot.txt
+[2025-12-05 19:04:11,543] multiqc.core.write_results                         [DEBUG  ]  Moving data file from '/tmp/tmp722x72l2/multiqc_data' to '/mnt/monod/public/projects/TKS/publication/pipeline/work/d4/c6d0e5f68a29631a404c103d058cc5/multiqc_data'
+[2025-12-05 19:04:12,635] multiqc.core.write_results                         [INFO   ]  Data        : multiqc_data
+[2025-12-05 19:04:12,655] multiqc.core.write_results                         [DEBUG  ]  Compressing plot data
+[2025-12-05 19:04:12,819] multiqc.core.write_results                         [INFO   ]  Report      : multiqc_report.html
+[2025-12-05 19:04:12,820] multiqc.core.write_results                         [DEBUG  ]  Report HTML written to /mnt/monod/public/projects/TKS/publication/pipeline/work/d4/c6d0e5f68a29631a404c103d058cc5/multiqc_report.html

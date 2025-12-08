@@ -1,0 +1,2 @@
+Sample	Passed Filter	Low Quality	Too Many N	Low Complexity	Too Short	Too Long
+CRR258996	60990992.0	1226426.0	0.0	nan	0.0	0.0

@@ -1,0 +1,14 @@
+{
+    "salmon_version": "1.10.3",
+    "index": "tks_index",
+    "libType": "A",
+    "mates1": "CRR259016_trimmed_1.fastq.gz",
+    "mates2": "CRR259016_trimmed_2.fastq.gz",
+    "output": "CRR259016",
+    "numGibbsSamples": "30",
+    "useVBOpt": [],
+    "seqBias": [],
+    "gcBias": [],
+    "validateMappings": [],
+    "auxDir": "aux_info"
+}

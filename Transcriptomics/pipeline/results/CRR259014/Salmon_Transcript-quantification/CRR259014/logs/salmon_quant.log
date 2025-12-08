@@ -1,0 +1,61 @@
+[2025-12-05 16:23:10.335] [jointLog] [info] setting maxHashResizeThreads to 6
+[2025-12-05 16:23:10.335] [jointLog] [info] Fragment incompatibility prior below threshold.  Incompatible fragments will be ignored.
+[2025-12-05 16:23:10.335] [jointLog] [info] Usage of --validateMappings implies use of minScoreFraction. Since not explicitly specified, it is being set to 0.65
+[2025-12-05 16:23:10.335] [jointLog] [info] Setting consensusSlack to selective-alignment default of 0.35.
+[2025-12-05 16:23:10.335] [jointLog] [info] parsing read library format
+[2025-12-05 16:23:10.335] [jointLog] [info] There is 1 library.
+[2025-12-05 16:23:10.355] [jointLog] [info] Loading pufferfish index
+[2025-12-05 16:23:10.358] [jointLog] [info] Loading dense pufferfish index.
+[2025-12-05 16:23:40.165] [jointLog] [info] done
+[2025-12-05 16:23:40.690] [jointLog] [info] Index contained 46940 targets
+[2025-12-05 16:23:41.072] [jointLog] [info] Number of decoys : 9
+[2025-12-05 16:23:41.072] [jointLog] [info] First decoy index : 46931 
+[2025-12-05 16:23:43.700] [jointLog] [info] Automatically detected most likely library type as IU
+
+[2025-12-05 16:48:24.752] [fileLog] [info] 
+At end of round 0
+==================
+Observed 39207520 total fragments (39207520 in most recent round)
+
+[2025-12-05 16:48:24.751] [jointLog] [info] Computed 86095 rich equivalence classes for further processing
+[2025-12-05 16:48:24.751] [jointLog] [info] Counted 27319725 total reads in the equivalence classes 
+[2025-12-05 16:48:24.755] [jointLog] [info] Number of mappings discarded because of alignment score : 9318223
+[2025-12-05 16:48:24.755] [jointLog] [info] Number of fragments entirely discarded because of alignment score : 5023134
+[2025-12-05 16:48:24.755] [jointLog] [info] Number of fragments discarded because they are best-mapped to decoys : 3752579
+[2025-12-05 16:48:24.755] [jointLog] [info] Number of fragments discarded because they have only dovetail (discordant) mappings to valid targets : 45508
+[2025-12-05 16:48:24.755] [jointLog] [info] Mapping rate = 69.6798%
+
+[2025-12-05 16:48:24.755] [jointLog] [info] finished quantifyLibrary()
+[2025-12-05 16:48:24.775] [jointLog] [info] Starting optimizer
+[2025-12-05 16:48:24.806] [jointLog] [info] Marked 0 weighted equivalence classes as degenerate
+[2025-12-05 16:48:24.816] [jointLog] [info] iteration = 0 | max rel diff. = 25486
+[2025-12-05 16:48:24.982] [jointLog] [info] iteration 11, adjusting effective lengths to account for biases
+[2025-12-05 16:49:05.578] [jointLog] [info] Computed expected counts (for bias correction)
+[2025-12-05 16:49:05.582] [jointLog] [info] processed bias for 0.0% of the transcripts
+[2025-12-05 16:49:10.109] [jointLog] [info] processed bias for 10.0% of the transcripts
+[2025-12-05 16:49:14.942] [jointLog] [info] processed bias for 20.0% of the transcripts
+[2025-12-05 16:49:19.730] [jointLog] [info] processed bias for 30.0% of the transcripts
+[2025-12-05 16:49:23.745] [jointLog] [info] processed bias for 40.0% of the transcripts
+[2025-12-05 16:49:27.918] [jointLog] [info] processed bias for 50.0% of the transcripts
+[2025-12-05 16:49:32.210] [jointLog] [info] processed bias for 60.0% of the transcripts
+[2025-12-05 16:49:36.785] [jointLog] [info] processed bias for 70.0% of the transcripts
+[2025-12-05 16:49:41.333] [jointLog] [info] processed bias for 80.0% of the transcripts
+[2025-12-05 16:49:45.965] [jointLog] [info] processed bias for 90.0% of the transcripts
+[2025-12-05 16:49:50.298] [jointLog] [info] processed bias for 100.0% of the transcripts
+[2025-12-05 16:49:52.461] [jointLog] [info] iteration = 100 | max rel diff. = 11.5041
+[2025-12-05 16:49:54.435] [jointLog] [info] iteration = 200 | max rel diff. = 1.83397
+[2025-12-05 16:49:55.911] [jointLog] [info] iteration = 300 | max rel diff. = 9.96803
+[2025-12-05 16:49:57.931] [jointLog] [info] iteration = 400 | max rel diff. = 0.627264
+[2025-12-05 16:49:59.945] [jointLog] [info] iteration = 500 | max rel diff. = 0.176508
+[2025-12-05 16:50:02.160] [jointLog] [info] iteration = 600 | max rel diff. = 0.223534
+[2025-12-05 16:50:04.500] [jointLog] [info] iteration = 700 | max rel diff. = 0.188645
+[2025-12-05 16:50:06.981] [jointLog] [info] iteration = 800 | max rel diff. = 0.174738
+[2025-12-05 16:50:09.092] [jointLog] [info] iteration = 900 | max rel diff. = 0.261707
+[2025-12-05 16:50:11.184] [jointLog] [info] iteration = 1000 | max rel diff. = 0.421074
+[2025-12-05 16:50:13.562] [jointLog] [info] iteration = 1100 | max rel diff. = 0.0561916
+[2025-12-05 16:50:14.013] [jointLog] [info] iteration = 1119 | max rel diff. = 0.00986505
+[2025-12-05 16:50:14.014] [jointLog] [info] Finished optimizer
+[2025-12-05 16:50:14.014] [jointLog] [info] writing output 
+
+[2025-12-05 16:50:14.147] [jointLog] [info] Starting Gibbs Sampler
+[2025-12-05 16:50:55.331] [jointLog] [info] Finished Gibbs Sampler

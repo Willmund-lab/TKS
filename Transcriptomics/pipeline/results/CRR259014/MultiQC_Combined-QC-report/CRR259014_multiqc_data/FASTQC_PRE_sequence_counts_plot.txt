@@ -1,0 +1,3 @@
+Sample	Unique Reads	Duplicate Reads
+CRR259014_1_pre	15240274.0	25272757.0
+CRR259014_2_pre	15670157.0	24842874.0
