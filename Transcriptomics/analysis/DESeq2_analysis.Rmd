@@ -1,0 +1,234 @@
+---
+title: "TKS RNAseq - Quality Control"
+author: "Cedric K. Brinkmann <brinkmac@students.uni-marburg.de>"
+date: "`r Sys.Date()`"
+output:
+  rmdformats::html_clean:
+    highlight: kate
+    thumbnails: true
+    lightbox: true
+    gallery: true
+    toc: true
+    toc_depth: 3
+editor_options: 
+  chunk_output_type: inline
+---
+
+
+# Setup
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = TRUE, 
+  warning = FALSE, 
+  message = FALSE, 
+  dpi = 300,       
+  fig.align = "center",
+  fig.width = 8,
+  fig.height = 6,
+  results = "hold"
+)
+```
+
+
+```{r libraries, results='hide'}
+Sys.setenv(LANG = "en")
+
+if (!require("pacman")) install.packages("pacman")
+
+pacman::p_load(
+  "DESeq2", 
+  "tximport", 
+  "tibble", 
+  "dplyr", 
+  "ggplot2", 
+  "pheatmap", 
+  "vsn", 
+  "DEGreport", 
+  "umap",
+  "RColorBrewer",
+  "matrixStats" 
+)
+```
+
+
+## Load Quantification Files 
+
+```{r load_data}
+quant_dir <- "../pipeline/results/"
+quant_files <- list.files(quant_dir, pattern="quant.sf$", recursive=TRUE, full.names=TRUE)
+
+# Assign sample names from folder structure
+sample_names <- list.files(quant_dir, full.names=FALSE)
+names(quant_files) <- sample_names
+
+# Sanity check
+if(length(quant_files) == 0) stop("No quantification files found in target directory.")
+
+print(paste("Found", length(quant_files), "samples."))
+```
+
+## Load GeneID and Metadata
+
+```{r load_meta}
+#Import Salmon Quantifications
+tx2gene <- read.delim("tx2gene_geneid.txt")
+txi <- tximport(quant_files, type="salmon", tx2gene=tx2gene, ignoreTxVersion=TRUE)
+
+#Load Metadata
+condition <- read.csv("meta.csv", sep=";")
+coldata <- data.frame(row.names=sample_names, condition)
+
+#Clean Metadata
+# Remove index column if it exists (safer check than just removing col 1)
+if(ncol(coldata) > ncol(condition)) {
+  coldata <- coldata[, -1, drop=FALSE]
+}
+
+# Convert all character columns to factors for DESeq2
+coldata[] <- lapply(coldata, factor)
+
+head(coldata)
+```
+
+
+# Analysis
+
+```{r create_dds}
+dds <- DESeqDataSetFromTximport(txi, colData=coldata, design = ~tissue_type)
+
+# robust filtering: keep genes with >= 10 counts in at least 3 samples
+keep <- rowSums(counts(dds) >= 10) >= 3
+dds <- dds[keep,]
+
+# Run DESeq
+dds <- DESeq(dds)
+```
+
+```{r vst}
+vsd <- vst(dds, blind = FALSE)
+
+# Extract matrix and correlation
+vsd_mat <- assay(vsd)
+vsd_cor <- cor(vsd_mat)
+```
+
+
+# Quality Control
+
+## PCA
+
+```{r pca_plot}
+pcaData <- plotPCA(vsd, intgroup = c("tissue_type", "time"), returnData = TRUE)
+percentVar <- round(100 * attr(pcaData, "percentVar"))
+
+p_pca <- ggplot(pcaData, aes(PC1, PC2, color=tissue_type, shape=time)) +
+        geom_point(size=4, alpha=0.8) +
+        xlab(paste0("PC1: ",percentVar[1],"% variance")) +
+        ylab(paste0("PC2: ",percentVar[2],"% variance")) + 
+        theme_bw(base_size = 14) + 
+        guides(colour=guide_legend(ncol=2)) +
+        labs(title = "PCA Plot")
+
+print(p_pca)
+```
+
+## UMAP
+
+```{r umap_plot}
+set.seed(123)
+
+# Run UMAP on VST data (transposed)
+umap_results <- umap::umap(t(vsd_mat))
+
+# Prepare plotting data
+coldata2 <- coldata
+coldata2$sample <- rownames(coldata)
+
+umap_plot_df <- data.frame(umap_results$layout) %>%
+  tibble::rownames_to_column("sample") %>%
+  dplyr::inner_join(coldata2, by = "sample")
+
+# Create Plot
+p_umap <- ggplot(umap_plot_df, aes(x = X1, y = X2, color = tissue_type, shape = time)) +
+  geom_point(size=3) +
+  theme_bw(base_size = 14) +
+  guides(colour=guide_legend(ncol=2)) +
+  labs(title = "UMAP Projection", x="UMAP 1", y="UMAP 2")
+
+print(p_umap)
+```
+
+## Hierarchical Clustering
+
+```{r heatmap, fig.height=7, fig.width=7}
+# Create row/col labels
+my_labels <- paste(coldata$tissue_type, coldata$replicate, sep = "_")
+
+# Create Heatmap
+p_heatmap <- pheatmap(vsd_cor, 
+         annotation_col=coldata[c("tissue_type")],
+         labels_row = my_labels,
+         labels_col = my_labels,
+         main = "Sample Correlation",
+         color = colorRampPalette(c("navy", "white", "firebrick3"))(100)
+         )
+
+print(p_heatmap)
+```
+
+
+## General QC
+
+```{r}
+res <- results(dds)
+counts <- counts(dds, normalized = TRUE)
+```
+
+
+```{r qc_dispersion}
+# Visualizing the dispersion trends to check for model fit.
+plotDispEsts(dds, main = "Dispersion Estimates")
+```
+
+
+```{r qc_degcheck, fig.height=6, fig.width=8}
+# Using normalized counts for DEGreport
+counts_norm <- counts(dds, normalized = TRUE)
+
+# This plot helps identify if metadata factors drive expression patterns
+degCheckFactors(counts_norm)
+```
+
+
+```{r qc_ma}
+# Visualizing the log fold changes vs mean expression.
+plotMA(results(dds), ylim = c(-2, 2), main = "MA Plot")
+```
+
+
+# Export Data
+
+```{r export}
+# Calculate summary stats
+vsd_means <- rowMeans2(vsd_mat)
+vsd_sds <- rowSds(vsd_mat)
+
+# Create output directory if it doesn't exist
+if(!dir.exists("../processed_data")) dir.create("../processed_data")
+
+write.csv(umap_plot_df, "../processed_data/umap.csv")
+write.csv(pcaData, "../processed_data/pca.csv")
+write.csv(counts, "../processed_data/counts.csv")
+write.csv(vsd_means, "../processed_data/vst_means.csv")
+write.csv(vsd_sds, "../processed_data/vst_std.csv")
+```
+
+
+# Session Information
+
+```{r session_info}
+sessionInfo()
+```
+
+
