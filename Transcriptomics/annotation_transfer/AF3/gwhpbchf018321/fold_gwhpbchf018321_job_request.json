@@ -1,0 +1,18 @@
+[{
+ "name": "GWHPBCHF018321",
+ "modelSeeds": [
+  "1746825087"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MVKGRQGERVRLYTRGTILGYKRSKSNQYPNTSLVQIEGVNTKEEVGWYQGKRLAYVYKAKVKRDGSHYRCIWGKVTRPHGNTGIVRAKFTSNLPPKSMGSRVRVFMYPSNI",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 1
+}
+]

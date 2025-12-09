@@ -1,0 +1,1220 @@
+data_6gz3
+#
+_entry.id 6gz3
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C10 H14 N5 O7 P"   347.221 A   y "ADENOSINE-5'-MONOPHOSPHATE"                                                             ?                                                                     "RNA linking"       
+"C3 H7 N O2"        89.093  ALA y ALANINE                                                                                  ?                                                                     "L-peptide linking" 
+"C6 H15 N4 O2 1"    175.209 ARG y ARGININE                                                                                 ?                                                                     "L-peptide linking" 
+"C4 H8 N2 O3"       132.118 ASN y ASPARAGINE                                                                               ?                                                                     "L-peptide linking" 
+"C4 H7 N O4"        133.103 ASP y "ASPARTIC ACID"                                                                          ?                                                                     "L-peptide linking" 
+"C9 H14 N3 O8 P"    323.197 C   y "CYTIDINE-5'-MONOPHOSPHATE"                                                              ?                                                                     "RNA linking"       
+"C3 H7 N O2 S"      121.158 CYS y CYSTEINE                                                                                 ?                                                                     "L-peptide linking" 
+"C13 H24 N5 O3 1"   298.361 DDE n {3-[4-(2-AMINO-2-CARBOXY-ETHYL)-1H-IMIDAZOL-2-YL]-1-CARBAMOYL-PROPYL}-TRIMETHYL-AMMONIUM "DIPHTHAMIDE; 2-(3-CARBOXYAMIDO-3-(TRIMETHYLAMMONIO)PROPYL)HISTIDINE" "L-peptide linking" 
+"C10 H14 N5 O8 P"   363.221 G   y "GUANOSINE-5'-MONOPHOSPHATE"                                                             ?                                                                     "RNA linking"       
+"C5 H10 N2 O3"      146.144 GLN y GLUTAMINE                                                                                ?                                                                     "L-peptide linking" 
+"C5 H9 N O4"        147.129 GLU y "GLUTAMIC ACID"                                                                          ?                                                                     "L-peptide linking" 
+"C2 H5 N O2"        75.067  GLY y GLYCINE                                                                                  ?                                                                     "peptide linking"   
+"C10 H17 N6 O13 P3" 522.196 GNP . "PHOSPHOAMINOPHOSPHONIC ACID-GUANYLATE ESTER"                                            ?                                                                     non-polymer         
+"C6 H10 N3 O2 1"    156.162 HIS y HISTIDINE                                                                                ?                                                                     "L-peptide linking" 
+"C6 H13 N O2"       131.173 ILE y ISOLEUCINE                                                                               ?                                                                     "L-peptide linking" 
+"C6 H13 N O2"       131.173 LEU y LEUCINE                                                                                  ?                                                                     "L-peptide linking" 
+"C6 H15 N2 O2 1"    147.195 LYS y LYSINE                                                                                   ?                                                                     "L-peptide linking" 
+"C5 H11 N O2 S"     149.211 MET y METHIONINE                                                                               ?                                                                     "L-peptide linking" 
+"Mg 2"              24.305  MG  . "MAGNESIUM ION"                                                                          ?                                                                     non-polymer         
+"C9 H11 N O2"       165.189 PHE y PHENYLALANINE                                                                            ?                                                                     "L-peptide linking" 
+"C5 H9 N O2"        115.130 PRO y PROLINE                                                                                  ?                                                                     "L-peptide linking" 
+"C3 H7 N O3"        105.093 SER y SERINE                                                                                   ?                                                                     "L-peptide linking" 
+"C4 H9 N O3"        119.119 THR y THREONINE                                                                                ?                                                                     "L-peptide linking" 
+"C11 H12 N2 O2"     204.225 TRP y TRYPTOPHAN                                                                               ?                                                                     "L-peptide linking" 
+"C9 H11 N O3"       181.189 TYR y TYROSINE                                                                                 ?                                                                     "L-peptide linking" 
+"C9 H13 N2 O9 P"    324.181 U   y "URIDINE-5'-MONOPHOSPHATE"                                                               ?                                                                     "RNA linking"       
+"C5 H11 N O2"       117.146 VAL y VALINE                                                                                   ?                                                                     "L-peptide linking" 
+"Zn 2"              65.409  ZN  . "ZINC ION"                                                                               ?                                                                     non-polymer         
+#
+_entity.id               69
+_entity.pdbx_description "ribosomal protein eL31"
+_entity.type             polymer
+#
+_entity_poly.entity_id      69
+_entity_poly.pdbx_strand_id Ad
+_entity_poly.type           polypeptide(L)
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+69 n ASN 1   
+69 n GLU 2   
+69 n VAL 3   
+69 n VAL 4   
+69 n THR 5   
+69 n ARG 6   
+69 n GLU 7   
+69 n TYR 8   
+69 n THR 9   
+69 n ILE 10  
+69 n ASN 11  
+69 n ILE 12  
+69 n HIS 13  
+69 n LYS 14  
+69 n ARG 15  
+69 n ILE 16  
+69 n HIS 17  
+69 n GLY 18  
+69 n VAL 19  
+69 n GLY 20  
+69 n PHE 21  
+69 n LYS 22  
+69 n LYS 23  
+69 n ARG 24  
+69 n ALA 25  
+69 n PRO 26  
+69 n ARG 27  
+69 n ALA 28  
+69 n LEU 29  
+69 n LYS 30  
+69 n GLU 31  
+69 n ILE 32  
+69 n ARG 33  
+69 n LYS 34  
+69 n PHE 35  
+69 n ALA 36  
+69 n MET 37  
+69 n LYS 38  
+69 n GLU 39  
+69 n MET 40  
+69 n GLY 41  
+69 n THR 42  
+69 n PRO 43  
+69 n ASP 44  
+69 n VAL 45  
+69 n ARG 46  
+69 n ILE 47  
+69 n ASP 48  
+69 n THR 49  
+69 n ARG 50  
+69 n LEU 51  
+69 n ASN 52  
+69 n LYS 53  
+69 n ALA 54  
+69 n VAL 55  
+69 n TRP 56  
+69 n ALA 57  
+69 n LYS 58  
+69 n GLY 59  
+69 n ILE 60  
+69 n ARG 61  
+69 n ASN 62  
+69 n VAL 63  
+69 n PRO 64  
+69 n TYR 65  
+69 n ARG 66  
+69 n ILE 67  
+69 n ARG 68  
+69 n VAL 69  
+69 n ARG 70  
+69 n LEU 71  
+69 n SER 72  
+69 n ARG 73  
+69 n LYS 74  
+69 n ARG 75  
+69 n ASN 76  
+69 n GLU 77  
+69 n ASP 78  
+69 n GLU 79  
+69 n ASP 80  
+69 n SER 81  
+69 n PRO 82  
+69 n ASN 83  
+69 n LYS 84  
+69 n LEU 85  
+69 n TYR 86  
+69 n THR 87  
+69 n LEU 88  
+69 n VAL 89  
+69 n THR 90  
+69 n TYR 91  
+69 n VAL 92  
+69 n PRO 93  
+69 n VAL 94  
+69 n THR 95  
+69 n THR 96  
+69 n PHE 97  
+69 n LYS 98  
+69 n ASN 99  
+69 n LEU 100 
+69 n GLN 101 
+69 n THR 102 
+69 n VAL 103 
+69 n ASN 104 
+69 n VAL 105 
+69 n ASP 106 
+#
+_exptl.method "ELECTRON MICROSCOPY"
+#
+_pdbx_audit_revision_history.revision_date 2018-12-05
+#
+_pdbx_database_status.recvd_initial_deposition_date 2018-12-05
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+QB 18  69 n ASN . 18  Ad 1   
+QB 19  69 n GLU . 19  Ad 2   
+QB 20  69 n VAL . 20  Ad 3   
+QB 21  69 n VAL . 21  Ad 4   
+QB 22  69 n THR . 22  Ad 5   
+QB 23  69 n ARG . 23  Ad 6   
+QB 24  69 n GLU . 24  Ad 7   
+QB 25  69 n TYR . 25  Ad 8   
+QB 26  69 n THR . 26  Ad 9   
+QB 27  69 n ILE . 27  Ad 10  
+QB 28  69 n ASN . 28  Ad 11  
+QB 29  69 n ILE . 29  Ad 12  
+QB 30  69 n HIS . 30  Ad 13  
+QB 31  69 n LYS . 31  Ad 14  
+QB 32  69 n ARG . 32  Ad 15  
+QB 33  69 n ILE . 33  Ad 16  
+QB 34  69 n HIS . 34  Ad 17  
+QB 35  69 n GLY . 35  Ad 18  
+QB 36  69 n VAL . 36  Ad 19  
+QB 37  69 n GLY . 37  Ad 20  
+QB 38  69 n PHE . 38  Ad 21  
+QB 39  69 n LYS . 39  Ad 22  
+QB 40  69 n LYS . 40  Ad 23  
+QB 41  69 n ARG . 41  Ad 24  
+QB 42  69 n ALA . 42  Ad 25  
+QB 43  69 n PRO . 43  Ad 26  
+QB 44  69 n ARG . 44  Ad 27  
+QB 45  69 n ALA . 45  Ad 28  
+QB 46  69 n LEU . 46  Ad 29  
+QB 47  69 n LYS . 47  Ad 30  
+QB 48  69 n GLU . 48  Ad 31  
+QB 49  69 n ILE . 49  Ad 32  
+QB 50  69 n ARG . 50  Ad 33  
+QB 51  69 n LYS . 51  Ad 34  
+QB 52  69 n PHE . 52  Ad 35  
+QB 53  69 n ALA . 53  Ad 36  
+QB 54  69 n MET . 54  Ad 37  
+QB 55  69 n LYS . 55  Ad 38  
+QB 56  69 n GLU . 56  Ad 39  
+QB 57  69 n MET . 57  Ad 40  
+QB 58  69 n GLY . 58  Ad 41  
+QB 59  69 n THR . 59  Ad 42  
+QB 60  69 n PRO . 60  Ad 43  
+QB 61  69 n ASP . 61  Ad 44  
+QB 62  69 n VAL . 62  Ad 45  
+QB 63  69 n ARG . 63  Ad 46  
+QB 64  69 n ILE . 64  Ad 47  
+QB 65  69 n ASP . 65  Ad 48  
+QB 66  69 n THR . 66  Ad 49  
+QB 67  69 n ARG . 67  Ad 50  
+QB 68  69 n LEU . 68  Ad 51  
+QB 69  69 n ASN . 69  Ad 52  
+QB 70  69 n LYS . 70  Ad 53  
+QB 71  69 n ALA . 71  Ad 54  
+QB 72  69 n VAL . 72  Ad 55  
+QB 73  69 n TRP . 73  Ad 56  
+QB 74  69 n ALA . 74  Ad 57  
+QB 75  69 n LYS . 75  Ad 58  
+QB 76  69 n GLY . 76  Ad 59  
+QB 77  69 n ILE . 77  Ad 60  
+QB 78  69 n ARG . 78  Ad 61  
+QB 79  69 n ASN . 79  Ad 62  
+QB 80  69 n VAL . 80  Ad 63  
+QB 81  69 n PRO . 81  Ad 64  
+QB 82  69 n TYR . 82  Ad 65  
+QB 83  69 n ARG . 83  Ad 66  
+QB 84  69 n ILE . 84  Ad 67  
+QB 85  69 n ARG . 85  Ad 68  
+QB 86  69 n VAL . 86  Ad 69  
+QB 87  69 n ARG . 87  Ad 70  
+QB 88  69 n LEU . 88  Ad 71  
+QB 89  69 n SER . 89  Ad 72  
+QB 90  69 n ARG . 90  Ad 73  
+QB 91  69 n LYS . 91  Ad 74  
+QB 92  69 n ARG . 92  Ad 75  
+QB 93  69 n ASN . 93  Ad 76  
+QB 94  69 n GLU . 94  Ad 77  
+QB 95  69 n ASP . 95  Ad 78  
+QB 96  69 n GLU . 96  Ad 79  
+QB 97  69 n ASP . 97  Ad 80  
+QB 98  69 n SER . 98  Ad 81  
+QB 99  69 n PRO . 99  Ad 82  
+QB 100 69 n ASN . 100 Ad 83  
+QB 101 69 n LYS . 101 Ad 84  
+QB 102 69 n LEU . 102 Ad 85  
+QB 103 69 n TYR . 103 Ad 86  
+QB 104 69 n THR . 104 Ad 87  
+QB 105 69 n LEU . 105 Ad 88  
+QB 106 69 n VAL . 106 Ad 89  
+QB 107 69 n THR . 107 Ad 90  
+QB 108 69 n TYR . 108 Ad 91  
+QB 109 69 n VAL . 109 Ad 92  
+QB 110 69 n PRO . 110 Ad 93  
+QB 111 69 n VAL . 111 Ad 94  
+QB 112 69 n THR . 112 Ad 95  
+QB 113 69 n THR . 113 Ad 96  
+QB 114 69 n PHE . 114 Ad 97  
+QB 115 69 n LYS . 115 Ad 98  
+QB 116 69 n ASN . 116 Ad 99  
+QB 117 69 n LEU . 117 Ad 100 
+QB 118 69 n GLN . 118 Ad 101 
+QB 119 69 n THR . 119 Ad 102 
+QB 120 69 n VAL . 120 Ad 103 
+QB 121 69 n ASN . 121 Ad 104 
+QB 122 69 n VAL . 122 Ad 105 
+QB 123 69 n ASP . 123 Ad 106 
+#
+_pdbx_struct_assembly.details            author_and_software_defined_assembly
+_pdbx_struct_assembly.id                 1
+_pdbx_struct_assembly.method_details     PISA
+_pdbx_struct_assembly.oligomeric_count   86
+_pdbx_struct_assembly.oligomeric_details 86-meric
+#
+_pdbx_struct_assembly_gen.assembly_id     1
+_pdbx_struct_assembly_gen.asym_id_list    A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,AA,BA,CA,DA,EA,FA,GA,HA,IA,JA,KA,LA,MA,NA,OA,PA,QA,RA,SA,TA,UA,VA,WA,XA,YA,ZA,AB,BB,CB,DB,EB,FB,GB,HB,IB,JB,KB,LB,MB,NB,OB,PB,QB,RB,SB,TB,UB,VB,WB,XB,YB,ZB,AC,BC,CC,DC,EC,FC,GC,HC,IC,JC,KC,LC,MC,NC,OC,PC,QC,RC,SC,TC,UC,VC,WC,XC,YC,ZC,AD,BD,CD,DD,ED,FD,GD,HD,ID,JD,KD,LD,MD,ND,OD,PD,QD,RD,SD,TD,UD,VD,WD,XD,YD,ZD,AE,BE,CE,DE,EE,FE,GE,HE,IE,JE,KE,LE,ME,NE,OE,PE,QE,RE,SE,TE,UE,VE,WE,XE,YE,ZE,AF,BF,CF,DF,EF,FF,GF,HF,IF,JF,KF,LF,MF,NF,OF,PF,QF,RF,SF,TF,UF,VF,WF,XF,YF,ZF,AG,BG,CG,DG,EG,FG,GG,HG,IG,JG,KG,LG,MG,NG,OG,PG,QG,RG,SG,TG,UG,VG,WG,XG,YG,ZG,AH,BH,CH,DH,EH,FH,GH,HH,IH,JH,KH,LH,MH,NH,OH,PH,QH,RH,SH,TH,UH,VH,WH,XH,YH,ZH,AI,BI,CI,DI,EI,FI,GI,HI,II,JI,KI,LI,MI,NI,OI,PI,QI,RI,SI,TI,UI,VI,WI,XI,YI,ZI,AJ,BJ,CJ,DJ,EJ,FJ,GJ,HJ,IJ,JJ,KJ,LJ,MJ,NJ,OJ,PJ,QJ,RJ,SJ,TJ,UJ,VJ,WJ,XJ,YJ,ZJ,AK,BK,CK,DK,EK,FK,GK,HK,IK,JK,KK,LK,MK,NK,OK,PK,QK,RK,SK,TK,UK,VK,WK,XK,YK,ZK,AL,BL,CL,DL,EL,FL,GL,HL,IL,JL,KL,LL,ML,NL,OL,PL,QL,RL,SL,TL,UL,VL,WL,XL,YL,ZL,AM,BM,CM,DM,EM,FM,GM,HM,IM,JM,KM,LM,MM,NM,OM,PM,QM,RM,SM,TM,UM,VM,WM,XM,YM,ZM,AN,BN,CN,DN,EN,FN,GN,HN,IN,JN,KN,LN,MN,NN,ON,PN,QN,RN,SN,TN,UN,VN,WN,XN,YN,ZN,AO,BO,CO,DO,EO,FO,GO,HO,IO,JO,KO,LO,MO,NO,OO,PO,QO,RO,SO,TO,UO,VO,WO,XO,YO,ZO,AP,BP,CP
+_pdbx_struct_assembly_gen.oper_expression 1
+#
+_pdbx_struct_oper_list.id                 1
+_pdbx_struct_oper_list.matrix[1][1]       1.0000000000
+_pdbx_struct_oper_list.matrix[1][2]       0.0000000000
+_pdbx_struct_oper_list.matrix[1][3]       0.0000000000
+_pdbx_struct_oper_list.matrix[2][1]       0.0000000000
+_pdbx_struct_oper_list.matrix[2][2]       1.0000000000
+_pdbx_struct_oper_list.matrix[2][3]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][1]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][2]       0.0000000000
+_pdbx_struct_oper_list.matrix[3][3]       1.0000000000
+_pdbx_struct_oper_list.name               1_555
+_pdbx_struct_oper_list.symmetry_operation ?
+_pdbx_struct_oper_list.type               "identity operation"
+_pdbx_struct_oper_list.vector[1]          0.0000000000
+_pdbx_struct_oper_list.vector[2]          0.0000000000
+_pdbx_struct_oper_list.vector[3]          0.0000000000
+#
+_refine.ls_d_res_high 3.60
+#
+_software.classification other
+_software.name           "DeepMind Structure Class"
+_software.pdbx_ordinal   1
+_software.version        2.0.0
+#
+_struct_asym.entity_id 69
+_struct_asym.id        QB
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1   N N   . ASN QB 69 1   ? 251.640 272.686 227.635 1.00 20.00 18  Ad 1 
+ATOM 2   C CA  . ASN QB 69 1   ? 251.854 273.866 226.806 1.00 20.00 18  Ad 1 
+ATOM 3   C C   . ASN QB 69 1   ? 253.119 273.731 225.971 1.00 20.00 18  Ad 1 
+ATOM 4   O O   . ASN QB 69 1   ? 253.524 274.669 225.284 1.00 20.00 18  Ad 1 
+ATOM 5   C CB  . ASN QB 69 1   ? 251.939 275.122 227.673 1.00 20.00 18  Ad 1 
+ATOM 6   C CG  . ASN QB 69 1   ? 250.612 275.484 228.303 1.00 20.00 18  Ad 1 
+ATOM 7   O OD1 . ASN QB 69 1   ? 249.565 275.406 227.661 1.00 20.00 18  Ad 1 
+ATOM 8   N ND2 . ASN QB 69 1   ? 250.648 275.883 229.569 1.00 20.00 18  Ad 1 
+ATOM 9   N N   . GLU QB 69 2   ? 253.743 272.560 226.034 1.00 20.00 19  Ad 1 
+ATOM 10  C CA  . GLU QB 69 2   ? 254.985 272.339 225.315 1.00 20.00 19  Ad 1 
+ATOM 11  C C   . GLU QB 69 2   ? 254.708 271.980 223.856 1.00 20.00 19  Ad 1 
+ATOM 12  O O   . GLU QB 69 2   ? 253.567 271.769 223.440 1.00 20.00 19  Ad 1 
+ATOM 13  C CB  . GLU QB 69 2   ? 255.811 271.249 225.998 1.00 20.00 19  Ad 1 
+ATOM 14  C CG  . GLU QB 69 2   ? 256.342 271.642 227.369 1.00 20.00 19  Ad 1 
+ATOM 15  C CD  . GLU QB 69 2   ? 257.377 272.752 227.302 1.00 20.00 19  Ad 1 
+ATOM 16  O OE1 . GLU QB 69 2   ? 258.141 272.800 226.315 1.00 20.00 19  Ad 1 
+ATOM 17  O OE2 . GLU QB 69 2   ? 257.418 273.585 228.232 1.00 20.00 19  Ad 1 
+ATOM 18  N N   . VAL QB 69 3   ? 255.785 271.917 223.074 1.00 20.00 20  Ad 1 
+ATOM 19  C CA  . VAL QB 69 3   ? 255.708 271.713 221.632 1.00 20.00 20  Ad 1 
+ATOM 20  C C   . VAL QB 69 3   ? 256.602 270.518 221.281 1.00 20.00 20  Ad 1 
+ATOM 21  O O   . VAL QB 69 3   ? 257.114 270.387 220.161 1.00 20.00 20  Ad 1 
+ATOM 22  C CB  . VAL QB 69 3   ? 256.072 273.033 220.903 1.00 20.00 20  Ad 1 
+ATOM 23  C CG1 . VAL QB 69 3   ? 257.553 273.426 221.088 1.00 20.00 20  Ad 1 
+ATOM 24  C CG2 . VAL QB 69 3   ? 255.588 273.075 219.431 1.00 20.00 20  Ad 1 
+ATOM 25  N N   . VAL QB 69 4   ? 256.735 269.595 222.235 1.00 20.00 21  Ad 1 
+ATOM 26  C CA  . VAL QB 69 4   ? 257.757 268.550 222.216 1.00 20.00 21  Ad 1 
+ATOM 27  C C   . VAL QB 69 4   ? 257.564 267.509 221.117 1.00 20.00 21  Ad 1 
+ATOM 28  O O   . VAL QB 69 4   ? 256.467 267.346 220.561 1.00 20.00 21  Ad 1 
+ATOM 29  C CB  . VAL QB 69 4   ? 257.831 267.854 223.587 1.00 20.00 21  Ad 1 
+ATOM 30  C CG1 . VAL QB 69 4   ? 258.305 268.828 224.649 1.00 20.00 21  Ad 1 
+ATOM 31  C CG2 . VAL QB 69 4   ? 256.475 267.285 223.957 1.00 20.00 21  Ad 1 
+ATOM 32  N N   . THR QB 69 5   ? 258.642 266.778 220.831 1.00 20.00 22  Ad 1 
+ATOM 33  C CA  . THR QB 69 5   ? 258.694 265.807 219.742 1.00 20.00 22  Ad 1 
+ATOM 34  C C   . THR QB 69 5   ? 259.531 264.623 220.208 1.00 20.00 22  Ad 1 
+ATOM 35  O O   . THR QB 69 5   ? 260.695 264.794 220.586 1.00 20.00 22  Ad 1 
+ATOM 36  C CB  . THR QB 69 5   ? 259.292 266.436 218.486 1.00 20.00 22  Ad 1 
+ATOM 37  O OG1 . THR QB 69 5   ? 258.431 267.477 218.009 1.00 20.00 22  Ad 1 
+ATOM 38  C CG2 . THR QB 69 5   ? 259.493 265.393 217.406 1.00 20.00 22  Ad 1 
+ATOM 39  N N   . ARG QB 69 6   ? 258.947 263.428 220.179 1.00 20.00 23  Ad 1 
+ATOM 40  C CA  . ARG QB 69 6   ? 259.627 262.225 220.639 1.00 20.00 23  Ad 1 
+ATOM 41  C C   . ARG QB 69 6   ? 259.453 261.104 219.629 1.00 20.00 23  Ad 1 
+ATOM 42  O O   . ARG QB 69 6   ? 258.402 260.986 218.997 1.00 20.00 23  Ad 1 
+ATOM 43  C CB  . ARG QB 69 6   ? 259.099 261.767 222.004 1.00 20.00 23  Ad 1 
+ATOM 44  C CG  . ARG QB 69 6   ? 259.433 262.699 223.149 1.00 20.00 23  Ad 1 
+ATOM 45  C CD  . ARG QB 69 6   ? 258.899 262.173 224.466 1.00 20.00 23  Ad 1 
+ATOM 46  N NE  . ARG QB 69 6   ? 259.210 263.083 225.561 1.00 20.00 23  Ad 1 
+ATOM 47  C CZ  . ARG QB 69 6   ? 258.409 264.063 225.962 1.00 20.00 23  Ad 1 
+ATOM 48  N NH1 . ARG QB 69 6   ? 257.243 264.253 225.360 1.00 20.00 23  Ad 1 
+ATOM 49  N NH2 . ARG QB 69 6   ? 258.770 264.852 226.963 1.00 20.00 23  Ad 1 
+ATOM 50  N N   . GLU QB 69 7   ? 260.477 260.273 219.487 1.00 20.00 24  Ad 1 
+ATOM 51  C CA  . GLU QB 69 7   ? 260.376 259.099 218.636 1.00 20.00 24  Ad 1 
+ATOM 52  C C   . GLU QB 69 7   ? 260.043 257.865 219.471 1.00 20.00 24  Ad 1 
+ATOM 53  O O   . GLU QB 69 7   ? 260.299 257.811 220.675 1.00 20.00 24  Ad 1 
+ATOM 54  C CB  . GLU QB 69 7   ? 261.670 258.883 217.857 1.00 20.00 24  Ad 1 
+ATOM 55  C CG  . GLU QB 69 7   ? 261.943 259.941 216.807 1.00 20.00 24  Ad 1 
+ATOM 56  C CD  . GLU QB 69 7   ? 263.242 259.698 216.067 1.00 20.00 24  Ad 1 
+ATOM 57  O OE1 . GLU QB 69 7   ? 263.980 258.768 216.451 1.00 20.00 24  Ad 1 
+ATOM 58  O OE2 . GLU QB 69 7   ? 263.529 260.438 215.106 1.00 20.00 24  Ad 1 
+ATOM 59  N N   . TYR QB 69 8   ? 259.454 256.870 218.811 1.00 20.00 25  Ad 1 
+ATOM 60  C CA  . TYR QB 69 8   ? 258.997 255.661 219.479 1.00 20.00 25  Ad 1 
+ATOM 61  C C   . TYR QB 69 8   ? 259.147 254.471 218.544 1.00 20.00 25  Ad 1 
+ATOM 62  O O   . TYR QB 69 8   ? 259.209 254.617 217.320 1.00 20.00 25  Ad 1 
+ATOM 63  C CB  . TYR QB 69 8   ? 257.534 255.778 219.927 1.00 20.00 25  Ad 1 
+ATOM 64  C CG  . TYR QB 69 8   ? 257.282 256.782 221.028 1.00 20.00 25  Ad 1 
+ATOM 65  C CD1 . TYR QB 69 8   ? 257.511 256.454 222.357 1.00 20.00 25  Ad 1 
+ATOM 66  C CD2 . TYR QB 69 8   ? 256.804 258.053 220.739 1.00 20.00 25  Ad 1 
+ATOM 67  C CE1 . TYR QB 69 8   ? 257.278 257.367 223.369 1.00 20.00 25  Ad 1 
+ATOM 68  C CE2 . TYR QB 69 8   ? 256.567 258.973 221.741 1.00 20.00 25  Ad 1 
+ATOM 69  C CZ  . TYR QB 69 8   ? 256.805 258.625 223.054 1.00 20.00 25  Ad 1 
+ATOM 70  O OH  . TYR QB 69 8   ? 256.571 259.538 224.056 1.00 20.00 25  Ad 1 
+ATOM 71  N N   . THR QB 69 9   ? 259.199 253.284 219.144 1.00 20.00 26  Ad 1 
+ATOM 72  C CA  . THR QB 69 9   ? 259.146 252.018 218.422 1.00 20.00 26  Ad 1 
+ATOM 73  C C   . THR QB 69 9   ? 257.921 251.260 218.910 1.00 20.00 26  Ad 1 
+ATOM 74  O O   . THR QB 69 9   ? 258.014 250.470 219.855 1.00 20.00 26  Ad 1 
+ATOM 75  C CB  . THR QB 69 9   ? 260.416 251.191 218.633 1.00 20.00 26  Ad 1 
+ATOM 76  O OG1 . THR QB 69 9   ? 260.609 250.952 220.032 1.00 20.00 26  Ad 1 
+ATOM 77  C CG2 . THR QB 69 9   ? 261.624 251.906 218.071 1.00 20.00 26  Ad 1 
+ATOM 78  N N   . ILE QB 69 10  ? 256.782 251.504 218.277 1.00 20.00 27  Ad 1 
+ATOM 79  C CA  . ILE QB 69 10  ? 255.543 250.800 218.595 1.00 20.00 27  Ad 1 
+ATOM 80  C C   . ILE QB 69 10  ? 255.660 249.372 218.073 1.00 20.00 27  Ad 1 
+ATOM 81  O O   . ILE QB 69 10  ? 256.309 249.122 217.046 1.00 20.00 27  Ad 1 
+ATOM 82  C CB  . ILE QB 69 10  ? 254.330 251.557 218.006 1.00 20.00 27  Ad 1 
+ATOM 83  C CG1 . ILE QB 69 10  ? 253.000 250.987 218.512 1.00 20.00 27  Ad 1 
+ATOM 84  C CG2 . ILE QB 69 10  ? 254.384 251.645 216.480 1.00 20.00 27  Ad 1 
+ATOM 85  C CD1 . ILE QB 69 10  ? 251.814 251.870 218.200 1.00 20.00 27  Ad 1 
+ATOM 86  N N   . ASN QB 69 11  ? 255.102 248.417 218.813 1.00 20.00 28  Ad 1 
+ATOM 87  C CA  . ASN QB 69 11  ? 255.141 247.010 218.419 1.00 20.00 28  Ad 1 
+ATOM 88  C C   . ASN QB 69 11  ? 253.708 246.573 218.119 1.00 20.00 28  Ad 1 
+ATOM 89  O O   . ASN QB 69 11  ? 252.980 246.105 218.999 1.00 20.00 28  Ad 1 
+ATOM 90  C CB  . ASN QB 69 11  ? 255.798 246.143 219.486 1.00 20.00 28  Ad 1 
+ATOM 91  C CG  . ASN QB 69 11  ? 256.166 244.758 218.975 1.00 20.00 28  Ad 1 
+ATOM 92  O OD1 . ASN QB 69 11  ? 255.894 244.410 217.825 1.00 20.00 28  Ad 1 
+ATOM 93  N ND2 . ASN QB 69 11  ? 256.814 243.969 219.824 1.00 20.00 28  Ad 1 
+ATOM 94  N N   . ILE QB 69 12  ? 253.330 246.703 216.845 1.00 20.00 29  Ad 1 
+ATOM 95  C CA  . ILE QB 69 12  ? 251.983 246.378 216.401 1.00 20.00 29  Ad 1 
+ATOM 96  C C   . ILE QB 69 12  ? 251.738 244.872 216.461 1.00 20.00 29  Ad 1 
+ATOM 97  O O   . ILE QB 69 12  ? 250.603 244.430 216.682 1.00 20.00 29  Ad 1 
+ATOM 98  C CB  . ILE QB 69 12  ? 251.770 246.969 214.989 1.00 20.00 29  Ad 1 
+ATOM 99  C CG1 . ILE QB 69 12  ? 251.951 248.486 215.040 1.00 20.00 29  Ad 1 
+ATOM 100 C CG2 . ILE QB 69 12  ? 250.388 246.692 214.446 1.00 20.00 29  Ad 1 
+ATOM 101 C CD1 . ILE QB 69 12  ? 251.884 249.153 213.701 1.00 20.00 29  Ad 1 
+ATOM 102 N N   . HIS QB 69 13  ? 252.797 244.063 216.349 1.00 20.00 30  Ad 1 
+ATOM 103 C CA  . HIS QB 69 13  ? 252.626 242.613 216.405 1.00 20.00 30  Ad 1 
+ATOM 104 C C   . HIS QB 69 13  ? 252.229 242.132 217.795 1.00 20.00 30  Ad 1 
+ATOM 105 O O   . HIS QB 69 13  ? 251.520 241.126 217.917 1.00 20.00 30  Ad 1 
+ATOM 106 C CB  . HIS QB 69 13  ? 253.897 241.900 215.950 1.00 20.00 30  Ad 1 
+ATOM 107 C CG  . HIS QB 69 13  ? 253.761 240.411 215.902 1.00 20.00 30  Ad 1 
+ATOM 108 N ND1 . HIS QB 69 13  ? 254.063 239.600 216.975 1.00 20.00 30  Ad 1 
+ATOM 109 C CD2 . HIS QB 69 13  ? 253.319 239.588 214.923 1.00 20.00 30  Ad 1 
+ATOM 110 C CE1 . HIS QB 69 13  ? 253.835 238.340 216.650 1.00 20.00 30  Ad 1 
+ATOM 111 N NE2 . HIS QB 69 13  ? 253.382 238.305 215.410 1.00 20.00 30  Ad 1 
+ATOM 112 N N   . LYS QB 69 14  ? 252.655 242.824 218.850 1.00 20.00 31  Ad 1 
+ATOM 113 C CA  . LYS QB 69 14  ? 252.179 242.485 220.181 1.00 20.00 31  Ad 1 
+ATOM 114 C C   . LYS QB 69 14  ? 251.121 243.450 220.692 1.00 20.00 31  Ad 1 
+ATOM 115 O O   . LYS QB 69 14  ? 250.674 243.305 221.833 1.00 20.00 31  Ad 1 
+ATOM 116 C CB  . LYS QB 69 14  ? 253.335 242.393 221.189 1.00 20.00 31  Ad 1 
+ATOM 117 C CG  . LYS QB 69 14  ? 253.989 243.685 221.655 1.00 20.00 31  Ad 1 
+ATOM 118 C CD  . LYS QB 69 14  ? 255.011 243.309 222.730 1.00 20.00 31  Ad 1 
+ATOM 119 C CE  . LYS QB 69 14  ? 255.653 244.484 223.444 1.00 20.00 31  Ad 1 
+ATOM 120 N NZ  . LYS QB 69 14  ? 256.638 245.217 222.614 1.00 20.00 31  Ad 1 
+ATOM 121 N N   . ARG QB 69 15  ? 250.707 244.426 219.888 1.00 20.00 32  Ad 1 
+ATOM 122 C CA  . ARG QB 69 15  ? 249.502 245.187 220.191 1.00 20.00 32  Ad 1 
+ATOM 123 C C   . ARG QB 69 15  ? 248.285 244.714 219.406 1.00 20.00 32  Ad 1 
+ATOM 124 O O   . ARG QB 69 15  ? 247.181 245.210 219.647 1.00 20.00 32  Ad 1 
+ATOM 125 C CB  . ARG QB 69 15  ? 249.735 246.679 219.948 1.00 20.00 32  Ad 1 
+ATOM 126 C CG  . ARG QB 69 15  ? 250.500 247.376 221.062 1.00 20.00 32  Ad 1 
+ATOM 127 C CD  . ARG QB 69 15  ? 250.742 248.831 220.713 1.00 20.00 32  Ad 1 
+ATOM 128 N NE  . ARG QB 69 15  ? 251.291 249.585 221.828 1.00 20.00 32  Ad 1 
+ATOM 129 C CZ  . ARG QB 69 15  ? 252.588 249.693 222.082 1.00 20.00 32  Ad 1 
+ATOM 130 N NH1 . ARG QB 69 15  ? 253.466 249.084 221.301 1.00 20.00 32  Ad 1 
+ATOM 131 N NH2 . ARG QB 69 15  ? 253.000 250.400 223.117 1.00 20.00 32  Ad 1 
+ATOM 132 N N   . ILE QB 69 16  ? 248.462 243.787 218.467 1.00 20.00 33  Ad 1 
+ATOM 133 C CA  . ILE QB 69 16  ? 247.358 243.141 217.764 1.00 20.00 33  Ad 1 
+ATOM 134 C C   . ILE QB 69 16  ? 247.560 241.636 217.848 1.00 20.00 33  Ad 1 
+ATOM 135 O O   . ILE QB 69 16  ? 248.572 241.116 217.366 1.00 20.00 33  Ad 1 
+ATOM 136 C CB  . ILE QB 69 16  ? 247.254 243.577 216.293 1.00 20.00 33  Ad 1 
+ATOM 137 C CG1 . ILE QB 69 16  ? 246.807 245.030 216.190 1.00 20.00 33  Ad 1 
+ATOM 138 C CG2 . ILE QB 69 16  ? 246.305 242.677 215.527 1.00 20.00 33  Ad 1 
+ATOM 139 C CD1 . ILE QB 69 16  ? 246.836 245.546 214.788 1.00 20.00 33  Ad 1 
+ATOM 140 N N   . HIS QB 69 17  ? 246.605 240.938 218.455 1.00 20.00 34  Ad 1 
+ATOM 141 C CA  . HIS QB 69 17  ? 246.680 239.489 218.565 1.00 20.00 34  Ad 1 
+ATOM 142 C C   . HIS QB 69 17  ? 245.267 238.932 218.612 1.00 20.00 34  Ad 1 
+ATOM 143 O O   . HIS QB 69 17  ? 244.457 239.359 219.440 1.00 20.00 34  Ad 1 
+ATOM 144 C CB  . HIS QB 69 17  ? 247.467 239.071 219.809 1.00 20.00 34  Ad 1 
+ATOM 145 C CG  . HIS QB 69 17  ? 247.780 237.611 219.863 1.00 20.00 34  Ad 1 
+ATOM 146 N ND1 . HIS QB 69 17  ? 246.919 236.683 220.406 1.00 20.00 34  Ad 1 
+ATOM 147 C CD2 . HIS QB 69 17  ? 248.861 236.917 219.437 1.00 20.00 34  Ad 1 
+ATOM 148 C CE1 . HIS QB 69 17  ? 247.457 235.480 220.316 1.00 20.00 34  Ad 1 
+ATOM 149 N NE2 . HIS QB 69 17  ? 248.636 235.594 219.732 1.00 20.00 34  Ad 1 
+ATOM 150 N N   . GLY QB 69 18  ? 244.979 237.983 217.726 1.00 20.00 35  Ad 1 
+ATOM 151 C CA  . GLY QB 69 18  ? 243.648 237.416 217.649 1.00 20.00 35  Ad 1 
+ATOM 152 C C   . GLY QB 69 18  ? 242.668 238.234 216.843 1.00 20.00 35  Ad 1 
+ATOM 153 O O   . GLY QB 69 18  ? 241.460 238.161 217.090 1.00 20.00 35  Ad 1 
+ATOM 154 N N   . VAL QB 69 19  ? 243.154 239.017 215.886 1.00 20.00 36  Ad 1 
+ATOM 155 C CA  . VAL QB 69 19  ? 242.318 239.834 215.017 1.00 20.00 36  Ad 1 
+ATOM 156 C C   . VAL QB 69 19  ? 242.359 239.225 213.623 1.00 20.00 36  Ad 1 
+ATOM 157 O O   . VAL QB 69 19  ? 243.430 238.838 213.140 1.00 20.00 36  Ad 1 
+ATOM 158 C CB  . VAL QB 69 19  ? 242.793 241.303 215.020 1.00 20.00 36  Ad 1 
+ATOM 159 C CG1 . VAL QB 69 19  ? 241.978 242.160 214.061 1.00 20.00 36  Ad 1 
+ATOM 160 C CG2 . VAL QB 69 19  ? 242.716 241.872 216.427 1.00 20.00 36  Ad 1 
+ATOM 161 N N   . GLY QB 69 20  ? 241.189 239.118 212.990 1.00 20.00 37  Ad 1 
+ATOM 162 C CA  . GLY QB 69 20  ? 241.074 238.472 211.698 1.00 20.00 37  Ad 1 
+ATOM 163 C C   . GLY QB 69 20  ? 241.782 239.216 210.582 1.00 20.00 37  Ad 1 
+ATOM 164 O O   . GLY QB 69 20  ? 242.240 240.348 210.729 1.00 20.00 37  Ad 1 
+ATOM 165 N N   . PHE QB 69 21  ? 241.853 238.547 209.428 1.00 20.00 38  Ad 1 
+ATOM 166 C CA  . PHE QB 69 21  ? 242.689 239.023 208.328 1.00 20.00 38  Ad 1 
+ATOM 167 C C   . PHE QB 69 21  ? 242.114 240.271 207.673 1.00 20.00 38  Ad 1 
+ATOM 168 O O   . PHE QB 69 21  ? 242.864 241.174 207.284 1.00 20.00 38  Ad 1 
+ATOM 169 C CB  . PHE QB 69 21  ? 242.866 237.918 207.288 1.00 20.00 38  Ad 1 
+ATOM 170 C CG  . PHE QB 69 21  ? 243.780 236.811 207.724 1.00 20.00 38  Ad 1 
+ATOM 171 C CD1 . PHE QB 69 21  ? 244.641 236.984 208.796 1.00 20.00 38  Ad 1 
+ATOM 172 C CD2 . PHE QB 69 21  ? 243.779 235.595 207.060 1.00 20.00 38  Ad 1 
+ATOM 173 C CE1 . PHE QB 69 21  ? 245.480 235.970 209.198 1.00 20.00 38  Ad 1 
+ATOM 174 C CE2 . PHE QB 69 21  ? 244.620 234.573 207.459 1.00 20.00 38  Ad 1 
+ATOM 175 C CZ  . PHE QB 69 21  ? 245.472 234.762 208.528 1.00 20.00 38  Ad 1 
+ATOM 176 N N   . LYS QB 69 22  ? 240.791 240.348 207.544 1.00 20.00 39  Ad 1 
+ATOM 177 C CA  . LYS QB 69 22  ? 240.181 241.478 206.858 1.00 20.00 39  Ad 1 
+ATOM 178 C C   . LYS QB 69 22  ? 240.079 242.720 207.732 1.00 20.00 39  Ad 1 
+ATOM 179 O O   . LYS QB 69 22  ? 239.680 243.776 207.232 1.00 20.00 39  Ad 1 
+ATOM 180 C CB  . LYS QB 69 22  ? 238.793 241.101 206.327 1.00 20.00 39  Ad 1 
+ATOM 181 C CG  . LYS QB 69 22  ? 238.788 240.439 204.943 1.00 20.00 39  Ad 1 
+ATOM 182 C CD  . LYS QB 69 22  ? 239.192 238.970 204.981 1.00 20.00 39  Ad 1 
+ATOM 183 C CE  . LYS QB 69 22  ? 239.094 238.324 203.608 1.00 20.00 39  Ad 1 
+ATOM 184 N NZ  . LYS QB 69 22  ? 239.588 236.917 203.628 1.00 20.00 39  Ad 1 
+ATOM 185 N N   . LYS QB 69 23  ? 240.437 242.625 209.014 1.00 20.00 40  Ad 1 
+ATOM 186 C CA  . LYS QB 69 23  ? 240.412 243.771 209.911 1.00 20.00 40  Ad 1 
+ATOM 187 C C   . LYS QB 69 23  ? 241.719 243.954 210.672 1.00 20.00 40  Ad 1 
+ATOM 188 O O   . LYS QB 69 23  ? 241.755 244.740 211.621 1.00 20.00 40  Ad 1 
+ATOM 189 C CB  . LYS QB 69 23  ? 239.253 243.652 210.908 1.00 20.00 40  Ad 1 
+ATOM 190 C CG  . LYS QB 69 23  ? 237.872 243.769 210.289 1.00 20.00 40  Ad 1 
+ATOM 191 C CD  . LYS QB 69 23  ? 236.792 243.704 211.353 1.00 20.00 40  Ad 1 
+ATOM 192 C CE  . LYS QB 69 23  ? 235.407 243.747 210.733 1.00 20.00 40  Ad 1 
+ATOM 193 N NZ  . LYS QB 69 23  ? 235.124 245.066 210.105 1.00 20.00 40  Ad 1 
+ATOM 194 N N   . ARG QB 69 24  ? 242.792 243.263 210.282 1.00 20.00 41  Ad 1 
+ATOM 195 C CA  . ARG QB 69 24  ? 244.038 243.328 211.042 1.00 20.00 41  Ad 1 
+ATOM 196 C C   . ARG QB 69 24  ? 244.753 244.661 210.853 1.00 20.00 41  Ad 1 
+ATOM 197 O O   . ARG QB 69 24  ? 245.237 245.250 211.824 1.00 20.00 41  Ad 1 
+ATOM 198 C CB  . ARG QB 69 24  ? 244.953 242.174 210.640 1.00 20.00 41  Ad 1 
+ATOM 199 C CG  . ARG QB 69 24  ? 246.209 242.039 211.470 1.00 20.00 41  Ad 1 
+ATOM 200 C CD  . ARG QB 69 24  ? 246.977 240.801 211.053 1.00 20.00 41  Ad 1 
+ATOM 201 N NE  . ARG QB 69 24  ? 248.249 240.678 211.754 1.00 20.00 41  Ad 1 
+ATOM 202 C CZ  . ARG QB 69 24  ? 248.405 240.053 212.914 1.00 20.00 41  Ad 1 
+ATOM 203 N NH1 . ARG QB 69 24  ? 247.366 239.480 213.505 1.00 20.00 41  Ad 1 
+ATOM 204 N NH2 . ARG QB 69 24  ? 249.602 239.994 213.480 1.00 20.00 41  Ad 1 
+ATOM 205 N N   . ALA QB 69 25  ? 244.826 245.150 209.624 1.00 20.00 42  Ad 1 
+ATOM 206 C CA  . ALA QB 69 25  ? 245.454 246.439 209.346 1.00 20.00 42  Ad 1 
+ATOM 207 C C   . ALA QB 69 25  ? 244.664 247.679 209.789 1.00 20.00 42  Ad 1 
+ATOM 208 O O   . ALA QB 69 25  ? 245.310 248.658 210.184 1.00 20.00 42  Ad 1 
+ATOM 209 C CB  . ALA QB 69 25  ? 245.793 246.548 207.855 1.00 20.00 42  Ad 1 
+ATOM 210 N N   . PRO QB 69 26  ? 243.317 247.743 209.734 1.00 20.00 43  Ad 1 
+ATOM 211 C CA  . PRO QB 69 26  ? 242.653 248.924 210.317 1.00 20.00 43  Ad 1 
+ATOM 212 C C   . PRO QB 69 26  ? 242.737 249.018 211.832 1.00 20.00 43  Ad 1 
+ATOM 213 O O   . PRO QB 69 26  ? 242.665 250.137 212.353 1.00 20.00 43  Ad 1 
+ATOM 214 C CB  . PRO QB 69 26  ? 241.198 248.783 209.854 1.00 20.00 43  Ad 1 
+ATOM 215 C CG  . PRO QB 69 26  ? 241.278 248.010 208.630 1.00 20.00 43  Ad 1 
+ATOM 216 C CD  . PRO QB 69 26  ? 242.357 247.016 208.873 1.00 20.00 43  Ad 1 
+ATOM 217 N N   . ARG QB 69 27  ? 242.884 247.905 212.559 1.00 20.00 44  Ad 1 
+ATOM 218 C CA  . ARG QB 69 27  ? 243.043 248.001 214.009 1.00 20.00 44  Ad 1 
+ATOM 219 C C   . ARG QB 69 27  ? 244.380 248.609 214.405 1.00 20.00 44  Ad 1 
+ATOM 220 O O   . ARG QB 69 27  ? 244.478 249.194 215.490 1.00 20.00 44  Ad 1 
+ATOM 221 C CB  . ARG QB 69 27  ? 242.891 246.630 214.672 1.00 20.00 44  Ad 1 
+ATOM 222 C CG  . ARG QB 69 27  ? 241.501 246.031 214.571 1.00 20.00 44  Ad 1 
+ATOM 223 C CD  . ARG QB 69 27  ? 240.485 246.775 215.420 1.00 20.00 44  Ad 1 
+ATOM 224 N NE  . ARG QB 69 27  ? 239.141 246.234 215.233 1.00 20.00 44  Ad 1 
+ATOM 225 C CZ  . ARG QB 69 27  ? 238.627 245.237 215.946 1.00 20.00 44  Ad 1 
+ATOM 226 N NH1 . ARG QB 69 27  ? 239.342 244.666 216.905 1.00 20.00 44  Ad 1 
+ATOM 227 N NH2 . ARG QB 69 27  ? 237.395 244.811 215.701 1.00 20.00 44  Ad 1 
+ATOM 228 N N   . ALA QB 69 28  ? 245.397 248.503 213.543 1.00 20.00 45  Ad 1 
+ATOM 229 C CA  . ALA QB 69 28  ? 246.692 249.117 213.820 1.00 20.00 45  Ad 1 
+ATOM 230 C C   . ALA QB 69 28  ? 246.599 250.633 213.870 1.00 20.00 45  Ad 1 
+ATOM 231 O O   . ALA QB 69 28  ? 247.298 251.267 214.663 1.00 20.00 45  Ad 1 
+ATOM 232 C CB  . ALA QB 69 28  ? 247.712 248.688 212.769 1.00 20.00 45  Ad 1 
+ATOM 233 N N   . LEU QB 69 29  ? 245.715 251.221 213.070 1.00 20.00 46  Ad 1 
+ATOM 234 C CA  . LEU QB 69 29  ? 245.566 252.670 213.038 1.00 20.00 46  Ad 1 
+ATOM 235 C C   . LEU QB 69 29  ? 244.890 253.188 214.302 1.00 20.00 46  Ad 1 
+ATOM 236 O O   . LEU QB 69 29  ? 245.321 254.195 214.877 1.00 20.00 46  Ad 1 
+ATOM 237 C CB  . LEU QB 69 29  ? 244.772 253.053 211.800 1.00 20.00 46  Ad 1 
+ATOM 238 C CG  . LEU QB 69 29  ? 245.508 252.533 210.572 1.00 20.00 46  Ad 1 
+ATOM 239 C CD1 . LEU QB 69 29  ? 244.593 252.602 209.396 1.00 20.00 46  Ad 1 
+ATOM 240 C CD2 . LEU QB 69 29  ? 246.773 253.332 210.324 1.00 20.00 46  Ad 1 
+ATOM 241 N N   . LYS QB 69 30  ? 243.835 252.501 214.751 1.00 20.00 47  Ad 1 
+ATOM 242 C CA  . LYS QB 69 30  ? 243.214 252.845 216.025 1.00 20.00 47  Ad 1 
+ATOM 243 C C   . LYS QB 69 30  ? 244.158 252.594 217.191 1.00 20.00 47  Ad 1 
+ATOM 244 O O   . LYS QB 69 30  ? 244.126 253.334 218.179 1.00 20.00 47  Ad 1 
+ATOM 245 C CB  . LYS QB 69 30  ? 241.917 252.058 216.225 1.00 20.00 47  Ad 1 
+ATOM 246 C CG  . LYS QB 69 30  ? 240.708 252.598 215.470 1.00 20.00 47  Ad 1 
+ATOM 247 C CD  . LYS QB 69 30  ? 240.577 251.988 214.087 1.00 20.00 47  Ad 1 
+ATOM 248 C CE  . LYS QB 69 30  ? 239.254 252.357 213.442 1.00 20.00 47  Ad 1 
+ATOM 249 N NZ  . LYS QB 69 30  ? 239.162 253.817 213.171 1.00 20.00 47  Ad 1 
+ATOM 250 N N   . GLU QB 69 31  ? 245.031 251.590 217.080 1.00 20.00 48  Ad 1 
+ATOM 251 C CA  . GLU QB 69 31  ? 246.009 251.352 218.132 1.00 20.00 48  Ad 1 
+ATOM 252 C C   . GLU QB 69 31  ? 247.083 252.436 218.165 1.00 20.00 48  Ad 1 
+ATOM 253 O O   . GLU QB 69 31  ? 247.517 252.835 219.250 1.00 20.00 48  Ad 1 
+ATOM 254 C CB  . GLU QB 69 31  ? 246.631 249.970 217.946 1.00 20.00 48  Ad 1 
+ATOM 255 C CG  . GLU QB 69 31  ? 247.572 249.551 219.053 1.00 20.00 48  Ad 1 
+ATOM 256 C CD  . GLU QB 69 31  ? 246.872 249.321 220.385 1.00 20.00 48  Ad 1 
+ATOM 257 O OE1 . GLU QB 69 31  ? 245.671 248.974 220.390 1.00 20.00 48  Ad 1 
+ATOM 258 O OE2 . GLU QB 69 31  ? 247.530 249.483 221.434 1.00 20.00 48  Ad 1 
+ATOM 259 N N   . ILE QB 69 32  ? 247.503 252.937 216.998 1.00 20.00 49  Ad 1 
+ATOM 260 C CA  . ILE QB 69 32  ? 248.451 254.049 216.951 1.00 20.00 49  Ad 1 
+ATOM 261 C C   . ILE QB 69 32  ? 247.816 255.322 217.504 1.00 20.00 49  Ad 1 
+ATOM 262 O O   . ILE QB 69 32  ? 248.454 256.071 218.256 1.00 20.00 49  Ad 1 
+ATOM 263 C CB  . ILE QB 69 32  ? 248.983 254.235 215.515 1.00 20.00 49  Ad 1 
+ATOM 264 C CG1 . ILE QB 69 32  ? 249.931 253.094 215.149 1.00 20.00 49  Ad 1 
+ATOM 265 C CG2 . ILE QB 69 32  ? 249.705 255.561 215.335 1.00 20.00 49  Ad 1 
+ATOM 266 C CD1 . ILE QB 69 32  ? 250.308 253.063 213.688 1.00 20.00 49  Ad 1 
+ATOM 267 N N   . ARG QB 69 33  ? 246.540 255.564 217.178 1.00 20.00 50  Ad 1 
+ATOM 268 C CA  . ARG QB 69 33  ? 245.831 256.712 217.742 1.00 20.00 50  Ad 1 
+ATOM 269 C C   . ARG QB 69 33  ? 245.666 256.599 219.254 1.00 20.00 50  Ad 1 
+ATOM 270 O O   . ARG QB 69 33  ? 245.834 257.596 219.967 1.00 20.00 50  Ad 1 
+ATOM 271 C CB  . ARG QB 69 33  ? 244.465 256.872 217.078 1.00 20.00 50  Ad 1 
+ATOM 272 C CG  . ARG QB 69 33  ? 244.524 257.358 215.643 1.00 20.00 50  Ad 1 
+ATOM 273 C CD  . ARG QB 69 33  ? 243.134 257.483 215.052 1.00 20.00 50  Ad 1 
+ATOM 274 N NE  . ARG QB 69 33  ? 243.169 257.970 213.677 1.00 20.00 50  Ad 1 
+ATOM 275 C CZ  . ARG QB 69 33  ? 242.096 258.101 212.906 1.00 20.00 50  Ad 1 
+ATOM 276 N NH1 . ARG QB 69 33  ? 240.898 257.776 213.372 1.00 20.00 50  Ad 1 
+ATOM 277 N NH2 . ARG QB 69 33  ? 242.220 258.555 211.667 1.00 20.00 50  Ad 1 
+ATOM 278 N N   . LYS QB 69 34  ? 245.378 255.396 219.759 1.00 20.00 51  Ad 1 
+ATOM 279 C CA  . LYS QB 69 34  ? 245.263 255.193 221.198 1.00 20.00 51  Ad 1 
+ATOM 280 C C   . LYS QB 69 34  ? 246.608 255.344 221.896 1.00 20.00 51  Ad 1 
+ATOM 281 O O   . LYS QB 69 34  ? 246.673 255.911 222.993 1.00 20.00 51  Ad 1 
+ATOM 282 C CB  . LYS QB 69 34  ? 244.665 253.815 221.480 1.00 20.00 51  Ad 1 
+ATOM 283 C CG  . LYS QB 69 34  ? 244.427 253.519 222.950 1.00 20.00 51  Ad 1 
+ATOM 284 C CD  . LYS QB 69 34  ? 243.717 252.191 223.132 1.00 20.00 51  Ad 1 
+ATOM 285 C CE  . LYS QB 69 34  ? 244.652 251.028 222.849 1.00 20.00 51  Ad 1 
+ATOM 286 N NZ  . LYS QB 69 34  ? 244.011 249.714 223.130 1.00 20.00 51  Ad 1 
+ATOM 287 N N   . PHE QB 69 35  ? 247.689 254.879 221.263 1.00 20.00 52  Ad 1 
+ATOM 288 C CA  . PHE QB 69 35  ? 249.024 255.028 221.833 1.00 20.00 52  Ad 1 
+ATOM 289 C C   . PHE QB 69 35  ? 249.451 256.491 221.877 1.00 20.00 52  Ad 1 
+ATOM 290 O O   . PHE QB 69 35  ? 250.040 256.939 222.868 1.00 20.00 52  Ad 1 
+ATOM 291 C CB  . PHE QB 69 35  ? 250.023 254.197 221.028 1.00 20.00 52  Ad 1 
+ATOM 292 C CG  . PHE QB 69 35  ? 251.430 254.271 221.541 1.00 20.00 52  Ad 1 
+ATOM 293 C CD1 . PHE QB 69 35  ? 251.794 253.606 222.701 1.00 20.00 52  Ad 1 
+ATOM 294 C CD2 . PHE QB 69 35  ? 252.394 254.992 220.855 1.00 20.00 52  Ad 1 
+ATOM 295 C CE1 . PHE QB 69 35  ? 253.093 253.671 223.175 1.00 20.00 52  Ad 1 
+ATOM 296 C CE2 . PHE QB 69 35  ? 253.694 255.059 221.322 1.00 20.00 52  Ad 1 
+ATOM 297 C CZ  . PHE QB 69 35  ? 254.043 254.397 222.483 1.00 20.00 52  Ad 1 
+ATOM 298 N N   . ALA QB 69 36  ? 249.137 257.253 220.825 1.00 20.00 53  Ad 1 
+ATOM 299 C CA  . ALA QB 69 36  ? 249.464 258.676 220.812 1.00 20.00 53  Ad 1 
+ATOM 300 C C   . ALA QB 69 36  ? 248.633 259.446 221.831 1.00 20.00 53  Ad 1 
+ATOM 301 O O   . ALA QB 69 36  ? 249.151 260.343 222.509 1.00 20.00 53  Ad 1 
+ATOM 302 C CB  . ALA QB 69 36  ? 249.256 259.248 219.411 1.00 20.00 53  Ad 1 
+ATOM 303 N N   . MET QB 69 37  ? 247.351 259.094 221.967 1.00 20.00 54  Ad 1 
+ATOM 304 C CA  . MET QB 69 37  ? 246.490 259.745 222.949 1.00 20.00 54  Ad 1 
+ATOM 305 C C   . MET QB 69 37  ? 246.899 259.397 224.376 1.00 20.00 54  Ad 1 
+ATOM 306 O O   . MET QB 69 37  ? 246.759 260.227 225.280 1.00 20.00 54  Ad 1 
+ATOM 307 C CB  . MET QB 69 37  ? 245.035 259.353 222.686 1.00 20.00 54  Ad 1 
+ATOM 308 C CG  . MET QB 69 37  ? 243.999 260.054 223.550 1.00 20.00 54  Ad 1 
+ATOM 309 S SD  . MET QB 69 37  ? 242.317 259.594 223.094 1.00 20.00 54  Ad 1 
+ATOM 310 C CE  . MET QB 69 37  ? 241.373 260.465 224.342 1.00 20.00 54  Ad 1 
+ATOM 311 N N   . LYS QB 69 38  ? 247.429 258.192 224.593 1.00 20.00 55  Ad 1 
+ATOM 312 C CA  . LYS QB 69 38  ? 247.880 257.815 225.927 1.00 20.00 55  Ad 1 
+ATOM 313 C C   . LYS QB 69 38  ? 249.212 258.468 226.276 1.00 20.00 55  Ad 1 
+ATOM 314 O O   . LYS QB 69 38  ? 249.388 258.954 227.399 1.00 20.00 55  Ad 1 
+ATOM 315 C CB  . LYS QB 69 38  ? 247.993 256.295 226.034 1.00 20.00 55  Ad 1 
+ATOM 316 C CG  . LYS QB 69 38  ? 248.379 255.799 227.417 1.00 20.00 55  Ad 1 
+ATOM 317 C CD  . LYS QB 69 38  ? 248.430 254.284 227.470 1.00 20.00 55  Ad 1 
+ATOM 318 C CE  . LYS QB 69 38  ? 248.730 253.795 228.876 1.00 20.00 55  Ad 1 
+ATOM 319 N NZ  . LYS QB 69 38  ? 250.108 254.161 229.301 1.00 20.00 55  Ad 1 
+ATOM 320 N N   . GLU QB 69 39  ? 250.156 258.499 225.333 1.00 20.00 56  Ad 1 
+ATOM 321 C CA  . GLU QB 69 39  ? 251.479 259.031 225.641 1.00 20.00 56  Ad 1 
+ATOM 322 C C   . GLU QB 69 39  ? 251.484 260.554 225.675 1.00 20.00 56  Ad 1 
+ATOM 323 O O   . GLU QB 69 39  ? 251.922 261.154 226.663 1.00 20.00 56  Ad 1 
+ATOM 324 C CB  . GLU QB 69 39  ? 252.506 258.511 224.634 1.00 20.00 56  Ad 1 
+ATOM 325 C CG  . GLU QB 69 39  ? 252.769 257.018 224.740 1.00 20.00 56  Ad 1 
+ATOM 326 C CD  . GLU QB 69 39  ? 253.450 256.630 226.039 1.00 20.00 56  Ad 1 
+ATOM 327 O OE1 . GLU QB 69 39  ? 254.254 257.432 226.560 1.00 20.00 56  Ad 1 
+ATOM 328 O OE2 . GLU QB 69 39  ? 253.180 255.519 226.542 1.00 20.00 56  Ad 1 
+ATOM 329 N N   . MET QB 69 40  ? 251.003 261.203 224.612 1.00 20.00 57  Ad 1 
+ATOM 330 C CA  . MET QB 69 40  ? 251.111 262.656 224.556 1.00 20.00 57  Ad 1 
+ATOM 331 C C   . MET QB 69 40  ? 250.015 263.350 225.354 1.00 20.00 57  Ad 1 
+ATOM 332 O O   . MET QB 69 40  ? 250.228 264.462 225.849 1.00 20.00 57  Ad 1 
+ATOM 333 C CB  . MET QB 69 40  ? 251.089 263.131 223.106 1.00 20.00 57  Ad 1 
+ATOM 334 C CG  . MET QB 69 40  ? 252.252 262.610 222.289 1.00 20.00 57  Ad 1 
+ATOM 335 S SD  . MET QB 69 40  ? 253.853 263.022 223.006 1.00 20.00 57  Ad 1 
+ATOM 336 C CE  . MET QB 69 40  ? 253.891 264.789 222.753 1.00 20.00 57  Ad 1 
+ATOM 337 N N   . GLY QB 69 41  ? 248.848 262.724 225.489 1.00 20.00 58  Ad 1 
+ATOM 338 C CA  . GLY QB 69 41  ? 247.785 263.234 226.321 1.00 20.00 58  Ad 1 
+ATOM 339 C C   . GLY QB 69 41  ? 246.668 263.937 225.578 1.00 20.00 58  Ad 1 
+ATOM 340 O O   . GLY QB 69 41  ? 245.583 264.110 226.145 1.00 20.00 58  Ad 1 
+ATOM 341 N N   . THR QB 69 42  ? 246.899 264.348 224.323 1.00 20.00 59  Ad 1 
+ATOM 342 C CA  . THR QB 69 42  ? 245.780 265.020 223.681 1.00 20.00 59  Ad 1 
+ATOM 343 C C   . THR QB 69 42  ? 244.902 264.018 222.932 1.00 20.00 59  Ad 1 
+ATOM 344 O O   . THR QB 69 42  ? 245.383 262.974 222.476 1.00 20.00 59  Ad 1 
+ATOM 345 C CB  . THR QB 69 42  ? 246.283 266.111 222.728 1.00 20.00 59  Ad 1 
+ATOM 346 O OG1 . THR QB 69 42  ? 245.171 266.808 222.152 1.00 20.00 59  Ad 1 
+ATOM 347 C CG2 . THR QB 69 42  ? 247.157 265.541 221.623 1.00 20.00 59  Ad 1 
+ATOM 348 N N   . PRO QB 69 43  ? 243.593 264.274 222.848 1.00 20.00 60  Ad 1 
+ATOM 349 C CA  . PRO QB 69 43  ? 242.731 263.365 222.078 1.00 20.00 60  Ad 1 
+ATOM 350 C C   . PRO QB 69 43  ? 242.906 263.491 220.577 1.00 20.00 60  Ad 1 
+ATOM 351 O O   . PRO QB 69 43  ? 242.650 262.521 219.855 1.00 20.00 60  Ad 1 
+ATOM 352 C CB  . PRO QB 69 43  ? 241.315 263.772 222.512 1.00 20.00 60  Ad 1 
+ATOM 353 C CG  . PRO QB 69 43  ? 241.497 264.434 223.832 1.00 20.00 60  Ad 1 
+ATOM 354 C CD  . PRO QB 69 43  ? 242.806 265.153 223.730 1.00 20.00 60  Ad 1 
+ATOM 355 N N   . ASP QB 69 44  ? 243.335 264.648 220.080 1.00 20.00 61  Ad 1 
+ATOM 356 C CA  . ASP QB 69 44  ? 243.405 264.875 218.642 1.00 20.00 61  Ad 1 
+ATOM 357 C C   . ASP QB 69 44  ? 244.700 264.285 218.095 1.00 20.00 61  Ad 1 
+ATOM 358 O O   . ASP QB 69 44  ? 245.795 264.717 218.471 1.00 20.00 61  Ad 1 
+ATOM 359 C CB  . ASP QB 69 44  ? 243.314 266.367 218.337 1.00 20.00 61  Ad 1 
+ATOM 360 C CG  . ASP QB 69 44  ? 242.967 266.649 216.888 1.00 20.00 61  Ad 1 
+ATOM 361 O OD1 . ASP QB 69 44  ? 242.768 265.687 216.117 1.00 20.00 61  Ad 1 
+ATOM 362 O OD2 . ASP QB 69 44  ? 242.887 267.840 216.520 1.00 20.00 61  Ad 1 
+ATOM 363 N N   . VAL QB 69 45  ? 244.573 263.298 217.210 1.00 20.00 62  Ad 1 
+ATOM 364 C CA  . VAL QB 69 45  ? 245.707 262.595 216.618 1.00 20.00 62  Ad 1 
+ATOM 365 C C   . VAL QB 69 45  ? 245.558 262.642 215.104 1.00 20.00 62  Ad 1 
+ATOM 366 O O   . VAL QB 69 45  ? 244.512 262.259 214.568 1.00 20.00 62  Ad 1 
+ATOM 367 C CB  . VAL QB 69 45  ? 245.792 261.137 217.110 1.00 20.00 62  Ad 1 
+ATOM 368 C CG1 . VAL QB 69 45  ? 246.904 260.389 216.393 1.00 20.00 62  Ad 1 
+ATOM 369 C CG2 . VAL QB 69 45  ? 246.004 261.078 218.614 1.00 20.00 62  Ad 1 
+ATOM 370 N N   . ARG QB 69 46  ? 246.599 263.107 214.417 1.00 20.00 63  Ad 1 
+ATOM 371 C CA  . ARG QB 69 46  ? 246.636 263.139 212.961 1.00 20.00 63  Ad 1 
+ATOM 372 C C   . ARG QB 69 46  ? 247.869 262.387 212.487 1.00 20.00 63  Ad 1 
+ATOM 373 O O   . ARG QB 69 46  ? 248.991 262.756 212.841 1.00 20.00 63  Ad 1 
+ATOM 374 C CB  . ARG QB 69 46  ? 246.678 264.573 212.418 1.00 20.00 63  Ad 1 
+ATOM 375 C CG  . ARG QB 69 46  ? 245.348 265.312 212.372 1.00 20.00 63  Ad 1 
+ATOM 376 C CD  . ARG QB 69 46  ? 244.986 265.917 213.712 1.00 20.00 63  Ad 1 
+ATOM 377 N NE  . ARG QB 69 46  ? 243.754 266.696 213.655 1.00 20.00 63  Ad 1 
+ATOM 378 C CZ  . ARG QB 69 46  ? 243.704 267.983 213.333 1.00 20.00 63  Ad 1 
+ATOM 379 N NH1 . ARG QB 69 46  ? 244.819 268.637 213.039 1.00 20.00 63  Ad 1 
+ATOM 380 N NH2 . ARG QB 69 46  ? 242.540 268.615 213.305 1.00 20.00 63  Ad 1 
+ATOM 381 N N   . ILE QB 69 47  ? 247.667 261.343 211.686 1.00 20.00 64  Ad 1 
+ATOM 382 C CA  . ILE QB 69 47  ? 248.778 260.588 211.125 1.00 20.00 64  Ad 1 
+ATOM 383 C C   . ILE QB 69 47  ? 248.901 260.935 209.647 1.00 20.00 64  Ad 1 
+ATOM 384 O O   . ILE QB 69 47  ? 247.951 261.392 209.008 1.00 20.00 64  Ad 1 
+ATOM 385 C CB  . ILE QB 69 47  ? 248.620 259.068 211.331 1.00 20.00 64  Ad 1 
+ATOM 386 C CG1 . ILE QB 69 47  ? 247.406 258.536 210.577 1.00 20.00 64  Ad 1 
+ATOM 387 C CG2 . ILE QB 69 47  ? 248.479 258.745 212.807 1.00 20.00 64  Ad 1 
+ATOM 388 C CD1 . ILE QB 69 47  ? 247.321 257.030 210.584 1.00 20.00 64  Ad 1 
+ATOM 389 N N   . ASP QB 69 48  ? 250.095 260.721 209.108 1.00 20.00 65  Ad 1 
+ATOM 390 C CA  . ASP QB 69 48  ? 250.443 261.207 207.781 1.00 20.00 65  Ad 1 
+ATOM 391 C C   . ASP QB 69 48  ? 250.283 260.126 206.718 1.00 20.00 65  Ad 1 
+ATOM 392 O O   . ASP QB 69 48  ? 250.086 258.942 207.005 1.00 20.00 65  Ad 1 
+ATOM 393 C CB  . ASP QB 69 48  ? 251.876 261.746 207.768 1.00 20.00 65  Ad 1 
+ATOM 394 C CG  . ASP QB 69 48  ? 252.008 263.059 208.508 1.00 20.00 65  Ad 1 
+ATOM 395 O OD1 . ASP QB 69 48  ? 251.015 263.813 208.555 1.00 20.00 65  Ad 1 
+ATOM 396 O OD2 . ASP QB 69 48  ? 253.103 263.342 209.035 1.00 20.00 65  Ad 1 
+ATOM 397 N N   . THR QB 69 49  ? 250.391 260.566 205.462 1.00 20.00 66  Ad 1 
+ATOM 398 C CA  . THR QB 69 49  ? 250.268 259.667 204.321 1.00 20.00 66  Ad 1 
+ATOM 399 C C   . THR QB 69 49  ? 251.472 258.734 204.220 1.00 20.00 66  Ad 1 
+ATOM 400 O O   . THR QB 69 49  ? 251.340 257.596 203.755 1.00 20.00 66  Ad 1 
+ATOM 401 C CB  . THR QB 69 49  ? 250.096 260.499 203.045 1.00 20.00 66  Ad 1 
+ATOM 402 O OG1 . THR QB 69 49  ? 249.039 261.443 203.245 1.00 20.00 66  Ad 1 
+ATOM 403 C CG2 . THR QB 69 49  ? 249.722 259.628 201.851 1.00 20.00 66  Ad 1 
+ATOM 404 N N   . ARG QB 69 50  ? 252.641 259.183 204.686 1.00 20.00 67  Ad 1 
+ATOM 405 C CA  . ARG QB 69 50  ? 253.807 258.306 204.731 1.00 20.00 67  Ad 1 
+ATOM 406 C C   . ARG QB 69 50  ? 253.609 257.177 205.737 1.00 20.00 67  Ad 1 
+ATOM 407 O O   . ARG QB 69 50  ? 253.968 256.025 205.463 1.00 20.00 67  Ad 1 
+ATOM 408 C CB  . ARG QB 69 50  ? 255.060 259.114 205.066 1.00 20.00 67  Ad 1 
+ATOM 409 C CG  . ARG QB 69 50  ? 255.466 260.108 203.989 1.00 20.00 67  Ad 1 
+ATOM 410 C CD  . ARG QB 69 50  ? 256.706 260.888 204.398 1.00 20.00 67  Ad 1 
+ATOM 411 N NE  . ARG QB 69 50  ? 257.885 260.032 204.484 1.00 20.00 67  Ad 1 
+ATOM 412 C CZ  . ARG QB 69 50  ? 259.055 260.419 204.982 1.00 20.00 67  Ad 1 
+ATOM 413 N NH1 . ARG QB 69 50  ? 259.204 261.653 205.444 1.00 20.00 67  Ad 1 
+ATOM 414 N NH2 . ARG QB 69 50  ? 260.075 259.573 205.021 1.00 20.00 67  Ad 1 
+ATOM 415 N N   . LEU QB 69 51  ? 253.003 257.478 206.889 1.00 20.00 68  Ad 1 
+ATOM 416 C CA  . LEU QB 69 51  ? 252.687 256.428 207.851 1.00 20.00 68  Ad 1 
+ATOM 417 C C   . LEU QB 69 51  ? 251.563 255.536 207.338 1.00 20.00 68  Ad 1 
+ATOM 418 O O   . LEU QB 69 51  ? 251.544 254.336 207.639 1.00 20.00 68  Ad 1 
+ATOM 419 C CB  . LEU QB 69 51  ? 252.336 257.056 209.205 1.00 20.00 68  Ad 1 
+ATOM 420 C CG  . LEU QB 69 51  ? 252.269 256.250 210.514 1.00 20.00 68  Ad 1 
+ATOM 421 C CD1 . LEU QB 69 51  ? 250.950 255.506 210.738 1.00 20.00 68  Ad 1 
+ATOM 422 C CD2 . LEU QB 69 51  ? 253.440 255.283 210.603 1.00 20.00 68  Ad 1 
+ATOM 423 N N   . ASN QB 69 52  ? 250.638 256.105 206.556 1.00 20.00 69  Ad 1 
+ATOM 424 C CA  . ASN QB 69 52  ? 249.602 255.313 205.896 1.00 20.00 69  Ad 1 
+ATOM 425 C C   . ASN QB 69 52  ? 250.214 254.292 204.942 1.00 20.00 69  Ad 1 
+ATOM 426 O O   . ASN QB 69 52  ? 249.832 253.115 204.953 1.00 20.00 69  Ad 1 
+ATOM 427 C CB  . ASN QB 69 52  ? 248.650 256.248 205.146 1.00 20.00 69  Ad 1 
+ATOM 428 C CG  . ASN QB 69 52  ? 247.379 255.560 204.681 1.00 20.00 69  Ad 1 
+ATOM 429 O OD1 . ASN QB 69 52  ? 247.138 254.397 204.981 1.00 20.00 69  Ad 1 
+ATOM 430 N ND2 . ASN QB 69 52  ? 246.570 256.281 203.918 1.00 20.00 69  Ad 1 
+ATOM 431 N N   . LYS QB 69 53  ? 251.177 254.728 204.125 1.00 20.00 70  Ad 1 
+ATOM 432 C CA  . LYS QB 69 53  ? 251.897 253.818 203.238 1.00 20.00 70  Ad 1 
+ATOM 433 C C   . LYS QB 69 53  ? 252.711 252.793 204.015 1.00 20.00 70  Ad 1 
+ATOM 434 O O   . LYS QB 69 53  ? 252.782 251.628 203.608 1.00 20.00 70  Ad 1 
+ATOM 435 C CB  . LYS QB 69 53  ? 252.830 254.598 202.313 1.00 20.00 70  Ad 1 
+ATOM 436 C CG  . LYS QB 69 53  ? 252.152 255.461 201.270 1.00 20.00 70  Ad 1 
+ATOM 437 C CD  . LYS QB 69 53  ? 253.206 256.147 200.413 1.00 20.00 70  Ad 1 
+ATOM 438 C CE  . LYS QB 69 53  ? 252.590 257.060 199.371 1.00 20.00 70  Ad 1 
+ATOM 439 N NZ  . LYS QB 69 53  ? 253.627 257.744 198.549 1.00 20.00 70  Ad 1 
+ATOM 440 N N   . ALA QB 69 54  ? 253.324 253.204 205.129 1.00 20.00 71  Ad 1 
+ATOM 441 C CA  . ALA QB 69 54  ? 254.166 252.290 205.895 1.00 20.00 71  Ad 1 
+ATOM 442 C C   . ALA QB 69 54  ? 253.341 251.218 206.595 1.00 20.00 71  Ad 1 
+ATOM 443 O O   . ALA QB 69 54  ? 253.818 250.096 206.797 1.00 20.00 71  Ad 1 
+ATOM 444 C CB  . ALA QB 69 54  ? 255.000 253.072 206.908 1.00 20.00 71  Ad 1 
+ATOM 445 N N   . VAL QB 69 55  ? 252.104 251.538 206.972 1.00 20.00 72  Ad 1 
+ATOM 446 C CA  . VAL QB 69 55  ? 251.236 250.522 207.559 1.00 20.00 72  Ad 1 
+ATOM 447 C C   . VAL QB 69 55  ? 250.640 249.629 206.476 1.00 20.00 72  Ad 1 
+ATOM 448 O O   . VAL QB 69 55  ? 250.697 248.397 206.567 1.00 20.00 72  Ad 1 
+ATOM 449 C CB  . VAL QB 69 55  ? 250.143 251.177 208.424 1.00 20.00 72  Ad 1 
+ATOM 450 C CG1 . VAL QB 69 55  ? 249.124 250.145 208.870 1.00 20.00 72  Ad 1 
+ATOM 451 C CG2 . VAL QB 69 55  ? 250.766 251.833 209.641 1.00 20.00 72  Ad 1 
+ATOM 452 N N   . TRP QB 69 56  ? 250.082 250.227 205.422 1.00 20.00 73  Ad 1 
+ATOM 453 C CA  . TRP QB 69 56  ? 249.370 249.485 204.391 1.00 20.00 73  Ad 1 
+ATOM 454 C C   . TRP QB 69 56  ? 250.267 249.045 203.239 1.00 20.00 73  Ad 1 
+ATOM 455 O O   . TRP QB 69 56  ? 249.757 248.741 202.157 1.00 20.00 73  Ad 1 
+ATOM 456 C CB  . TRP QB 69 56  ? 248.215 250.333 203.859 1.00 20.00 73  Ad 1 
+ATOM 457 C CG  . TRP QB 69 56  ? 247.128 250.519 204.853 1.00 20.00 73  Ad 1 
+ATOM 458 C CD1 . TRP QB 69 56  ? 247.077 251.460 205.830 1.00 20.00 73  Ad 1 
+ATOM 459 C CD2 . TRP QB 69 56  ? 245.903 249.785 204.939 1.00 20.00 73  Ad 1 
+ATOM 460 N NE1 . TRP QB 69 56  ? 245.914 251.343 206.543 1.00 20.00 73  Ad 1 
+ATOM 461 C CE2 . TRP QB 69 56  ? 245.172 250.322 206.014 1.00 20.00 73  Ad 1 
+ATOM 462 C CE3 . TRP QB 69 56  ? 245.359 248.718 204.222 1.00 20.00 73  Ad 1 
+ATOM 463 C CZ2 . TRP QB 69 56  ? 243.927 249.831 206.390 1.00 20.00 73  Ad 1 
+ATOM 464 C CZ3 . TRP QB 69 56  ? 244.122 248.234 204.596 1.00 20.00 73  Ad 1 
+ATOM 465 C CH2 . TRP QB 69 56  ? 243.421 248.787 205.670 1.00 20.00 73  Ad 1 
+ATOM 466 N N   . ALA QB 69 57  ? 251.584 248.999 203.441 1.00 20.00 74  Ad 1 
+ATOM 467 C CA  . ALA QB 69 57  ? 252.484 248.625 202.358 1.00 20.00 74  Ad 1 
+ATOM 468 C C   . ALA QB 69 57  ? 252.494 247.130 202.075 1.00 20.00 74  Ad 1 
+ATOM 469 O O   . ALA QB 69 57  ? 253.020 246.717 201.037 1.00 20.00 74  Ad 1 
+ATOM 470 C CB  . ALA QB 69 57  ? 253.907 249.091 202.668 1.00 20.00 74  Ad 1 
+ATOM 471 N N   . LYS QB 69 58  ? 251.932 246.313 202.960 1.00 20.00 75  Ad 1 
+ATOM 472 C CA  . LYS QB 69 58  ? 251.963 244.864 202.811 1.00 20.00 75  Ad 1 
+ATOM 473 C C   . LYS QB 69 58  ? 250.579 244.262 203.010 1.00 20.00 75  Ad 1 
+ATOM 474 O O   . LYS QB 69 58  ? 250.430 243.177 203.577 1.00 20.00 75  Ad 1 
+ATOM 475 C CB  . LYS QB 69 58  ? 252.962 244.238 203.779 1.00 20.00 75  Ad 1 
+ATOM 476 C CG  . LYS QB 69 58  ? 254.423 244.490 203.458 1.00 20.00 75  Ad 1 
+ATOM 477 C CD  . LYS QB 69 58  ? 255.311 244.003 204.593 1.00 20.00 75  Ad 1 
+ATOM 478 C CE  . LYS QB 69 58  ? 255.297 242.489 204.698 1.00 20.00 75  Ad 1 
+ATOM 479 N NZ  . LYS QB 69 58  ? 256.234 242.001 205.746 1.00 20.00 75  Ad 1 
+ATOM 480 N N   . GLY QB 69 59  ? 249.545 244.956 202.553 1.00 20.00 76  Ad 1 
+ATOM 481 C CA  . GLY QB 69 59  ? 248.206 244.400 202.553 1.00 20.00 76  Ad 1 
+ATOM 482 C C   . GLY QB 69 59  ? 247.461 244.610 203.857 1.00 20.00 76  Ad 1 
+ATOM 483 O O   . GLY QB 69 59  ? 247.751 245.508 204.652 1.00 20.00 76  Ad 1 
+ATOM 484 N N   . ILE QB 69 60  ? 246.473 243.745 204.071 1.00 20.00 77  Ad 1 
+ATOM 485 C CA  . ILE QB 69 60  ? 245.600 243.839 205.233 1.00 20.00 77  Ad 1 
+ATOM 486 C C   . ILE QB 69 60  ? 245.980 242.876 206.348 1.00 20.00 77  Ad 1 
+ATOM 487 O O   . ILE QB 69 60  ? 245.690 243.170 207.518 1.00 20.00 77  Ad 1 
+ATOM 488 C CB  . ILE QB 69 60  ? 244.124 243.626 204.841 1.00 20.00 77  Ad 1 
+ATOM 489 C CG1 . ILE QB 69 60  ? 243.949 242.273 204.146 1.00 20.00 77  Ad 1 
+ATOM 490 C CG2 . ILE QB 69 60  ? 243.639 244.750 203.965 1.00 20.00 77  Ad 1 
+ATOM 491 C CD1 . ILE QB 69 60  ? 242.522 241.837 203.989 1.00 20.00 77  Ad 1 
+ATOM 492 N N   . ARG QB 69 61  ? 246.607 241.744 206.037 1.00 20.00 78  Ad 1 
+ATOM 493 C CA  . ARG QB 69 61  ? 246.858 240.715 207.030 1.00 20.00 78  Ad 1 
+ATOM 494 C C   . ARG QB 69 61  ? 248.332 240.498 207.321 1.00 20.00 78  Ad 1 
+ATOM 495 O O   . ARG QB 69 61  ? 248.660 239.917 208.359 1.00 20.00 78  Ad 1 
+ATOM 496 C CB  . ARG QB 69 61  ? 246.226 239.389 206.583 1.00 20.00 78  Ad 1 
+ATOM 497 C CG  . ARG QB 69 61  ? 246.783 238.835 205.287 1.00 20.00 78  Ad 1 
+ATOM 498 C CD  . ARG QB 69 61  ? 246.026 237.590 204.857 1.00 20.00 78  Ad 1 
+ATOM 499 N NE  . ARG QB 69 61  ? 246.563 237.027 203.623 1.00 20.00 78  Ad 1 
+ATOM 500 C CZ  . ARG QB 69 61  ? 246.103 235.923 203.044 1.00 20.00 78  Ad 1 
+ATOM 501 N NH1 . ARG QB 69 61  ? 245.093 235.260 203.588 1.00 20.00 78  Ad 1 
+ATOM 502 N NH2 . ARG QB 69 61  ? 246.653 235.482 201.922 1.00 20.00 78  Ad 1 
+ATOM 503 N N   . ASN QB 69 62  ? 249.219 240.938 206.441 1.00 20.00 79  Ad 1 
+ATOM 504 C CA  . ASN QB 69 62  ? 250.652 240.909 206.713 1.00 20.00 79  Ad 1 
+ATOM 505 C C   . ASN QB 69 62  ? 251.122 242.278 207.201 1.00 20.00 79  Ad 1 
+ATOM 506 O O   . ASN QB 69 62  ? 251.909 242.964 206.558 1.00 20.00 79  Ad 1 
+ATOM 507 C CB  . ASN QB 69 62  ? 251.411 240.462 205.471 1.00 20.00 79  Ad 1 
+ATOM 508 C CG  . ASN QB 69 62  ? 251.205 238.995 205.169 1.00 20.00 79  Ad 1 
+ATOM 509 O OD1 . ASN QB 69 62  ? 251.230 238.159 206.069 1.00 20.00 79  Ad 1 
+ATOM 510 N ND2 . ASN QB 69 62  ? 251.004 238.673 203.897 1.00 20.00 79  Ad 1 
+ATOM 511 N N   . VAL QB 69 63  ? 250.602 242.664 208.358 1.00 20.00 80  Ad 1 
+ATOM 512 C CA  . VAL QB 69 63  ? 250.958 243.944 208.983 1.00 20.00 80  Ad 1 
+ATOM 513 C C   . VAL QB 69 63  ? 252.417 243.892 209.428 1.00 20.00 80  Ad 1 
+ATOM 514 O O   . VAL QB 69 63  ? 252.841 242.876 210.008 1.00 20.00 80  Ad 1 
+ATOM 515 C CB  . VAL QB 69 63  ? 250.025 244.227 210.164 1.00 20.00 80  Ad 1 
+ATOM 516 C CG1 . VAL QB 69 63  ? 250.427 245.489 210.904 1.00 20.00 80  Ad 1 
+ATOM 517 C CG2 . VAL QB 69 63  ? 248.590 244.334 209.681 1.00 20.00 80  Ad 1 
+ATOM 518 N N   . PRO QB 69 64  ? 253.227 244.915 209.136 1.00 20.00 81  Ad 1 
+ATOM 519 C CA  . PRO QB 69 64  ? 254.610 244.921 209.627 1.00 20.00 81  Ad 1 
+ATOM 520 C C   . PRO QB 69 64  ? 254.657 245.002 211.144 1.00 20.00 81  Ad 1 
+ATOM 521 O O   . PRO QB 69 64  ? 253.844 245.678 211.777 1.00 20.00 81  Ad 1 
+ATOM 522 C CB  . PRO QB 69 64  ? 255.217 246.165 208.970 1.00 20.00 81  Ad 1 
+ATOM 523 C CG  . PRO QB 69 64  ? 254.056 247.034 208.654 1.00 20.00 81  Ad 1 
+ATOM 524 C CD  . PRO QB 69 64  ? 252.937 246.097 208.308 1.00 20.00 81  Ad 1 
+ATOM 525 N N   . TYR QB 69 65  ? 255.626 244.291 211.718 1.00 20.00 82  Ad 1 
+ATOM 526 C CA  . TYR QB 69 65  ? 255.573 243.942 213.132 1.00 20.00 82  Ad 1 
+ATOM 527 C C   . TYR QB 69 65  ? 255.937 245.121 214.021 1.00 20.00 82  Ad 1 
+ATOM 528 O O   . TYR QB 69 65  ? 255.359 245.291 215.099 1.00 20.00 82  Ad 1 
+ATOM 529 C CB  . TYR QB 69 65  ? 256.508 242.763 213.407 1.00 20.00 82  Ad 1 
+ATOM 530 C CG  . TYR QB 69 65  ? 256.101 241.460 212.745 1.00 20.00 82  Ad 1 
+ATOM 531 C CD1 . TYR QB 69 65  ? 254.799 241.246 212.303 1.00 20.00 82  Ad 1 
+ATOM 532 C CD2 . TYR QB 69 65  ? 257.033 240.451 212.542 1.00 20.00 82  Ad 1 
+ATOM 533 C CE1 . TYR QB 69 65  ? 254.438 240.060 211.691 1.00 20.00 82  Ad 1 
+ATOM 534 C CE2 . TYR QB 69 65  ? 256.682 239.263 211.934 1.00 20.00 82  Ad 1 
+ATOM 535 C CZ  . TYR QB 69 65  ? 255.385 239.072 211.511 1.00 20.00 82  Ad 1 
+ATOM 536 O OH  . TYR QB 69 65  ? 255.038 237.889 210.904 1.00 20.00 82  Ad 1 
+ATOM 537 N N   . ARG QB 69 66  ? 256.883 245.945 213.585 1.00 20.00 83  Ad 1 
+ATOM 538 C CA  . ARG QB 69 66  ? 257.375 247.057 214.379 1.00 20.00 83  Ad 1 
+ATOM 539 C C   . ARG QB 69 66  ? 257.606 248.240 213.456 1.00 20.00 83  Ad 1 
+ATOM 540 O O   . ARG QB 69 66  ? 258.117 248.074 212.346 1.00 20.00 83  Ad 1 
+ATOM 541 C CB  . ARG QB 69 66  ? 258.661 246.666 215.110 1.00 20.00 83  Ad 1 
+ATOM 542 C CG  . ARG QB 69 66  ? 259.202 247.691 216.078 1.00 20.00 83  Ad 1 
+ATOM 543 C CD  . ARG QB 69 66  ? 260.414 247.129 216.805 1.00 20.00 83  Ad 1 
+ATOM 544 N NE  . ARG QB 69 66  ? 260.059 245.995 217.658 1.00 20.00 83  Ad 1 
+ATOM 545 C CZ  . ARG QB 69 66  ? 260.472 244.745 217.465 1.00 20.00 83  Ad 1 
+ATOM 546 N NH1 . ARG QB 69 66  ? 261.266 244.457 216.443 1.00 20.00 83  Ad 1 
+ATOM 547 N NH2 . ARG QB 69 66  ? 260.093 243.784 218.295 1.00 20.00 83  Ad 1 
+ATOM 548 N N   . ILE QB 69 67  ? 257.202 249.427 213.900 1.00 20.00 84  Ad 1 
+ATOM 549 C CA  . ILE QB 69 67  ? 257.255 250.635 213.084 1.00 20.00 84  Ad 1 
+ATOM 550 C C   . ILE QB 69 67  ? 257.836 251.768 213.916 1.00 20.00 84  Ad 1 
+ATOM 551 O O   . ILE QB 69 67  ? 257.338 252.065 215.007 1.00 20.00 84  Ad 1 
+ATOM 552 C CB  . ILE QB 69 67  ? 255.866 251.014 212.527 1.00 20.00 84  Ad 1 
+ATOM 553 C CG1 . ILE QB 69 67  ? 255.437 250.038 211.429 1.00 20.00 84  Ad 1 
+ATOM 554 C CG2 . ILE QB 69 67  ? 255.849 252.425 211.990 1.00 20.00 84  Ad 1 
+ATOM 555 C CD1 . ILE QB 69 67  ? 254.040 250.263 210.917 1.00 20.00 84  Ad 1 
+ATOM 556 N N   . ARG QB 69 68  ? 258.896 252.390 213.404 1.00 20.00 85  Ad 1 
+ATOM 557 C CA  . ARG QB 69 68  ? 259.522 253.541 214.043 1.00 20.00 85  Ad 1 
+ATOM 558 C C   . ARG QB 69 68  ? 258.726 254.799 213.711 1.00 20.00 85  Ad 1 
+ATOM 559 O O   . ARG QB 69 68  ? 258.632 255.186 212.542 1.00 20.00 85  Ad 1 
+ATOM 560 C CB  . ARG QB 69 68  ? 260.965 253.662 213.560 1.00 20.00 85  Ad 1 
+ATOM 561 C CG  . ARG QB 69 68  ? 261.779 254.808 214.132 1.00 20.00 85  Ad 1 
+ATOM 562 C CD  . ARG QB 69 68  ? 262.081 254.620 215.603 1.00 20.00 85  Ad 1 
+ATOM 563 N NE  . ARG QB 69 68  ? 263.054 255.597 216.079 1.00 20.00 85  Ad 1 
+ATOM 564 C CZ  . ARG QB 69 68  ? 263.366 255.789 217.357 1.00 20.00 85  Ad 1 
+ATOM 565 N NH1 . ARG QB 69 68  ? 262.769 255.083 218.304 1.00 20.00 85  Ad 1 
+ATOM 566 N NH2 . ARG QB 69 68  ? 264.271 256.696 217.687 1.00 20.00 85  Ad 1 
+ATOM 567 N N   . VAL QB 69 69  ? 258.161 255.441 214.734 1.00 20.00 86  Ad 1 
+ATOM 568 C CA  . VAL QB 69 69  ? 257.299 256.601 214.546 1.00 20.00 86  Ad 1 
+ATOM 569 C C   . VAL QB 69 69  ? 257.895 257.806 215.260 1.00 20.00 86  Ad 1 
+ATOM 570 O O   . VAL QB 69 69  ? 258.742 257.685 216.146 1.00 20.00 86  Ad 1 
+ATOM 571 C CB  . VAL QB 69 69  ? 255.862 256.347 215.045 1.00 20.00 86  Ad 1 
+ATOM 572 C CG1 . VAL QB 69 69  ? 255.182 255.299 214.202 1.00 20.00 86  Ad 1 
+ATOM 573 C CG2 . VAL QB 69 69  ? 255.884 255.906 216.492 1.00 20.00 86  Ad 1 
+ATOM 574 N N   . ARG QB 69 70  ? 257.428 258.986 214.862 1.00 20.00 87  Ad 1 
+ATOM 575 C CA  . ARG QB 69 70  ? 257.804 260.239 215.500 1.00 20.00 87  Ad 1 
+ATOM 576 C C   . ARG QB 69 70  ? 256.544 261.039 215.786 1.00 20.00 87  Ad 1 
+ATOM 577 O O   . ARG QB 69 70  ? 255.724 261.253 214.888 1.00 20.00 87  Ad 1 
+ATOM 578 C CB  . ARG QB 69 70  ? 258.762 261.050 214.624 1.00 20.00 87  Ad 1 
+ATOM 579 C CG  . ARG QB 69 70  ? 259.198 262.360 215.252 1.00 20.00 87  Ad 1 
+ATOM 580 C CD  . ARG QB 69 70  ? 260.157 263.131 214.359 1.00 20.00 87  Ad 1 
+ATOM 581 N NE  . ARG QB 69 70  ? 261.451 262.470 214.236 1.00 20.00 87  Ad 1 
+ATOM 582 C CZ  . ARG QB 69 70  ? 262.402 262.845 213.388 1.00 20.00 87  Ad 1 
+ATOM 583 N NH1 . ARG QB 69 70  ? 262.204 263.879 212.583 1.00 20.00 87  Ad 1 
+ATOM 584 N NH2 . ARG QB 69 70  ? 263.550 262.184 213.343 1.00 20.00 87  Ad 1 
+ATOM 585 N N   . LEU QB 69 71  ? 256.397 261.484 217.029 1.00 20.00 88  Ad 1 
+ATOM 586 C CA  . LEU QB 69 71  ? 255.206 262.174 217.500 1.00 20.00 88  Ad 1 
+ATOM 587 C C   . LEU QB 69 71  ? 255.584 263.601 217.865 1.00 20.00 88  Ad 1 
+ATOM 588 O O   . LEU QB 69 71  ? 256.434 263.817 218.736 1.00 20.00 88  Ad 1 
+ATOM 589 C CB  . LEU QB 69 71  ? 254.597 261.458 218.707 1.00 20.00 88  Ad 1 
+ATOM 590 C CG  . LEU QB 69 71  ? 253.701 260.229 218.516 1.00 20.00 88  Ad 1 
+ATOM 591 C CD1 . LEU QB 69 71  ? 254.468 258.990 218.086 1.00 20.00 88  Ad 1 
+ATOM 592 C CD2 . LEU QB 69 71  ? 252.938 259.943 219.795 1.00 20.00 88  Ad 1 
+ATOM 593 N N   . SER QB 69 72  ? 254.955 264.565 217.199 1.00 20.00 89  Ad 1 
+ATOM 594 C CA  . SER QB 69 72  ? 255.150 265.983 217.464 1.00 20.00 89  Ad 1 
+ATOM 595 C C   . SER QB 69 72  ? 253.843 266.558 217.984 1.00 20.00 89  Ad 1 
+ATOM 596 O O   . SER QB 69 72  ? 252.777 266.269 217.432 1.00 20.00 89  Ad 1 
+ATOM 597 C CB  . SER QB 69 72  ? 255.576 266.729 216.196 1.00 20.00 89  Ad 1 
+ATOM 598 O OG  . SER QB 69 72  ? 256.797 266.232 215.683 1.00 20.00 89  Ad 1 
+ATOM 599 N N   . ARG QB 69 73  ? 253.916 267.369 219.035 1.00 20.00 90  Ad 1 
+ATOM 600 C CA  . ARG QB 69 73  ? 252.732 268.030 219.572 1.00 20.00 90  Ad 1 
+ATOM 601 C C   . ARG QB 69 73  ? 252.793 269.506 219.209 1.00 20.00 90  Ad 1 
+ATOM 602 O O   . ARG QB 69 73  ? 253.795 270.172 219.480 1.00 20.00 90  Ad 1 
+ATOM 603 C CB  . ARG QB 69 73  ? 252.629 267.836 221.084 1.00 20.00 90  Ad 1 
+ATOM 604 C CG  . ARG QB 69 73  ? 251.345 268.362 221.695 1.00 20.00 90  Ad 1 
+ATOM 605 C CD  . ARG QB 69 73  ? 251.221 267.970 223.159 1.00 20.00 90  Ad 1 
+ATOM 606 N NE  . ARG QB 69 73  ? 252.225 268.602 224.007 1.00 20.00 90  Ad 1 
+ATOM 607 C CZ  . ARG QB 69 73  ? 252.410 268.298 225.287 1.00 20.00 90  Ad 1 
+ATOM 608 N NH1 . ARG QB 69 73  ? 251.656 267.373 225.865 1.00 20.00 90  Ad 1 
+ATOM 609 N NH2 . ARG QB 69 73  ? 253.344 268.920 225.991 1.00 20.00 90  Ad 1 
+ATOM 610 N N   . LYS QB 69 74  ? 251.740 270.006 218.572 1.00 20.00 91  Ad 1 
+ATOM 611 C CA  . LYS QB 69 74  ? 251.672 271.394 218.142 1.00 20.00 91  Ad 1 
+ATOM 612 C C   . LYS QB 69 74  ? 250.325 271.977 218.539 1.00 20.00 91  Ad 1 
+ATOM 613 O O   . LYS QB 69 74  ? 249.382 271.253 218.867 1.00 20.00 91  Ad 1 
+ATOM 614 C CB  . LYS QB 69 74  ? 251.882 271.526 216.628 1.00 20.00 91  Ad 1 
+ATOM 615 C CG  . LYS QB 69 74  ? 253.280 271.174 216.150 1.00 20.00 91  Ad 1 
+ATOM 616 C CD  . LYS QB 69 74  ? 253.440 271.465 214.670 1.00 20.00 91  Ad 1 
+ATOM 617 C CE  . LYS QB 69 74  ? 252.700 270.440 213.827 1.00 20.00 91  Ad 1 
+ATOM 618 N NZ  . LYS QB 69 74  ? 252.943 270.642 212.373 1.00 20.00 91  Ad 1 
+ATOM 619 N N   . ARG QB 69 75  ? 250.238 273.300 218.500 1.00 20.00 92  Ad 1 
+ATOM 620 C CA  . ARG QB 69 75  ? 248.999 273.986 218.824 1.00 20.00 92  Ad 1 
+ATOM 621 C C   . ARG QB 69 75  ? 248.179 274.230 217.563 1.00 20.00 92  Ad 1 
+ATOM 622 O O   . ARG QB 69 75  ? 248.683 274.170 216.440 1.00 20.00 92  Ad 1 
+ATOM 623 C CB  . ARG QB 69 75  ? 249.283 275.310 219.534 1.00 20.00 92  Ad 1 
+ATOM 624 C CG  . ARG QB 69 75  ? 249.996 276.340 218.678 1.00 20.00 92  Ad 1 
+ATOM 625 C CD  . ARG QB 69 75  ? 250.293 277.599 219.478 1.00 20.00 92  Ad 1 
+ATOM 626 N NE  . ARG QB 69 75  ? 250.966 278.615 218.674 1.00 20.00 92  Ad 1 
+ATOM 627 C CZ  . ARG QB 69 75  ? 251.324 279.812 219.128 1.00 20.00 92  Ad 1 
+ATOM 628 N NH1 . ARG QB 69 75  ? 251.075 280.148 220.387 1.00 20.00 92  Ad 1 
+ATOM 629 N NH2 . ARG QB 69 75  ? 251.932 280.674 218.325 1.00 20.00 92  Ad 1 
+ATOM 630 N N   . ASN QB 69 76  ? 246.894 274.507 217.765 1.00 20.00 93  Ad 1 
+ATOM 631 C CA  . ASN QB 69 76  ? 245.953 274.734 216.679 1.00 20.00 93  Ad 1 
+ATOM 632 C C   . ASN QB 69 76  ? 245.465 276.174 216.731 1.00 20.00 93  Ad 1 
+ATOM 633 O O   . ASN QB 69 76  ? 245.231 276.723 217.812 1.00 20.00 93  Ad 1 
+ATOM 634 C CB  . ASN QB 69 76  ? 244.765 273.765 216.772 1.00 20.00 93  Ad 1 
+ATOM 635 C CG  . ASN QB 69 76  ? 243.920 273.736 215.507 1.00 20.00 93  Ad 1 
+ATOM 636 O OD1 . ASN QB 69 76  ? 244.203 274.430 214.529 1.00 20.00 93  Ad 1 
+ATOM 637 N ND2 . ASN QB 69 76  ? 242.871 272.921 215.523 1.00 20.00 93  Ad 1 
+ATOM 638 N N   . GLU QB 69 77  ? 245.320 276.784 215.555 1.00 20.00 94  Ad 1 
+ATOM 639 C CA  . GLU QB 69 77  ? 244.808 278.145 215.446 1.00 20.00 94  Ad 1 
+ATOM 640 C C   . GLU QB 69 77  ? 243.707 278.209 214.395 1.00 20.00 94  Ad 1 
+ATOM 641 O O   . GLU QB 69 77  ? 243.269 277.162 213.903 1.00 20.00 94  Ad 1 
+ATOM 642 C CB  . GLU QB 69 77  ? 245.935 279.121 215.101 1.00 20.00 94  Ad 1 
+ATOM 643 C CG  . GLU QB 69 77  ? 246.963 279.309 216.208 1.00 20.00 94  Ad 1 
+ATOM 644 C CD  . GLU QB 69 77  ? 248.077 280.257 215.816 1.00 20.00 94  Ad 1 
+ATOM 645 O OE1 . GLU QB 69 77  ? 248.119 280.677 214.641 1.00 20.00 94  Ad 1 
+ATOM 646 O OE2 . GLU QB 69 77  ? 248.914 280.580 216.685 1.00 20.00 94  Ad 1 
+ATOM 647 N N   . ASP QB 69 78  ? 243.267 279.430 214.058 1.00 20.00 95  Ad 1 
+ATOM 648 C CA  . ASP QB 69 78  ? 242.279 279.720 213.011 1.00 20.00 95  Ad 1 
+ATOM 649 C C   . ASP QB 69 78  ? 240.949 279.007 213.287 1.00 20.00 95  Ad 1 
+ATOM 650 O O   . ASP QB 69 78  ? 240.558 278.066 212.589 1.00 20.00 95  Ad 1 
+ATOM 651 C CB  . ASP QB 69 78  ? 242.824 279.373 211.618 1.00 20.00 95  Ad 1 
+ATOM 652 C CG  . ASP QB 69 78  ? 243.943 280.298 211.186 1.00 20.00 95  Ad 1 
+ATOM 653 O OD1 . ASP QB 69 78  ? 243.952 281.467 211.626 1.00 20.00 95  Ad 1 
+ATOM 654 O OD2 . ASP QB 69 78  ? 244.813 279.857 210.406 1.00 20.00 95  Ad 1 
+ATOM 655 N N   . GLU QB 69 79  ? 240.292 279.479 214.354 1.00 20.00 96  Ad 1 
+ATOM 656 C CA  . GLU QB 69 79  ? 239.070 278.901 214.929 1.00 20.00 96  Ad 1 
+ATOM 657 C C   . GLU QB 69 79  ? 239.312 277.445 215.340 1.00 20.00 96  Ad 1 
+ATOM 658 O O   . GLU QB 69 79  ? 238.748 276.495 214.793 1.00 20.00 96  Ad 1 
+ATOM 659 C CB  . GLU QB 69 79  ? 237.867 279.030 213.982 1.00 20.00 96  Ad 1 
+ATOM 660 C CG  . GLU QB 69 79  ? 237.398 280.456 213.753 1.00 20.00 96  Ad 1 
+ATOM 661 C CD  . GLU QB 69 79  ? 236.217 280.533 212.805 1.00 20.00 96  Ad 1 
+ATOM 662 O OE1 . GLU QB 69 79  ? 235.846 279.487 212.231 1.00 20.00 96  Ad 1 
+ATOM 663 O OE2 . GLU QB 69 79  ? 235.661 281.637 212.633 1.00 20.00 96  Ad 1 
+ATOM 664 N N   . ASP QB 69 80  ? 240.192 277.314 216.329 1.00 20.00 97  Ad 1 
+ATOM 665 C CA  . ASP QB 69 80  ? 240.687 276.025 216.779 1.00 20.00 97  Ad 1 
+ATOM 666 C C   . ASP QB 69 80  ? 239.604 275.226 217.507 1.00 20.00 97  Ad 1 
+ATOM 667 O O   . ASP QB 69 80  ? 238.525 275.725 217.840 1.00 20.00 97  Ad 1 
+ATOM 668 C CB  . ASP QB 69 80  ? 241.911 276.217 217.678 1.00 20.00 97  Ad 1 
+ATOM 669 C CG  . ASP QB 69 80  ? 241.654 277.173 218.840 1.00 20.00 97  Ad 1 
+ATOM 670 O OD1 . ASP QB 69 80  ? 240.566 277.786 218.907 1.00 20.00 97  Ad 1 
+ATOM 671 O OD2 . ASP QB 69 80  ? 242.555 277.313 219.694 1.00 20.00 97  Ad 1 
+ATOM 672 N N   . SER QB 69 81  ? 239.923 273.961 217.752 1.00 20.00 98  Ad 1 
+ATOM 673 C CA  . SER QB 69 81  ? 239.069 273.053 218.499 1.00 20.00 98  Ad 1 
+ATOM 674 C C   . SER QB 69 81  ? 239.129 273.394 219.985 1.00 20.00 98  Ad 1 
+ATOM 675 O O   . SER QB 69 81  ? 239.977 274.179 220.417 1.00 20.00 98  Ad 1 
+ATOM 676 C CB  . SER QB 69 81  ? 239.518 271.616 218.233 1.00 20.00 98  Ad 1 
+ATOM 677 O OG  . SER QB 69 81  ? 239.339 271.269 216.870 1.00 20.00 98  Ad 1 
+ATOM 678 N N   . PRO QB 69 82  ? 238.218 272.844 220.801 1.00 20.00 99  Ad 1 
+ATOM 679 C CA  . PRO QB 69 82  ? 238.427 272.912 222.260 1.00 20.00 99  Ad 1 
+ATOM 680 C C   . PRO QB 69 82  ? 239.689 272.205 222.727 1.00 20.00 99  Ad 1 
+ATOM 681 O O   . PRO QB 69 82  ? 240.252 272.582 223.762 1.00 20.00 99  Ad 1 
+ATOM 682 C CB  . PRO QB 69 82  ? 237.162 272.252 222.824 1.00 20.00 99  Ad 1 
+ATOM 683 C CG  . PRO QB 69 82  ? 236.132 272.503 221.793 1.00 20.00 99  Ad 1 
+ATOM 684 C CD  . PRO QB 69 82  ? 236.843 272.418 220.475 1.00 20.00 99  Ad 1 
+ATOM 685 N N   . ASN QB 69 83  ? 240.150 271.193 221.997 1.00 20.00 100 Ad 1 
+ATOM 686 C CA  . ASN QB 69 83  ? 241.475 270.621 222.203 1.00 20.00 100 Ad 1 
+ATOM 687 C C   . ASN QB 69 83  ? 242.467 271.439 221.384 1.00 20.00 100 Ad 1 
+ATOM 688 O O   . ASN QB 69 83  ? 242.523 271.312 220.157 1.00 20.00 100 Ad 1 
+ATOM 689 C CB  . ASN QB 69 83  ? 241.501 269.150 221.799 1.00 20.00 100 Ad 1 
+ATOM 690 C CG  . ASN QB 69 83  ? 240.589 268.296 222.655 1.00 20.00 100 Ad 1 
+ATOM 691 O OD1 . ASN QB 69 83  ? 239.607 267.736 222.168 1.00 20.00 100 Ad 1 
+ATOM 692 N ND2 . ASN QB 69 83  ? 240.910 268.191 223.939 1.00 20.00 100 Ad 1 
+ATOM 693 N N   . LYS QB 69 84  ? 243.245 272.287 222.063 1.00 20.00 101 Ad 1 
+ATOM 694 C CA  . LYS QB 69 84  ? 244.149 273.187 221.355 1.00 20.00 101 Ad 1 
+ATOM 695 C C   . LYS QB 69 84  ? 245.376 272.460 220.823 1.00 20.00 101 Ad 1 
+ATOM 696 O O   . LYS QB 69 84  ? 245.947 272.876 219.809 1.00 20.00 101 Ad 1 
+ATOM 697 C CB  . LYS QB 69 84  ? 244.574 274.332 222.272 1.00 20.00 101 Ad 1 
+ATOM 698 C CG  . LYS QB 69 84  ? 243.455 275.298 222.623 1.00 20.00 101 Ad 1 
+ATOM 699 C CD  . LYS QB 69 84  ? 243.960 276.426 223.509 1.00 20.00 101 Ad 1 
+ATOM 700 C CE  . LYS QB 69 84  ? 242.841 277.389 223.873 1.00 20.00 101 Ad 1 
+ATOM 701 N NZ  . LYS QB 69 84  ? 243.325 278.493 224.747 1.00 20.00 101 Ad 1 
+ATOM 702 N N   . LEU QB 69 85  ? 245.795 271.386 221.481 1.00 20.00 102 Ad 1 
+ATOM 703 C CA  . LEU QB 69 85  ? 246.978 270.641 221.081 1.00 20.00 102 Ad 1 
+ATOM 704 C C   . LEU QB 69 85  ? 246.582 269.388 220.311 1.00 20.00 102 Ad 1 
+ATOM 705 O O   . LEU QB 69 85  ? 245.524 268.800 220.547 1.00 20.00 102 Ad 1 
+ATOM 706 C CB  . LEU QB 69 85  ? 247.818 270.263 222.301 1.00 20.00 102 Ad 1 
+ATOM 707 C CG  . LEU QB 69 85  ? 248.431 271.440 223.060 1.00 20.00 102 Ad 1 
+ATOM 708 C CD1 . LEU QB 69 85  ? 249.131 270.964 224.321 1.00 20.00 102 Ad 1 
+ATOM 709 C CD2 . LEU QB 69 85  ? 249.391 272.206 222.168 1.00 20.00 102 Ad 1 
+ATOM 710 N N   . TYR QB 69 86  ? 247.445 268.986 219.381 1.00 20.00 103 Ad 1 
+ATOM 711 C CA  . TYR QB 69 86  ? 247.196 267.800 218.576 1.00 20.00 103 Ad 1 
+ATOM 712 C C   . TYR QB 69 86  ? 248.521 267.117 218.279 1.00 20.00 103 Ad 1 
+ATOM 713 O O   . TYR QB 69 86  ? 249.541 267.777 218.066 1.00 20.00 103 Ad 1 
+ATOM 714 C CB  . TYR QB 69 86  ? 246.453 268.143 217.275 1.00 20.00 103 Ad 1 
+ATOM 715 C CG  . TYR QB 69 86  ? 247.229 268.992 216.289 1.00 20.00 103 Ad 1 
+ATOM 716 C CD1 . TYR QB 69 86  ? 247.239 270.377 216.394 1.00 20.00 103 Ad 1 
+ATOM 717 C CD2 . TYR QB 69 86  ? 247.911 268.411 215.224 1.00 20.00 103 Ad 1 
+ATOM 718 C CE1 . TYR QB 69 86  ? 247.935 271.156 215.489 1.00 20.00 103 Ad 1 
+ATOM 719 C CE2 . TYR QB 69 86  ? 248.610 269.181 214.316 1.00 20.00 103 Ad 1 
+ATOM 720 C CZ  . TYR QB 69 86  ? 248.617 270.552 214.452 1.00 20.00 103 Ad 1 
+ATOM 721 O OH  . TYR QB 69 86  ? 249.309 271.324 213.548 1.00 20.00 103 Ad 1 
+ATOM 722 N N   . THR QB 69 87  ? 248.496 265.788 218.260 1.00 20.00 104 Ad 1 
+ATOM 723 C CA  . THR QB 69 87  ? 249.686 264.991 217.997 1.00 20.00 104 Ad 1 
+ATOM 724 C C   . THR QB 69 87  ? 249.747 264.645 216.517 1.00 20.00 104 Ad 1 
+ATOM 725 O O   . THR QB 69 87  ? 248.893 263.909 216.011 1.00 20.00 104 Ad 1 
+ATOM 726 C CB  . THR QB 69 87  ? 249.696 263.714 218.836 1.00 20.00 104 Ad 1 
+ATOM 727 O OG1 . THR QB 69 87  ? 249.727 264.055 220.225 1.00 20.00 104 Ad 1 
+ATOM 728 C CG2 . THR QB 69 87  ? 250.918 262.881 218.507 1.00 20.00 104 Ad 1 
+ATOM 729 N N   . LEU QB 69 88  ? 250.758 265.168 215.831 1.00 20.00 105 Ad 1 
+ATOM 730 C CA  . LEU QB 69 88  ? 251.013 264.846 214.433 1.00 20.00 105 Ad 1 
+ATOM 731 C C   . LEU QB 69 88  ? 252.026 263.709 214.387 1.00 20.00 105 Ad 1 
+ATOM 732 O O   . LEU QB 69 88  ? 253.227 263.929 214.568 1.00 20.00 105 Ad 1 
+ATOM 733 C CB  . LEU QB 69 88  ? 251.522 266.067 213.672 1.00 20.00 105 Ad 1 
+ATOM 734 C CG  . LEU QB 69 88  ? 251.781 265.859 212.179 1.00 20.00 105 Ad 1 
+ATOM 735 C CD1 . LEU QB 69 88  ? 250.495 265.504 211.451 1.00 20.00 105 Ad 1 
+ATOM 736 C CD2 . LEU QB 69 88  ? 252.424 267.093 211.570 1.00 20.00 105 Ad 1 
+ATOM 737 N N   . VAL QB 69 89  ? 251.539 262.499 214.144 1.00 20.00 106 Ad 1 
+ATOM 738 C CA  . VAL QB 69 89  ? 252.383 261.314 214.075 1.00 20.00 106 Ad 1 
+ATOM 739 C C   . VAL QB 69 89  ? 252.922 261.193 212.657 1.00 20.00 106 Ad 1 
+ATOM 740 O O   . VAL QB 69 89  ? 252.150 261.158 211.693 1.00 20.00 106 Ad 1 
+ATOM 741 C CB  . VAL QB 69 89  ? 251.599 260.054 214.471 1.00 20.00 106 Ad 1 
+ATOM 742 C CG1 . VAL QB 69 89  ? 252.476 258.820 214.352 1.00 20.00 106 Ad 1 
+ATOM 743 C CG2 . VAL QB 69 89  ? 251.037 260.193 215.871 1.00 20.00 106 Ad 1 
+ATOM 744 N N   . THR QB 69 90  ? 254.243 261.130 212.526 1.00 20.00 107 Ad 1 
+ATOM 745 C CA  . THR QB 69 90  ? 254.882 260.943 211.234 1.00 20.00 107 Ad 1 
+ATOM 746 C C   . THR QB 69 90  ? 255.784 259.716 211.272 1.00 20.00 107 Ad 1 
+ATOM 747 O O   . THR QB 69 90  ? 256.165 259.227 212.339 1.00 20.00 107 Ad 1 
+ATOM 748 C CB  . THR QB 69 90  ? 255.683 262.185 210.816 1.00 20.00 107 Ad 1 
+ATOM 749 O OG1 . THR QB 69 90  ? 256.188 262.005 209.487 1.00 20.00 107 Ad 1 
+ATOM 750 C CG2 . THR QB 69 90  ? 256.837 262.438 211.766 1.00 20.00 107 Ad 1 
+ATOM 751 N N   . TYR QB 69 91  ? 256.113 259.217 210.086 1.00 20.00 108 Ad 1 
+ATOM 752 C CA  . TYR QB 69 91  ? 256.882 257.991 209.930 1.00 20.00 108 Ad 1 
+ATOM 753 C C   . TYR QB 69 91  ? 258.316 258.298 209.530 1.00 20.00 108 Ad 1 
+ATOM 754 O O   . TYR QB 69 91  ? 258.566 259.157 208.679 1.00 20.00 108 Ad 1 
+ATOM 755 C CB  . TYR QB 69 91  ? 256.241 257.079 208.883 1.00 20.00 108 Ad 1 
+ATOM 756 C CG  . TYR QB 69 91  ? 257.036 255.827 208.592 1.00 20.00 108 Ad 1 
+ATOM 757 C CD1 . TYR QB 69 91  ? 257.118 254.803 209.524 1.00 20.00 108 Ad 1 
+ATOM 758 C CD2 . TYR QB 69 91  ? 257.689 255.661 207.376 1.00 20.00 108 Ad 1 
+ATOM 759 C CE1 . TYR QB 69 91  ? 257.842 253.655 209.261 1.00 20.00 108 Ad 1 
+ATOM 760 C CE2 . TYR QB 69 91  ? 258.414 254.514 207.103 1.00 20.00 108 Ad 1 
+ATOM 761 C CZ  . TYR QB 69 91  ? 258.485 253.515 208.050 1.00 20.00 108 Ad 1 
+ATOM 762 O OH  . TYR QB 69 91  ? 259.202 252.370 207.790 1.00 20.00 108 Ad 1 
+ATOM 763 N N   . VAL QB 69 92  ? 259.255 257.585 210.142 1.00 20.00 109 Ad 1 
+ATOM 764 C CA  . VAL QB 69 92  ? 260.659 257.666 209.752 1.00 20.00 109 Ad 1 
+ATOM 765 C C   . VAL QB 69 92  ? 261.188 256.254 209.510 1.00 20.00 109 Ad 1 
+ATOM 766 O O   . VAL QB 69 92  ? 260.995 255.357 210.345 1.00 20.00 109 Ad 1 
+ATOM 767 C CB  . VAL QB 69 92  ? 261.477 258.463 210.788 1.00 20.00 109 Ad 1 
+ATOM 768 C CG1 . VAL QB 69 92  ? 261.268 257.947 212.210 1.00 20.00 109 Ad 1 
+ATOM 769 C CG2 . VAL QB 69 92  ? 262.956 258.449 210.430 1.00 20.00 109 Ad 1 
+ATOM 770 N N   . PRO QB 69 93  ? 261.800 255.990 208.360 1.00 20.00 110 Ad 1 
+ATOM 771 C CA  . PRO QB 69 93  ? 262.271 254.634 208.073 1.00 20.00 110 Ad 1 
+ATOM 772 C C   . PRO QB 69 93  ? 263.604 254.340 208.738 1.00 20.00 110 Ad 1 
+ATOM 773 O O   . PRO QB 69 93  ? 264.437 255.225 208.947 1.00 20.00 110 Ad 1 
+ATOM 774 C CB  . PRO QB 69 93  ? 262.406 254.627 206.546 1.00 20.00 110 Ad 1 
+ATOM 775 C CG  . PRO QB 69 93  ? 262.695 256.042 206.204 1.00 20.00 110 Ad 1 
+ATOM 776 C CD  . PRO QB 69 93  ? 261.927 256.877 207.190 1.00 20.00 110 Ad 1 
+ATOM 777 N N   . VAL QB 69 94  ? 263.795 253.067 209.072 1.00 20.00 111 Ad 1 
+ATOM 778 C CA  . VAL QB 69 94  ? 265.041 252.597 209.667 1.00 20.00 111 Ad 1 
+ATOM 779 C C   . VAL QB 69 94  ? 265.237 251.141 209.257 1.00 20.00 111 Ad 1 
+ATOM 780 O O   . VAL QB 69 94  ? 264.272 250.384 209.114 1.00 20.00 111 Ad 1 
+ATOM 781 C CB  . VAL QB 69 94  ? 265.040 252.815 211.203 1.00 20.00 111 Ad 1 
+ATOM 782 C CG1 . VAL QB 69 94  ? 263.960 251.998 211.898 1.00 20.00 111 Ad 1 
+ATOM 783 C CG2 . VAL QB 69 94  ? 266.417 252.555 211.814 1.00 20.00 111 Ad 1 
+ATOM 784 N N   . THR QB 69 95  ? 266.494 250.766 209.008 1.00 20.00 112 Ad 1 
+ATOM 785 C CA  . THR QB 69 95  ? 266.786 249.421 208.521 1.00 20.00 112 Ad 1 
+ATOM 786 C C   . THR QB 69 95  ? 266.673 248.391 209.639 1.00 20.00 112 Ad 1 
+ATOM 787 O O   . THR QB 69 95  ? 266.050 247.338 209.464 1.00 20.00 112 Ad 1 
+ATOM 788 C CB  . THR QB 69 95  ? 268.180 249.381 207.895 1.00 20.00 112 Ad 1 
+ATOM 789 O OG1 . THR QB 69 95  ? 269.160 249.705 208.888 1.00 20.00 112 Ad 1 
+ATOM 790 C CG2 . THR QB 69 95  ? 268.279 250.380 206.750 1.00 20.00 112 Ad 1 
+ATOM 791 N N   . THR QB 69 96  ? 267.269 248.675 210.791 1.00 20.00 113 Ad 1 
+ATOM 792 C CA  . THR QB 69 96  ? 267.277 247.753 211.915 1.00 20.00 113 Ad 1 
+ATOM 793 C C   . THR QB 69 96  ? 266.417 248.286 213.053 1.00 20.00 113 Ad 1 
+ATOM 794 O O   . THR QB 69 96  ? 266.056 249.464 213.093 1.00 20.00 113 Ad 1 
+ATOM 795 C CB  . THR QB 69 96  ? 268.705 247.504 212.413 1.00 20.00 113 Ad 1 
+ATOM 796 O OG1 . THR QB 69 96  ? 268.690 246.485 213.420 1.00 20.00 113 Ad 1 
+ATOM 797 C CG2 . THR QB 69 96  ? 269.302 248.778 212.990 1.00 20.00 113 Ad 1 
+ATOM 798 N N   . PHE QB 69 97  ? 266.087 247.387 213.982 1.00 20.00 114 Ad 1 
+ATOM 799 C CA  . PHE QB 69 97  ? 265.230 247.698 215.116 1.00 20.00 114 Ad 1 
+ATOM 800 C C   . PHE QB 69 97  ? 265.893 247.475 216.466 1.00 20.00 114 Ad 1 
+ATOM 801 O O   . PHE QB 69 97  ? 265.343 247.916 217.482 1.00 20.00 114 Ad 1 
+ATOM 802 C CB  . PHE QB 69 97  ? 263.944 246.857 215.060 1.00 20.00 114 Ad 1 
+ATOM 803 C CG  . PHE QB 69 97  ? 262.992 247.262 213.970 1.00 20.00 114 Ad 1 
+ATOM 804 C CD1 . PHE QB 69 97  ? 263.015 248.544 213.445 1.00 20.00 114 Ad 1 
+ATOM 805 C CD2 . PHE QB 69 97  ? 262.096 246.344 213.447 1.00 20.00 114 Ad 1 
+ATOM 806 C CE1 . PHE QB 69 97  ? 262.145 248.911 212.436 1.00 20.00 114 Ad 1 
+ATOM 807 C CE2 . PHE QB 69 97  ? 261.226 246.704 212.434 1.00 20.00 114 Ad 1 
+ATOM 808 C CZ  . PHE QB 69 97  ? 261.255 247.990 211.928 1.00 20.00 114 Ad 1 
+ATOM 809 N N   . LYS QB 69 98  ? 267.038 246.803 216.513 1.00 20.00 115 Ad 1 
+ATOM 810 C CA  . LYS QB 69 98  ? 267.671 246.471 217.780 1.00 20.00 115 Ad 1 
+ATOM 811 C C   . LYS QB 69 98  ? 268.378 247.684 218.371 1.00 20.00 115 Ad 1 
+ATOM 812 O O   . LYS QB 69 98  ? 268.899 248.537 217.645 1.00 20.00 115 Ad 1 
+ATOM 813 C CB  . LYS QB 69 98  ? 268.665 245.324 217.596 1.00 20.00 115 Ad 1 
+ATOM 814 C CG  . LYS QB 69 98  ? 268.015 243.996 217.243 1.00 20.00 115 Ad 1 
+ATOM 815 C CD  . LYS QB 69 98  ? 269.046 242.889 217.102 1.00 20.00 115 Ad 1 
+ATOM 816 C CE  . LYS QB 69 98  ? 268.391 241.575 216.711 1.00 20.00 115 Ad 1 
+ATOM 817 N NZ  . LYS QB 69 98  ? 269.384 240.477 216.549 1.00 20.00 115 Ad 1 
+ATOM 818 N N   . ASN QB 69 99  ? 268.373 247.747 219.710 1.00 20.00 116 Ad 1 
+ATOM 819 C CA  . ASN QB 69 99  ? 269.015 248.798 220.512 1.00 20.00 116 Ad 1 
+ATOM 820 C C   . ASN QB 69 99  ? 268.504 250.195 220.169 1.00 20.00 116 Ad 1 
+ATOM 821 O O   . ASN QB 69 99  ? 269.251 251.173 220.236 1.00 20.00 116 Ad 1 
+ATOM 822 C CB  . ASN QB 69 99  ? 270.542 248.745 220.396 1.00 20.00 116 Ad 1 
+ATOM 823 C CG  . ASN QB 69 99  ? 271.124 247.475 220.975 1.00 20.00 116 Ad 1 
+ATOM 824 O OD1 . ASN QB 69 99  ? 271.680 246.647 220.255 1.00 20.00 116 Ad 1 
+ATOM 825 N ND2 . ASN QB 69 99  ? 271.003 247.315 222.287 1.00 20.00 116 Ad 1 
+ATOM 826 N N   . LEU QB 69 100 ? 267.231 250.301 219.801 1.00 20.00 117 Ad 1 
+ATOM 827 C CA  . LEU QB 69 100 ? 266.592 251.581 219.541 1.00 20.00 117 Ad 1 
+ATOM 828 C C   . LEU QB 69 100 ? 265.502 251.811 220.574 1.00 20.00 117 Ad 1 
+ATOM 829 O O   . LEU QB 69 100 ? 264.745 250.894 220.906 1.00 20.00 117 Ad 1 
+ATOM 830 C CB  . LEU QB 69 100 ? 266.001 251.639 218.132 1.00 20.00 117 Ad 1 
+ATOM 831 C CG  . LEU QB 69 100 ? 267.015 251.618 216.989 1.00 20.00 117 Ad 1 
+ATOM 832 C CD1 . LEU QB 69 100 ? 266.301 251.588 215.652 1.00 20.00 117 Ad 1 
+ATOM 833 C CD2 . LEU QB 69 100 ? 267.945 252.816 217.076 1.00 20.00 117 Ad 1 
+ATOM 834 N N   . GLN QB 69 101 ? 265.422 253.037 221.077 1.00 20.00 118 Ad 1 
+ATOM 835 C CA  . GLN QB 69 101 ? 264.508 253.355 222.161 1.00 20.00 118 Ad 1 
+ATOM 836 C C   . GLN QB 69 101 ? 263.975 254.766 221.949 1.00 20.00 118 Ad 1 
+ATOM 837 O O   . GLN QB 69 101 ? 264.157 255.365 220.885 1.00 20.00 118 Ad 1 
+ATOM 838 C CB  . GLN QB 69 101 ? 265.215 253.170 223.508 1.00 20.00 118 Ad 1 
+ATOM 839 C CG  . GLN QB 69 101 ? 266.432 254.051 223.693 1.00 20.00 118 Ad 1 
+ATOM 840 C CD  . GLN QB 69 101 ? 267.179 253.736 224.971 1.00 20.00 118 Ad 1 
+ATOM 841 O OE1 . GLN QB 69 101 ? 266.759 252.886 225.755 1.00 20.00 118 Ad 1 
+ATOM 842 N NE2 . GLN QB 69 101 ? 268.299 254.417 225.185 1.00 20.00 118 Ad 1 
+ATOM 843 N N   . THR QB 69 102 ? 263.303 255.292 222.969 1.00 20.00 119 Ad 1 
+ATOM 844 C CA  . THR QB 69 102 ? 262.641 256.586 222.870 1.00 20.00 119 Ad 1 
+ATOM 845 C C   . THR QB 69 102 ? 263.671 257.709 222.881 1.00 20.00 119 Ad 1 
+ATOM 846 O O   . THR QB 69 102 ? 264.475 257.814 223.813 1.00 20.00 119 Ad 1 
+ATOM 847 C CB  . THR QB 69 102 ? 261.660 256.749 224.023 1.00 20.00 119 Ad 1 
+ATOM 848 O OG1 . THR QB 69 102 ? 262.384 256.701 225.255 1.00 20.00 119 Ad 1 
+ATOM 849 C CG2 . THR QB 69 102 ? 260.646 255.622 224.010 1.00 20.00 119 Ad 1 
+ATOM 850 N N   . VAL QB 69 103 ? 263.649 258.546 221.848 1.00 20.00 120 Ad 1 
+ATOM 851 C CA  . VAL QB 69 103 ? 264.614 259.624 221.674 1.00 20.00 120 Ad 1 
+ATOM 852 C C   . VAL QB 69 103 ? 263.858 260.941 221.569 1.00 20.00 120 Ad 1 
+ATOM 853 O O   . VAL QB 69 103 ? 262.966 261.083 220.725 1.00 20.00 120 Ad 1 
+ATOM 854 C CB  . VAL QB 69 103 ? 265.494 259.403 220.429 1.00 20.00 120 Ad 1 
+ATOM 855 C CG1 . VAL QB 69 103 ? 266.399 260.600 220.192 1.00 20.00 120 Ad 1 
+ATOM 856 C CG2 . VAL QB 69 103 ? 266.321 258.136 220.572 1.00 20.00 120 Ad 1 
+ATOM 857 N N   . ASN QB 69 104 ? 264.205 261.893 222.429 1.00 20.00 121 Ad 1 
+ATOM 858 C CA  . ASN QB 69 104 ? 263.683 263.248 222.319 1.00 20.00 121 Ad 1 
+ATOM 859 C C   . ASN QB 69 104 ? 264.385 263.965 221.171 1.00 20.00 121 Ad 1 
+ATOM 860 O O   . ASN QB 69 104 ? 265.613 263.925 221.058 1.00 20.00 121 Ad 1 
+ATOM 861 C CB  . ASN QB 69 104 ? 263.894 264.000 223.635 1.00 20.00 121 Ad 1 
+ATOM 862 C CG  . ASN QB 69 104 ? 263.122 265.308 223.705 1.00 20.00 121 Ad 1 
+ATOM 863 O OD1 . ASN QB 69 104 ? 262.410 265.685 222.775 1.00 20.00 121 Ad 1 
+ATOM 864 N ND2 . ASN QB 69 104 ? 263.262 266.009 224.823 1.00 20.00 121 Ad 1 
+ATOM 865 N N   . VAL QB 69 105 ? 263.604 264.620 220.315 1.00 20.00 122 Ad 1 
+ATOM 866 C CA  . VAL QB 69 105 ? 264.122 265.266 219.115 1.00 20.00 122 Ad 1 
+ATOM 867 C C   . VAL QB 69 105 ? 263.889 266.765 219.238 1.00 20.00 122 Ad 1 
+ATOM 868 O O   . VAL QB 69 105 ? 262.769 267.200 219.529 1.00 20.00 122 Ad 1 
+ATOM 869 C CB  . VAL QB 69 105 ? 263.457 264.704 217.845 1.00 20.00 122 Ad 1 
+ATOM 870 C CG1 . VAL QB 69 105 ? 263.940 265.439 216.605 1.00 20.00 122 Ad 1 
+ATOM 871 C CG2 . VAL QB 69 105 ? 263.731 263.215 217.723 1.00 20.00 122 Ad 1 
+ATOM 872 N N   . ASP QB 69 106 ? 264.945 267.547 219.027 1.00 20.00 123 Ad 1 
+ATOM 873 C CA  . ASP QB 69 106 ? 264.855 269.003 219.083 1.00 20.00 123 Ad 1 
+ATOM 874 C C   . ASP QB 69 106 ? 264.043 269.559 217.916 1.00 20.00 123 Ad 1 
+ATOM 875 O O   . ASP QB 69 106 ? 264.279 270.678 217.460 1.00 20.00 123 Ad 1 
+ATOM 876 C CB  . ASP QB 69 106 ? 266.252 269.627 219.085 1.00 20.00 123 Ad 1 
+ATOM 877 C CG  . ASP QB 69 106 ? 267.013 269.348 220.364 1.00 20.00 123 Ad 1 
+ATOM 878 O OD1 . ASP QB 69 106 ? 266.367 269.189 221.421 1.00 20.00 123 Ad 1 
+ATOM 879 O OD2 . ASP QB 69 106 ? 268.260 269.287 220.313 1.00 20.00 123 Ad 1 
+#
