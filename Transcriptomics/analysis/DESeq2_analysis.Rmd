@@ -130,6 +130,7 @@ p_pca <- ggplot(pcaData, aes(PC1, PC2, color=tissue_type, shape=time)) +
         guides(colour=guide_legend(ncol=2)) +
         labs(title = "PCA Plot")
 
+ggsave("../../Figures/Transcriptomics/quality_control/pca.pdf", p_pca, width=3.33/2, height=3.33/2-.3, units="in", dpi="print", scale=6)
 print(p_pca)
 ```
 
@@ -156,6 +157,7 @@ p_umap <- ggplot(umap_plot_df, aes(x = X1, y = X2, color = tissue_type, shape = 
   guides(colour=guide_legend(ncol=2)) +
   labs(title = "UMAP Projection", x="UMAP 1", y="UMAP 2")
 
+ggsave("../../Figures/Transcriptomics/quality_control/umap.pdf", p_umap, width=3.33/2, height=3.33/2-.3, units="in", dpi="print", scale=6)
 print(p_umap)
 ```
 
@@ -167,13 +169,14 @@ my_labels <- paste(coldata$tissue_type, coldata$replicate, sep = "_")
 
 # Create Heatmap
 p_heatmap <- pheatmap(vsd_cor, 
-         annotation_col=coldata[c("tissue_type")],
+         #annotation_col=coldata[c("tissue_type")],
          labels_row = my_labels,
          labels_col = my_labels,
          main = "Sample Correlation",
          color = colorRampPalette(c("navy", "white", "firebrick3"))(100)
          )
 
+ggsave("../../Figures/Transcriptomics/quality_control/hieararchical_clustering.pdf", p_heatmap, width=3.33, height=3.33, units="in", dpi="print", scale=3)
 print(p_heatmap)
 ```
 
