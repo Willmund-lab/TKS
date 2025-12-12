@@ -1,0 +1,44 @@
+module_order:
+    - fastqc:
+        name: "FastQC - Pre-trimming"
+        anchor: "FASTQC_PRE"
+        target: "FASTQC"
+        path_filters:
+          - "./logs/*_pre*_fastqc_data.txt" # Add second wildcard to match PE and SE runs
+        path_filters_exclude:
+          - "./logs/*_post*_fastqc_data.txt"
+    - fastp:
+        name: "fastp - Adapter Removal"
+        anchor: "FASTP"
+        target: "FASTP"
+    - fastqc:
+        name: "FastQC - Post-trimming"
+        anchor: "FASTQC_POST"
+        target: "FASTQC"
+        path_filters:
+          - "./logs/*_post*_fastqc_data.txt"
+        path_filters_exclude:
+          - "./logs/*_pre*_fastqc_data.txt"
+    - salmon:
+        name: "Salmon - Quantification"
+        anchor: "SALMON_QUANT"
+        target: "SALMON_QUANT"
+
+run_modules:
+    - fastqc
+    - fastp
+    - salmon
+
+plots_force_interactive: True
+show_analysis_time: False
+show_analysis_paths: False
+
+sp:
+  fastqc/data:
+    fn: "*fastqc_data.txt"
+
+software_versions:
+  falco: "1.2.5"
+  fastp: "1.0.1"
+  salmon: "1.10.3"
+  
