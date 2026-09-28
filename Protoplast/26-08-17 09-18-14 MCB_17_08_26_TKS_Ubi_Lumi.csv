@@ -1,0 +1,49 @@
+"User: Default","Path: C:\ProgramData\BMG Labtech\Voyager\\Data","Test run no.: 0",
+"Test name: MCB_17_08_26_TKS_Ubi_Lumi","Date: 17.08.2026","Time: 09:18:14",
+,,,
+"Luminescence",,,
+,,,
+"Well","Content","Raw Data  (No Filter)","Raw Data  (No Filter)"
+,"Time","3 min 23.4 s","14 min 31.9 s"
+"M11","Negative control N",270,19945
+"M09","Negative control N",342,24576
+"M01","Negative control N",476,27576
+"M07","Negative control N",388,27602
+"M05","Negative control N",469,29839
+"M03","Negative control N",658,35785
+"E03","Sample X3",30900,5171208
+"C09","Sample X2",77221,11582311
+"K09","Sample X6",158024,14528141
+"K07","Sample X6",141881,14865636
+"E11","Sample X3",58471,15061796
+"C11","Sample X2",179062,20310440
+"G11","Sample X4",71870,20445001
+"K11","Sample X6",274121,22251061
+"I11","Sample X5",98581,25148894
+"E09","Sample X3",155858,25151951
+"K05","Sample X6",372895,26003490
+"K01","Sample X6",378004,31837294
+"I03","Sample X5",209168,34897204
+"K03","Sample X6",929115,46174495
+"C05","Sample X2",623348,51478729
+"I01","Sample X5",221771,52771931
+"C03","Sample X2",717701,53137155
+"I09","Sample X5",337015,53871399
+"I05","Sample X5",322442,54111762
+"A09","Sample X1",375790,54163952
+"A11","Sample X1",300004,56539806
+"C01","Sample X2",529622,57529516
+"A07","Sample X1",361524,58640424
+"E07","Sample X3",385525,64550561
+"G01","Sample X4",383129,69257511
+"G03","Sample X4",381654,70806629
+"G05","Sample X4",388754,72003570
+"G09","Sample X4",415631,77898158
+"C07","Sample X2",753740,78751884
+"I07","Sample X5",427910,79340522
+"G07","Sample X4",593245,85194201
+"E01","Sample X3",537064,85699204
+"E05","Sample X3",721486,90895580
+"A03","Sample X1",744861,106013178
+"A01","Sample X1",576982,110935978
+"A05","Sample X1",1253339,119623831
