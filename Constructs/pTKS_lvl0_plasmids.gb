@@ -23,6 +23,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(316..904)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1087..1181)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -38,7 +41,7 @@ FEATURES             Location/Qualifiers
                      DNFFAPVFTMGKYYTQGDKVLMPLAIQVHHAVCDGFHVGRMLNELQQYCDEWQGGA"
      promoter        complement(1862..1965)
                      /note="Promoter for chloramphenicol acetyl transferase"
-                     /standard_name="cat"
+                     /standard_name="cat Promoter"
      regulatory      complement(2045..2088)
                      /regulatory_class="terminator"
                      /standard_name="bacterial terminator"
@@ -114,6 +117,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(730..1318)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1501..1595)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -129,7 +135,7 @@ FEATURES             Location/Qualifiers
                      DNFFAPVFTMGKYYTQGDKVLMPLAIQVHHAVCDGFHVGRMLNELQQYCDEWQGGA"
      promoter        complement(2276..2379)
                      /note="Promoter for chloramphenicol acetyl transferase"
-                     /standard_name="cat"
+                     /standard_name="cat Promoter"
      regulatory      complement(2459..2502)
                      /regulatory_class="terminator"
                      /standard_name="bacterial terminator"
@@ -191,14 +197,23 @@ FEATURES             Location/Qualifiers
      source          1..2120
                      /organism="synthetic DNA construct"
                      /mol_type="other DNA"
-     regulatory      38..109
+     misc_feature    8..11
+                     /standard_name="3' connector overhang"
+     misc_feature    complement(12..15)
+                     /standard_name="lvl2 fusion site"
+     misc_feature    complement(23..26)
+                     /standard_name="3' connector overhang"
+     regulatory      64..135
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
-     rep_origin      complement(290..878)
-     regulatory      complement(1061..1155)
+     rep_origin      complement(316..904)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
+     regulatory      complement(1087..1181)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
-     CDS             complement(1176..1835)
+     CDS             complement(1202..1861)
                      /gene="CmR"
                      /product="chloramphenicol acetyltransferase"
                      /codon_start=1
@@ -208,55 +223,49 @@ FEATURES             Location/Qualifiers
                      KTVKKNKHKFYPAFIHILARLMNAHPEFRMAMKDGELVIWDSVHPCYTVFHEQTETFSS
                      LWSEYHDDFRQFLHIYSQDVACYGENLAYFPKGFIENMFFVSANPWVSFTSFDLNVANM
                      DNFFAPVFTMGKYYTQGDKVLMPLAIQVHHAVCDGFHVGRMLNELQQYCDEWQGGA"
-     promoter        complement(1836..1939)
+     promoter        complement(1862..1965)
                      /note="Promoter for chloramphenicol acetyl transferase"
-                     /standard_name="cat"
-     regulatory      complement(2019..2062)
+                     /standard_name="cat Promoter"
+     regulatory      complement(2045..2088)
                      /regulatory_class="terminator"
                      /standard_name="bacterial terminator"
-     misc_feature    2102..2105
-                     /standard_name="3' connector overhang"
-     misc_feature    complement(2106..2109)
-                     /standard_name="lvl2 fusion site"
-     misc_feature    complement(2117..2120)
-                     /standard_name="3' connector overhang"
 ORIGIN
-        1 tgagaccact catcgcgact agtagcggcc gctgcagtcc ggcaaaaaag ggcaaggtgt
-       61 caccaccctg ccctttttct ttaaaaccga aaagattact tcgcgttatg caggcttcct
-      121 cgctcactga ctcgctgcgc tcggtcgttc ggctgcggcg agcggtatca gctcactcaa
-      181 aggcggtaat acggttatcc acagaatcag gggataacgc aggaaagaac atgtgagcaa
-      241 aaggccagca aaaggccagg aaccgtaaaa aggccgcgtt gctggcgttt ttccacaggc
-      301 tccgcccccc tgacgagcat cacaaaaatc gacgctcaag tcagaggtgg cgaaacccga
-      361 caggactata aagataccag gcgtttcccc ctggaagctc cctcgtgcgc tctcctgttc
-      421 cgaccctgcc gcttaccgga tacctgtccg cctttctccc ttcgggaagc gtggcgcttt
-      481 ctcatagctc acgctgtagg tatctcagtt cggtgtaggt cgttcgctcc aagctgggct
-      541 gtgtgcacga accccccgtt cagcccgacc gctgcgcctt atccggtaac tatcgtcttg
-      601 agtccaaccc ggtaagacac gacttatcgc cactggcagc agccactggt aacaggatta
-      661 gcagagcgag gtatgtaggc ggtgctacag agttcttgaa gtggtggcct aactacggct
-      721 acactagaag aacagtattt ggtatctgcg ctctgctgaa gccagttacc ttcggaaaaa
-      781 gagttggtag ctcttgatcc ggcaaacaaa ccaccgctgg tagcggtggt ttttttgttt
-      841 gcaagcagca gattacgcgc agaaaaaaag gatctcaaga agatcctttg atcttttcta
-      901 cggggtctga cgctcagtgg aacgaaaact cacgttaagg gattttggtc atgagattat
-      961 caaaaaggat cttcacctag atccttttaa attaaaaatg aagttttaaa tcaatctaaa
-     1021 gtatatatga gtaaacttgg tctgacagct cgaggcttgg attctcacca ataaaaaacg
-     1081 cccggcggca accgagcgtt ctgaacaaat ccagatggag ttctgaggtc attactggat
-     1141 ctatcaacag gagtccaagc gagctcgata tcaaattacg ccccgccctg ccactcatcg
-     1201 cagtactgtt gtaattcatt aagcattctg ccgacatgga agccatcaca aacggcatga
-     1261 tgaacctgaa tcgccagcgg catcagcacc ttgtcgcctt gcgtataata tttgcccatg
-     1321 gtgaaaacgg gggcgaagaa gttgtccata ttggccacgt ttaaatcaaa actggtgaaa
-     1381 ctcacccagg gattggctga aacgaaaaac atattctcaa taaacccttt agggaaatag
-     1441 gccaggtttt caccgtaaca cgccacatct tgcgaatata tgtgtagaaa ctgccggaaa
-     1501 tcgtcgtggt attcactcca gagcgatgaa aacgtttcag tttgctcatg gaaaacggtg
-     1561 taacaagggt gaacactatc ccatatcacc agctcaccgt ctttcattgc catacgaaat
-     1621 tccggatgag cattcatcag gcgggcaaga atgtgaataa aggccggata aaacttgtgc
-     1681 ttatttttct ttacggtctt taaaaaggcc gtaatatcca gctgaacggt ctggttatag
-     1741 gtacattgag caactgactg aaatgcctca aaatgttctt tacgatgcca ttgggatata
-     1801 tcaacggtgg tatatccagt gatttttttc tccattttag cttccttagc tcctgaaaat
-     1861 ctcgataact caaaaaatac gcccggtagt gatcttattt cattatggtg aaagttggaa
-     1921 cctcttacgt gcccgatcaa ctcgagtgcc acctgacgtc taagaaacca ttattatcat
-     1981 gacattaacc tataaaaata ggcgtatcac gaggcagaat ttcagataaa aaaaatcctt
-     2041 agctttcgct aaggatgatt tctggaattc gcggccgctt ctagagcgat gagtggtctc
-     2101 gcgcttgttg gagacgagac
+        1 ggtctcgcgc ttgttggaga cgagactgag accactcatc gcgactagta gcggccgctg
+       61 cagtccggca aaaaagggca aggtgtcacc accctgccct ttttctttaa aaccgaaaag
+      121 attacttcgc gttatgcagg cttcctcgct cactgactcg ctgcgctcgg tcgttcggct
+      181 gcggcgagcg gtatcagctc actcaaaggc ggtaatacgg ttatccacag aatcagggga
+      241 taacgcagga aagaacatgt gagcaaaagg ccagcaaaag gccaggaacc gtaaaaaggc
+      301 cgcgttgctg gcgtttttcc acaggctccg cccccctgac gagcatcaca aaaatcgacg
+      361 ctcaagtcag aggtggcgaa acccgacagg actataaaga taccaggcgt ttccccctgg
+      421 aagctccctc gtgcgctctc ctgttccgac cctgccgctt accggatacc tgtccgcctt
+      481 tctcccttcg ggaagcgtgg cgctttctca tagctcacgc tgtaggtatc tcagttcggt
+      541 gtaggtcgtt cgctccaagc tgggctgtgt gcacgaaccc cccgttcagc ccgaccgctg
+      601 cgccttatcc ggtaactatc gtcttgagtc caacccggta agacacgact tatcgccact
+      661 ggcagcagcc actggtaaca ggattagcag agcgaggtat gtaggcggtg ctacagagtt
+      721 cttgaagtgg tggcctaact acggctacac tagaagaaca gtatttggta tctgcgctct
+      781 gctgaagcca gttaccttcg gaaaaagagt tggtagctct tgatccggca aacaaaccac
+      841 cgctggtagc ggtggttttt ttgtttgcaa gcagcagatt acgcgcagaa aaaaaggatc
+      901 tcaagaagat cctttgatct tttctacggg gtctgacgct cagtggaacg aaaactcacg
+      961 ttaagggatt ttggtcatga gattatcaaa aaggatcttc acctagatcc ttttaaatta
+     1021 aaaatgaagt tttaaatcaa tctaaagtat atatgagtaa acttggtctg acagctcgag
+     1081 gcttggattc tcaccaataa aaaacgcccg gcggcaaccg agcgttctga acaaatccag
+     1141 atggagttct gaggtcatta ctggatctat caacaggagt ccaagcgagc tcgatatcaa
+     1201 attacgcccc gccctgccac tcatcgcagt actgttgtaa ttcattaagc attctgccga
+     1261 catggaagcc atcacaaacg gcatgatgaa cctgaatcgc cagcggcatc agcaccttgt
+     1321 cgccttgcgt ataatatttg cccatggtga aaacgggggc gaagaagttg tccatattgg
+     1381 ccacgtttaa atcaaaactg gtgaaactca cccagggatt ggctgaaacg aaaaacatat
+     1441 tctcaataaa ccctttaggg aaataggcca ggttttcacc gtaacacgcc acatcttgcg
+     1501 aatatatgtg tagaaactgc cggaaatcgt cgtggtattc actccagagc gatgaaaacg
+     1561 tttcagtttg ctcatggaaa acggtgtaac aagggtgaac actatcccat atcaccagct
+     1621 caccgtcttt cattgccata cgaaattccg gatgagcatt catcaggcgg gcaagaatgt
+     1681 gaataaaggc cggataaaac ttgtgcttat ttttctttac ggtctttaaa aaggccgtaa
+     1741 tatccagctg aacggtctgg ttataggtac attgagcaac tgactgaaat gcctcaaaat
+     1801 gttctttacg atgccattgg gatatatcaa cggtggtata tccagtgatt tttttctcca
+     1861 ttttagcttc cttagctcct gaaaatctcg ataactcaaa aaatacgccc ggtagtgatc
+     1921 ttatttcatt atggtgaaag ttggaacctc ttacgtgccc gatcaactcg agtgccacct
+     1981 gacgtctaag aaaccattat tatcatgaca ttaacctata aaaataggcg tatcacgagg
+     2041 cagaatttca gataaaaaaa atccttagct ttcgctaagg atgatttctg gaattcgcgg
+     2101 ccgcttctag agcgatgagt
 //
 LOCUS       pME_G_0_6_015_3C7SF     2120 bp    DNA     circular UNA 20-OCT-2026
 DEFINITION  3' Connector 7 Short Forward in the M2 position used to dictate
@@ -268,17 +277,26 @@ SOURCE
   ORGANISM  .
             .
 FEATURES             Location/Qualifiers
-     source          join(2095..2120,1..2094)
+     source          1..2120
                      /organism="synthetic DNA construct"
                      /mol_type="other DNA"
-     regulatory      38..109
+     misc_feature    8..11
+                     /standard_name="3' connector overhang"
+     misc_feature    complement(12..15)
+                     /standard_name="lvl2 fusion site"
+     misc_feature    complement(23..26)
+                     /standard_name="3' connector overhang"
+     regulatory      64..135
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
-     rep_origin      complement(290..878)
-     regulatory      complement(1061..1155)
+     rep_origin      complement(316..904)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
+     regulatory      complement(1087..1181)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
-     CDS             complement(1176..1835)
+     CDS             complement(1202..1861)
                      /gene="CmR"
                      /product="chloramphenicol acetyltransferase"
                      /codon_start=1
@@ -288,55 +306,49 @@ FEATURES             Location/Qualifiers
                      KTVKKNKHKFYPAFIHILARLMNAHPEFRMAMKDGELVIWDSVHPCYTVFHEQTETFSS
                      LWSEYHDDFRQFLHIYSQDVACYGENLAYFPKGFIENMFFVSANPWVSFTSFDLNVANM
                      DNFFAPVFTMGKYYTQGDKVLMPLAIQVHHAVCDGFHVGRMLNELQQYCDEWQGGA"
-     promoter        complement(1836..1939)
+     promoter        complement(1862..1965)
                      /note="Promoter for chloramphenicol acetyl transferase"
-                     /standard_name="cat"
-     regulatory      complement(2019..2062)
+                     /standard_name="cat Promoter"
+     regulatory      complement(2045..2088)
                      /regulatory_class="terminator"
                      /standard_name="bacterial terminator"
-     misc_feature    2102..2105
-                     /standard_name="3' connector overhang"
-     misc_feature    complement(2106..2109)
-                     /standard_name="lvl2 fusion site"
-     misc_feature    complement(2117..2120)
-                     /standard_name="3' connector overhang"
 ORIGIN
-        1 tgagaccact catcgcgact agtagcggcc gctgcagtcc ggcaaaaaag ggcaaggtgt
-       61 caccaccctg ccctttttct ttaaaaccga aaagattact tcgcgttatg caggcttcct
-      121 cgctcactga ctcgctgcgc tcggtcgttc ggctgcggcg agcggtatca gctcactcaa
-      181 aggcggtaat acggttatcc acagaatcag gggataacgc aggaaagaac atgtgagcaa
-      241 aaggccagca aaaggccagg aaccgtaaaa aggccgcgtt gctggcgttt ttccacaggc
-      301 tccgcccccc tgacgagcat cacaaaaatc gacgctcaag tcagaggtgg cgaaacccga
-      361 caggactata aagataccag gcgtttcccc ctggaagctc cctcgtgcgc tctcctgttc
-      421 cgaccctgcc gcttaccgga tacctgtccg cctttctccc ttcgggaagc gtggcgcttt
-      481 ctcatagctc acgctgtagg tatctcagtt cggtgtaggt cgttcgctcc aagctgggct
-      541 gtgtgcacga accccccgtt cagcccgacc gctgcgcctt atccggtaac tatcgtcttg
-      601 agtccaaccc ggtaagacac gacttatcgc cactggcagc agccactggt aacaggatta
-      661 gcagagcgag gtatgtaggc ggtgctacag agttcttgaa gtggtggcct aactacggct
-      721 acactagaag aacagtattt ggtatctgcg ctctgctgaa gccagttacc ttcggaaaaa
-      781 gagttggtag ctcttgatcc ggcaaacaaa ccaccgctgg tagcggtggt ttttttgttt
-      841 gcaagcagca gattacgcgc agaaaaaaag gatctcaaga agatcctttg atcttttcta
-      901 cggggtctga cgctcagtgg aacgaaaact cacgttaagg gattttggtc atgagattat
-      961 caaaaaggat cttcacctag atccttttaa attaaaaatg aagttttaaa tcaatctaaa
-     1021 gtatatatga gtaaacttgg tctgacagct cgaggcttgg attctcacca ataaaaaacg
-     1081 cccggcggca accgagcgtt ctgaacaaat ccagatggag ttctgaggtc attactggat
-     1141 ctatcaacag gagtccaagc gagctcgata tcaaattacg ccccgccctg ccactcatcg
-     1201 cagtactgtt gtaattcatt aagcattctg ccgacatgga agccatcaca aacggcatga
-     1261 tgaacctgaa tcgccagcgg catcagcacc ttgtcgcctt gcgtataata tttgcccatg
-     1321 gtgaaaacgg gggcgaagaa gttgtccata ttggccacgt ttaaatcaaa actggtgaaa
-     1381 ctcacccagg gattggctga aacgaaaaac atattctcaa taaacccttt agggaaatag
-     1441 gccaggtttt caccgtaaca cgccacatct tgcgaatata tgtgtagaaa ctgccggaaa
-     1501 tcgtcgtggt attcactcca gagcgatgaa aacgtttcag tttgctcatg gaaaacggtg
-     1561 taacaagggt gaacactatc ccatatcacc agctcaccgt ctttcattgc catacgaaat
-     1621 tccggatgag cattcatcag gcgggcaaga atgtgaataa aggccggata aaacttgtgc
-     1681 ttatttttct ttacggtctt taaaaaggcc gtaatatcca gctgaacggt ctggttatag
-     1741 gtacattgag caactgactg aaatgcctca aaatgttctt tacgatgcca ttgggatata
-     1801 tcaacggtgg tatatccagt gatttttttc tccattttag cttccttagc tcctgaaaat
-     1861 ctcgataact caaaaaatac gcccggtagt gatcttattt cattatggtg aaagttggaa
-     1921 cctcttacgt gcccgatcaa ctcgagtgcc acctgacgtc taagaaacca ttattatcat
-     1981 gacattaacc tataaaaata ggcgtatcac gaggcagaat ttcagataaa aaaaatcctt
-     2041 agctttcgct aaggatgatt tctggaattc gcggccgctt ctagagcgat gagtggtctc
-     2101 gcgctagacg gagacgagac
+        1 ggtctcgcgc tagacggaga cgagactgag accactcatc gcgactagta gcggccgctg
+       61 cagtccggca aaaaagggca aggtgtcacc accctgccct ttttctttaa aaccgaaaag
+      121 attacttcgc gttatgcagg cttcctcgct cactgactcg ctgcgctcgg tcgttcggct
+      181 gcggcgagcg gtatcagctc actcaaaggc ggtaatacgg ttatccacag aatcagggga
+      241 taacgcagga aagaacatgt gagcaaaagg ccagcaaaag gccaggaacc gtaaaaaggc
+      301 cgcgttgctg gcgtttttcc acaggctccg cccccctgac gagcatcaca aaaatcgacg
+      361 ctcaagtcag aggtggcgaa acccgacagg actataaaga taccaggcgt ttccccctgg
+      421 aagctccctc gtgcgctctc ctgttccgac cctgccgctt accggatacc tgtccgcctt
+      481 tctcccttcg ggaagcgtgg cgctttctca tagctcacgc tgtaggtatc tcagttcggt
+      541 gtaggtcgtt cgctccaagc tgggctgtgt gcacgaaccc cccgttcagc ccgaccgctg
+      601 cgccttatcc ggtaactatc gtcttgagtc caacccggta agacacgact tatcgccact
+      661 ggcagcagcc actggtaaca ggattagcag agcgaggtat gtaggcggtg ctacagagtt
+      721 cttgaagtgg tggcctaact acggctacac tagaagaaca gtatttggta tctgcgctct
+      781 gctgaagcca gttaccttcg gaaaaagagt tggtagctct tgatccggca aacaaaccac
+      841 cgctggtagc ggtggttttt ttgtttgcaa gcagcagatt acgcgcagaa aaaaaggatc
+      901 tcaagaagat cctttgatct tttctacggg gtctgacgct cagtggaacg aaaactcacg
+      961 ttaagggatt ttggtcatga gattatcaaa aaggatcttc acctagatcc ttttaaatta
+     1021 aaaatgaagt tttaaatcaa tctaaagtat atatgagtaa acttggtctg acagctcgag
+     1081 gcttggattc tcaccaataa aaaacgcccg gcggcaaccg agcgttctga acaaatccag
+     1141 atggagttct gaggtcatta ctggatctat caacaggagt ccaagcgagc tcgatatcaa
+     1201 attacgcccc gccctgccac tcatcgcagt actgttgtaa ttcattaagc attctgccga
+     1261 catggaagcc atcacaaacg gcatgatgaa cctgaatcgc cagcggcatc agcaccttgt
+     1321 cgccttgcgt ataatatttg cccatggtga aaacgggggc gaagaagttg tccatattgg
+     1381 ccacgtttaa atcaaaactg gtgaaactca cccagggatt ggctgaaacg aaaaacatat
+     1441 tctcaataaa ccctttaggg aaataggcca ggttttcacc gtaacacgcc acatcttgcg
+     1501 aatatatgtg tagaaactgc cggaaatcgt cgtggtattc actccagagc gatgaaaacg
+     1561 tttcagtttg ctcatggaaa acggtgtaac aagggtgaac actatcccat atcaccagct
+     1621 caccgtcttt cattgccata cgaaattccg gatgagcatt catcaggcgg gcaagaatgt
+     1681 gaataaaggc cggataaaac ttgtgcttat ttttctttac ggtctttaaa aaggccgtaa
+     1741 tatccagctg aacggtctgg ttataggtac attgagcaac tgactgaaat gcctcaaaat
+     1801 gttctttacg atgccattgg gatatatcaa cggtggtata tccagtgatt tttttctcca
+     1861 ttttagcttc cttagctcct gaaaatctcg ataactcaaa aaatacgccc ggtagtgatc
+     1921 ttatttcatt atggtgaaag ttggaacctc ttacgtgccc gatcaactcg agtgccacct
+     1981 gacgtctaag aaaccattat tatcatgaca ttaacctata aaaataggcg tatcacgagg
+     2041 cagaatttca gataaaaaaa atccttagct ttcgctaagg atgatttctg gaattcgcgg
+     2101 ccgcttctag agcgatgagt
 //
 LOCUS       pTKS_L0_001_AtUBQ10_P-5'UTR 2750 bp    DNA     circular UNA 20-OCT-2026
 DEFINITION  Arabidopsis thaliana Ubiquitin10 Promoter - 5'UTR.
@@ -368,6 +380,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(946..1534)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1717..1811)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -471,6 +486,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(654..1242)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1425..1519)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -561,6 +579,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2480..3068)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3251..3345)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -682,6 +703,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2213..2801)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2984..3078)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -798,6 +822,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2380..2968)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3151..3245)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -917,6 +944,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(1923..2511)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2694..2788)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1027,6 +1057,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(808..1396)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1579..1673)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1119,6 +1152,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2110..2698)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2881..2975)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1232,6 +1268,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2058..2646)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2829..2923)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1346,6 +1385,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2120..2708)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2891..2985)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1462,6 +1504,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2097..2685)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2868..2962)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1576,6 +1621,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2279..2867)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3050..3144)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1693,6 +1741,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2324..2912)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3095..3189)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1811,6 +1862,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2374..2962)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3145..3239)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -1929,6 +1983,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2147..2735)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2918..3012)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2043,6 +2100,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2197..2785)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2968..3062)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2160,6 +2220,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2097..2685)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2868..2962)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2276,6 +2339,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2318..2906)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3089..3183)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2392,6 +2458,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2279..2867)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3050..3144)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2508,6 +2577,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2316..2904)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3087..3181)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2646,6 +2718,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2186..2774)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2957..3051)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2763,6 +2838,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(818..1406)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1589..1683)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -2896,6 +2974,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(4259..4847)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(5030..5124)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3051,6 +3132,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(1082..1670)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1853..1947)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3153,6 +3237,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(1051..1639)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1822..1916)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3254,6 +3341,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(908..1496)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1679..1773)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3358,6 +3448,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(2023..2611)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2794..2888)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3472,6 +3565,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(851..1439)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1622..1716)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3570,6 +3666,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(3008..3596)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(3779..3873)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3695,6 +3794,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(527..1115)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1298..1392)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3782,6 +3884,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(1723..2311)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2494..2588)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3885,6 +3990,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(537..1125)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1308..1402)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -3972,6 +4080,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(673..1261)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1444..1538)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4036,7 +4147,7 @@ ORIGIN
      2461 cttctagagc gatgagt
 //
 LOCUS       pTKS_L0_034_TkATPSyn_Terminator 2545 bp    DNA     circular UNA 20-OCT-2026
-DEFINITION  Taraxacum kok-saghyz ATP synthase subunit gamma  Terminator.
+DEFINITION  Taraxacum kok-saghyz ATP synthase subunit gamma Terminator.
 ACCESSION   urn.local...2g7-l812szn
 VERSION     urn.local...2g7-l812szn
 KEYWORDS    .
@@ -4060,6 +4171,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(741..1329)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1512..1606)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4149,6 +4263,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(1409..1997)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(2180..2274)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4250,6 +4367,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(709..1297)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1480..1574)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4339,6 +4459,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(688..1276)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1459..1553)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4427,6 +4550,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(685..1273)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1456..1550)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4515,6 +4641,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(765..1353)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1536..1630)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4604,6 +4733,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(667..1255)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1438..1532)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4692,6 +4824,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(794..1382)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1565..1659)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4783,6 +4918,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(685..1273)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1456..1550)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4872,6 +5010,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(645..1233)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1416..1510)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -4962,6 +5103,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(867..1455)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1638..1732)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -5056,6 +5200,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(916..1504)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1687..1781)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -5148,6 +5295,9 @@ FEATURES             Location/Qualifiers
                      /regulatory_class="terminator"
                      /standard_name="his operon terminator"
      rep_origin      complement(679..1267)
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      regulatory      complement(1450..1544)
                      /regulatory_class="terminator"
                      /standard_name="lambda t0 terminator"
@@ -5270,6 +5420,9 @@ FEATURES             Location/Qualifiers
                      T-strand transfer"
                      /recombination_class="other"
      rep_origin      1297..2060
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
      misc_feature    2061..4732
                      /standard_name="pVS1 replicon"
      promoter        2061..2181
@@ -5313,6 +5466,7 @@ FEATURES             Location/Qualifiers
                      /standard_name="Ori2"
                      /note="pVS1 oriV subregion"
      rep_origin      complement(4379..4573)
+                     /standard_name="pVS1 oriV"
      misc_feature    4439..4481
                      /standard_name="Ori1"
                      /note="pVS1 oriV subregion"
@@ -5445,13 +5599,61 @@ FEATURES             Location/Qualifiers
      source          1..5727
                      /mol_type="other DNA"
                      /organism="synthetic DNA construct"
-     rep_origin      join(4968..5727,1..4)
-     misc_feature    5..2676
+     misc_feature    1..151
+                     /standard_name="T-DNA left border region"
+     misc_recomb     70..94
+                     /standard_name="T-DNA left border repeat"
+                     /note="T-DNA border; site of VirD1/VirD2 nicking and
+                     T-strand transfer"
+                     /recombination_class="other"
+     misc_feature    complement(152..155)
+                     /standard_name="Backbone Overhang"
+     misc_feature    156..1163
+                     /standard_name="mScarlet-I dropout cassette"
+                     /note="dropout cassette; replaced during assembly"
+     protein_bind    complement(157..162)
+                     /bound_moiety="BsmBI"
+                     /standard_name="BsmBI site"
+     promoter        166..295
+                     /standard_name="BBa_J72163 GlpT Promoter"
+     regulatory      296..331
+                     /regulatory_class="ribosome_binding_site"
+                     /standard_name="sfGFP Ribosome Binding Site"
+     CDS             332..1027
+                     /product="mScarlet-I fluorescent protein"
+                     /standard_name="mScarlet-I"
+                     /codon_start=1
+                     /transl_table=11
+                     /translation="MRKGEAVIKEFMRFKVHMEGSMNGHEFEIEGEGEGRPYEGTQTAK
+                     LKVTKGGPLPFSWDILSPQFMYGSRAFIKHPADIPDYYKQSFPEGFKWERVMNFEDGGA
+                     VTVTQDTSLEDGTLIYKVKLRGTNFPPDGPVMQKKTMGWEASTERLYPEDGVLKGDIKM
+                     ALRLKDGGRYLADFKTTYKAKKPVQMPGAYNVDRKLDITSHNEDYTVVEQYERSEGRHS
+                     TGGMDELYK"
+     regulatory      1028..1156
+                     /regulatory_class="terminator"
+                     /standard_name="BBa_B0015 Terminator"
+     protein_bind    1157..1162
+                     /bound_moiety="BsmBI"
+                     /standard_name="BsmBI site"
+     misc_feature    1164..1167
+                     /standard_name="Backbone Overhang"
+     misc_feature    1169..1296
+                     /standard_name="T-DNA right border region"
+     misc_recomb     1187..1211
+                     /standard_name="T-DNA right border repeat"
+                     /note="T-DNA border; site of VirD1/VirD2 nicking and
+                     T-strand transfer"
+                     /recombination_class="other"
+     rep_origin      1297..2060
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
+     misc_feature    2061..4732
                      /standard_name="pVS1 replicon"
-     promoter        5..125
+     promoter        2061..2181
                      /note="includes the staA ribosome binding site"
                      /standard_name="staA Promoter"
-     CDS             126..755
+     CDS             2182..2811
                      /gene="staA"
                      /product="plasmid stability protein StaA"
                      /standard_name="pVS1 staA CDS"
@@ -5461,15 +5663,15 @@ FEATURES             Location/Qualifiers
                      DWAAVREDQPLTVVGIDRPTIDRDVKAIGRRDFVVIDGAPQAADLAVSAIKAADFVLIP
                      VQPSPYDIWATADLVELVKQRIEVTDGRLQAAFVVSRAIKGTRIGGEVAEALAGYELPI
                      LESRITQRVSYPGTAAAGTTVLESEPEGDAAREVQALAAEIKSKLI"
-     regulatory      756..905
+     regulatory      2812..2961
                      /regulatory_class="terminator"
                      /standard_name="staA terminator"
-     promoter        906..1170
+     promoter        2962..3226
                      /standard_name="repA Promoter"
-     regulatory      1171..1183
+     regulatory      3227..3239
                      /regulatory_class="ribosome_binding_site"
                      /standard_name="repA RBS"
-     CDS             1184..2257
+     CDS             3240..4313
                      /gene="repA"
                      /product="replication protein RepA"
                      /standard_name="pVS1 repA CDS"
@@ -5482,19 +5684,20 @@ FEATURES             Location/Qualifiers
                      ALISRYKIVKSETGRPEYIEIELADWMYREITEGKNPDVLTVHPDYFLIDPGIGRFLYR
                      LARRAAGKAEARWLFKTIYERSGSAGEFKKFCFTVRKLIGSNDLPEYDLKEEAGQAGPI
                      LVMRYRNLIEGEASAGS"
-     regulatory      2258..2322
+     regulatory      4314..4378
                      /regulatory_class="terminator"
                      /standard_name="repA terminator"
-     misc_feature    2313..2340
+     misc_feature    4369..4396
                      /standard_name="Ori2"
                      /note="pVS1 oriV subregion"
-     rep_origin      complement(2323..2517)
-     misc_feature    2383..2425
+     rep_origin      complement(4379..4573)
+                     /standard_name="pVS1 oriV"
+     misc_feature    4439..4481
                      /standard_name="Ori1"
                      /note="pVS1 oriV subregion"
-     promoter        2677..2824
+     promoter        4733..4880
                      /standard_name="KanR Promoter"
-     CDS             2825..3640
+     CDS             4881..5696
                      /gene="nptII"
                      /product="aminoglycoside 3'-phosphotransferase"
                      /standard_name="KanR"
@@ -5505,151 +5708,106 @@ FEATURES             Location/Qualifiers
                      TAFQVLEEYPDSGENIVDALAVFLRRLHSIPVCNCPFNSDRVFRLAQAQSRMNNGLVDA
                      SDFDDERNGWPVEQVWKEMHKLLPFSPDSVVTHGDFSLDNLIFDEGKLIGCIDVGRVGI
                      ADRYQDLAILWNCLGEFSPSLQKRLFQKYGIDNPDMNKLQFHLMLDEFF"
-     regulatory      3641..3671
+     regulatory      5697..5727
                      /regulatory_class="terminator"
                      /standard_name="KanR terminator"
-     misc_feature    3672..3822
-                     /standard_name="T-DNA left border region"
-     misc_recomb     3741..3765
-                     /standard_name="T-DNA left border repeat"
-                     /note="T-DNA border; site of VirD1/VirD2 nicking and
-                     T-strand transfer"
-                     /recombination_class="other"
-     misc_feature    complement(3823..3826)
-                     /standard_name="Backbone Overhang"
-     misc_feature    3827..4834
-                     /standard_name="mScarlet-I dropout cassette"
-                     /note="dropout cassette; replaced during assembly"
-     protein_bind    complement(3828..3833)
-                     /bound_moiety="BsmBI"
-                     /standard_name="BsmBI site"
-     promoter        3837..3966
-                     /standard_name="BBa_J72163 GlpT Promoter"
-     regulatory      3967..4002
-                     /regulatory_class="ribosome_binding_site"
-                     /standard_name="sfGFP Ribosome Binding Site"
-     CDS             4003..4698
-                     /product="mScarlet-I fluorescent protein"
-                     /standard_name="mScarlet-I"
-                     /codon_start=1
-                     /transl_table=11
-                     /translation="MRKGEAVIKEFMRFKVHMEGSMNGHEFEIEGEGEGRPYEGTQTAK
-                     LKVTKGGPLPFSWDILSPQFMYGSRAFIKHPADIPDYYKQSFPEGFKWERVMNFEDGGA
-                     VTVTQDTSLEDGTLIYKVKLRGTNFPPDGPVMQKKTMGWEASTERLYPEDGVLKGDIKM
-                     ALRLKDGGRYLADFKTTYKAKKPVQMPGAYNVDRKLDITSHNEDYTVVEQYERSEGRHS
-                     TGGMDELYK"
-     regulatory      4699..4827
-                     /regulatory_class="terminator"
-                     /standard_name="BBa_B0015 Terminator"
-     protein_bind    4828..4833
-                     /bound_moiety="BsmBI"
-                     /standard_name="BsmBI site"
-     misc_feature    4835..4838
-                     /standard_name="Backbone Overhang"
-     misc_feature    4840..4967
-                     /standard_name="T-DNA right border region"
-     misc_recomb     4858..4882
-                     /standard_name="T-DNA right border repeat"
-                     /note="T-DNA border; site of VirD1/VirD2 nicking and
-                     T-strand transfer"
-                     /recombination_class="other"
 ORIGIN
-        1 ccgtctgaag aaaccgagcg ccgccgtcta aaaaggtgat gtgtatttga gtaaaacagc
-       61 ttgcgtcatg cggtcgctgc gtatatgatg cgatgagtaa ataaacaaat acgcaagggg
-      121 aacgcatgaa ggttatcgct gtacttaacc agaaaggcgg gtcaggcaag acgaccatcg
-      181 caacccatct agcccgcgcc ctgcaactcg ccggggccga tgttctgtta gtcgattccg
-      241 atccccaggg cagtgcccgc gattgggcgg ccgtgcggga agatcaaccg ctaaccgttg
-      301 tcggcatcga ccgcccgacg attgaccgcg acgtgaaggc catcggccgg cgcgacttcg
-      361 tagtgatcga cggagcgccc caggcggcgg acttggctgt gtccgcgatc aaggcagccg
-      421 acttcgtgct gattccggtg cagccaagcc cttacgacat atgggccacc gccgacctgg
-      481 tggagctggt taagcagcgc attgaggtca cggatggaag gctacaagcg gcctttgtcg
-      541 tgtcgcgggc gatcaaaggc acgcgcatcg gcggtgaggt tgccgaggcg ctggccgggt
-      601 acgagctgcc cattcttgag tcccgtatca cgcagcgcgt gagctaccca ggcactgccg
-      661 ccgccggcac aaccgttctt gaatcagaac ccgagggcga cgctgcccgc gaggtccagg
-      721 cgctggccgc tgaaattaaa tcaaaactca tttgagttaa tgaggtaaag agaaaatgag
-      781 caaaagcaca aacacgctaa gtgccggccg tccgagcgca cgcagcagca aggctgcaac
-      841 gttggccagc ctggcagaca cgccagccat gaagcgggtc aactttcagt tgccggcgga
-      901 ggatcacacc aagctgaaga tgtacgcggt acgccaaggc aagaccatta ccgagctgct
-      961 atctgaatac atcgcgcagc taccagagta aatgagcaaa tgaataaatg agtagatgaa
-     1021 ttttagcggc taaaggaggc ggcatggaaa atcaagaaca accaggcacc gacgccgtgg
-     1081 aatgccccat gtgtggagga acgggcggtt ggccaggcgt aagcggctgg gttgcctgcc
-     1141 ggccctgcaa tggcactgga acccccaagc ccgaggaatc ggcgtgagcg gtcgcaaacc
-     1201 atccggcccg gtacaaatcg gcgcggcgct gggtgatgac ctggtggaga agttgaaggc
-     1261 cgcgcaggcc gcccagcggc aacgcatcga ggcagaagca cgccccggtg aatcgtggca
-     1321 agcggccgct gatcgaatcc gcaaagaatc ccggcaaccg ccggcagccg gtgcgccgtc
-     1381 gattaggaag ccgcccaagg gcgacgagca accagatttt ttcgttccga tgctctatga
-     1441 cgtgggcacc cgcgatagtc gcagcatcat ggacgtggcc gttttccgtc tgtcgaagcg
-     1501 tgaccgacga gctggcgagg tgatccgcta cgagcttcca gacgggcacg tagaggtttc
-     1561 cgcagggccg gccggcatgg ccagtgtgtg ggattacgac ctggtactga tggcggtttc
-     1621 ccatctaacc gaatccatga accgataccg ggaagggaag ggagacaagc ccggccgcgt
-     1681 gttccgtcca cacgttgcgg acgtactcaa gttctgccgg cgagccgatg gcggaaagca
-     1741 gaaagacgac ctggtagaaa cctgcattcg gttaaacacc acgcacgttg ccatgcagcg
-     1801 tacgaagaag gccaagaacg gccgcctggt gacggtatcc gagggtgaag ccttgattag
-     1861 ccgctacaag atcgtaaaga gcgaaaccgg gcggccggag tacatcgaga tcgagctagc
-     1921 tgattggatg taccgcgaga tcacagaagg caagaacccg gacgtgctga cggttcaccc
-     1981 cgattacttt ttgatcgatc ccggcatcgg ccgttttctc taccgcctgg cacgccgcgc
-     2041 cgcaggcaag gcagaagcca gatggttgtt caagacgatc tacgaacgca gtggcagcgc
-     2101 cggagagttc aagaagttct gtttcaccgt gcgcaagctg atcgggtcaa atgacctgcc
-     2161 ggagtacgat ttgaaggagg aggcggggca ggctggcccg atcctagtca tgcgctaccg
-     2221 caacctgatc gagggcgaag catccgccgg ttcctaatgt acggagcaga tgctagggca
-     2281 aattgcccta gcaggggaaa aaggtcgaaa aggcctcttt cctgtggata gcacgtacat
-     2341 tgggaaccca aagccgtaca ttgggaaccg gaacccgtac attgggaacc caaagccgta
-     2401 cattgggaac cggtcacaca tgtaagtgac tgatataaaa gagaaaaaag gcgatttttc
-     2461 cgcctaaaac tctttaaaac ttattaaaac tcttaaaacc cgcctggcct gtgcataact
-     2521 gtctggccag cgcacagccc aagagctgca aaaagcgcct acccttcggt cgctgcgctc
-     2581 cctacgcccc gccgcttcgc gtcggcctat cgcggccgct ggccgctcaa aaatggctgg
-     2641 cctacggcca ggcaatctac cagggcgcgg acaagcctga tccttcaact cagcaaaagt
-     2701 tcgatttatt caacaaagcc acgttgtgtc tcaaaatctc tgatgttaca ttgcacaaga
-     2761 taaaaatata tcatcatgaa caataaaact gtctgcttac ataaacagta atacaagggg
-     2821 tgttatgagc catattcaac gggaaacgtc ttgctccagg ccgcgattaa attccaacat
-     2881 ggatgctgat ttatatgggt ataaatgggc tcgcgataat gtcgggcaat caggtgcgac
-     2941 aatctatcga ttgtatggga agcccgatgc gccagagttg tttctgaaac atggcaaagg
-     3001 tagcgttgcc aatgatgtta cagatgagat ggtcagacta aactggctga cggaatttat
-     3061 gcctcttccg accatcaagc attttatccg tactcctgat gatgcatggt tactcaccac
-     3121 tgcgatcccc gggaaaacag cattccaggt attagaagaa tatcctgatt caggtgaaaa
-     3181 tattgttgat gcgctggcag tgttcctgcg ccggttgcat tcgattcctg tttgtaattg
-     3241 tccttttaac agcgatcgcg tatttcgcct cgctcaggcg caatcacgaa tgaataacgg
-     3301 tttggttgat gcgagtgatt ttgatgacga gcgtaatggc tggcctgttg aacaagtctg
-     3361 gaaagaaatg cataagcttt tgccattctc accggattca gtcgtcactc atggtgattt
-     3421 ctcacttgat aaccttattt ttgacgaggg gaaattaata ggttgtattg atgttggacg
-     3481 agtcggaatc gcagaccgat accaggatct tgccatccta tggaactgcc tcggtgagtt
-     3541 ttctccttca ttacagaaac ggctttttca aaaatatggt attgataatc ctgatatgaa
-     3601 taaattgcag tttcatttga tgctcgatga gtttttctaa tcagaattgg ttaattggtt
-     3661 gtaacacaat ctgatgggct gcctgtatcg agtggtgatt ttgtgccgag ctgccggtcg
-     3721 gggagctgtt ggctggctgg tggcaggata tattgtggtg taaacaaatt gacgcttaga
-     3781 caacttaata acacattgcg gacgttttta atgtactggg gtaacatgag acgagagaaa
-     3841 gtgaaacgtg atttcatgcg tcattttgaa cattttgtaa atcttattta ataatgtgtg
-     3901 cggcaattca catttaattt atgaatgttt tcttaacatc gcggcaactc aagaaacggc
-     3961 aggttcggat cttagctact agagaaagag gagaaatact agatgcgtaa aggcgaagca
-     4021 gtgatcaaag aatttatgcg cttcaaagtt cacatggaag gttctatgaa cggccacgaa
-     4081 tttgaaattg aaggtgaagg cgaaggtcgt ccatacgaag gtactcaaac cgcaaaactg
-     4141 aaagttacca aaggtggtcc actgccattt tcttgggata ttctgtctcc acaatttatg
-     4201 tacggttctc gtgcatttat caaacaccca gcagatattc cagactacta caaacaatct
-     4261 tttccggaag gtttcaaatg ggaacgtgtt atgaattttg aagatggtgg tgcagttacg
-     4321 gttacccaag atacctctct ggaagatggt actctgatct acaaagttaa actgcgtggt
-     4381 actaactttc caccagatgg tccagttatg cagaaaaaaa ccatgggttg ggaagcatct
-     4441 accgaacgtc tgtacccaga agatggcgtt ctgaaaggtg atatcaaaat ggcactgcgt
-     4501 ctgaaagatg gcggtcgtta cctggcagat ttcaaaacca cctacaaagc gaaaaaacca
-     4561 gttcaaatgc caggtgcata caacgttgat cgtaaactgg atattaccag ccacaacgaa
-     4621 gattacaccg ttgttgaaca atacgaacgt tctgaaggcc gtcactctac cggtggtatg
-     4681 gatgaactgt acaaataacc aggcatcaaa taaaacgaaa ggctcagtcg aaagactggg
-     4741 cctttcgttt tatctgttgt ttgtcggtga acgctctcta ctagagtcac actggctcac
-     4801 cttcgggtgg gcctttctgc gtttatacgt ctcaagactg tttaaactat cagtgtttga
-     4861 caggatatat tggcgggtaa acctaagaga aaagagcgtt tattagaata atcggatatt
-     4921 taaaagggcg tgaaaaggtt tatccgttcg tccatttgta tgtgccatca tgaccaaaat
-     4981 cccttaacgt gagttttcgt tccactgagc gtcagacccc gtagaaaaga tcaaaggatc
-     5041 ttcttgagat cctttttttc tgcgcgtaat ctgctgcttg caaacaaaaa aaccaccgct
-     5101 accagcggtg gtttgtttgc cggatcaaga gctaccaact ctttttccga aggtaactgg
-     5161 cttcagcaga gcgcagatac caaatactgt tcttctagtg tagccgtagt taggccacca
-     5221 cttcaagaac tctgtagcac cgcctacata cctcgctctg ctaatcctgt taccagtggc
-     5281 tgctgccagt ggcgataagt cgtgtcttac cgggttggac tcaagacgat agttaccgga
-     5341 taaggcgcag cggtcgggct gaacgggggg ttcgtgcaca cagcccagct tggagcgaac
-     5401 gacctacacc gaactgagat acctacagcg tgagctatga gaaagcgcca cgcttcccga
-     5461 agggagaaag gcggacaggt atccggtaag cggcagggtc ggaacaggag agcgcacgag
-     5521 ggagcttcca gggggaaacg cctggtatct ttatagtcct gtcgggtttc gccacctctg
-     5581 acttgagcgt cgatttttgt gatgctcgtc aggggggcgg agcctatgga aaaacgccag
-     5641 caacgcggcc tttttacggt tcctggcctt ttgctggcct tttgctcaca tgttctttcc
-     5701 tgcgttatcc cctgattctg tggataa
+        1 tgatgggctg cctgtatcga gtggtgattt tgtgccgagc tgccggtcgg ggagctgttg
+       61 gctggctggt ggcaggatat attgtggtgt aaacaaattg acgcttagac aacttaataa
+      121 cacattgcgg acgtttttaa tgtactgggg taacatgaga cgagagaaag tgaaacgtga
+      181 tttcatgcgt cattttgaac attttgtaaa tcttatttaa taatgtgtgc ggcaattcac
+      241 atttaattta tgaatgtttt cttaacatcg cggcaactca agaaacggca ggttcggatc
+      301 ttagctacta gagaaagagg agaaatacta gatgcgtaaa ggcgaagcag tgatcaaaga
+      361 atttatgcgc ttcaaagttc acatggaagg ttctatgaac ggccacgaat ttgaaattga
+      421 aggtgaaggc gaaggtcgtc catacgaagg tactcaaacc gcaaaactga aagttaccaa
+      481 aggtggtcca ctgccatttt cttgggatat tctgtctcca caatttatgt acggttctcg
+      541 tgcatttatc aaacacccag cagatattcc agactactac aaacaatctt ttccggaagg
+      601 tttcaaatgg gaacgtgtta tgaattttga agatggtggt gcagttacgg ttacccaaga
+      661 tacctctctg gaagatggta ctctgatcta caaagttaaa ctgcgtggta ctaactttcc
+      721 accagatggt ccagttatgc agaaaaaaac catgggttgg gaagcatcta ccgaacgtct
+      781 gtacccagaa gatggcgttc tgaaaggtga tatcaaaatg gcactgcgtc tgaaagatgg
+      841 cggtcgttac ctggcagatt tcaaaaccac ctacaaagcg aaaaaaccag ttcaaatgcc
+      901 aggtgcatac aacgttgatc gtaaactgga tattaccagc cacaacgaag attacaccgt
+      961 tgttgaacaa tacgaacgtt ctgaaggccg tcactctacc ggtggtatgg atgaactgta
+     1021 caaataacca ggcatcaaat aaaacgaaag gctcagtcga aagactgggc ctttcgtttt
+     1081 atctgttgtt tgtcggtgaa cgctctctac tagagtcaca ctggctcacc ttcgggtggg
+     1141 cctttctgcg tttatacgtc tcaagactgt ttaaactatc agtgtttgac aggatatatt
+     1201 ggcgggtaaa cctaagagaa aagagcgttt attagaataa tcggatattt aaaagggcgt
+     1261 gaaaaggttt atccgttcgt ccatttgtat gtgccatcat gaccaaaatc ccttaacgtg
+     1321 agttttcgtt ccactgagcg tcagaccccg tagaaaagat caaaggatct tcttgagatc
+     1381 ctttttttct gcgcgtaatc tgctgcttgc aaacaaaaaa accaccgcta ccagcggtgg
+     1441 tttgtttgcc ggatcaagag ctaccaactc tttttccgaa ggtaactggc ttcagcagag
+     1501 cgcagatacc aaatactgtt cttctagtgt agccgtagtt aggccaccac ttcaagaact
+     1561 ctgtagcacc gcctacatac ctcgctctgc taatcctgtt accagtggct gctgccagtg
+     1621 gcgataagtc gtgtcttacc gggttggact caagacgata gttaccggat aaggcgcagc
+     1681 ggtcgggctg aacggggggt tcgtgcacac agcccagctt ggagcgaacg acctacaccg
+     1741 aactgagata cctacagcgt gagctatgag aaagcgccac gcttcccgaa gggagaaagg
+     1801 cggacaggta tccggtaagc ggcagggtcg gaacaggaga gcgcacgagg gagcttccag
+     1861 ggggaaacgc ctggtatctt tatagtcctg tcgggtttcg ccacctctga cttgagcgtc
+     1921 gatttttgtg atgctcgtca ggggggcgga gcctatggaa aaacgccagc aacgcggcct
+     1981 ttttacggtt cctggccttt tgctggcctt ttgctcacat gttctttcct gcgttatccc
+     2041 ctgattctgt ggataaccgt ctgaagaaac cgagcgccgc cgtctaaaaa ggtgatgtgt
+     2101 atttgagtaa aacagcttgc gtcatgcggt cgctgcgtat atgatgcgat gagtaaataa
+     2161 acaaatacgc aaggggaacg catgaaggtt atcgctgtac ttaaccagaa aggcgggtca
+     2221 ggcaagacga ccatcgcaac ccatctagcc cgcgccctgc aactcgccgg ggccgatgtt
+     2281 ctgttagtcg attccgatcc ccagggcagt gcccgcgatt gggcggccgt gcgggaagat
+     2341 caaccgctaa ccgttgtcgg catcgaccgc ccgacgattg accgcgacgt gaaggccatc
+     2401 ggccggcgcg acttcgtagt gatcgacgga gcgccccagg cggcggactt ggctgtgtcc
+     2461 gcgatcaagg cagccgactt cgtgctgatt ccggtgcagc caagccctta cgacatatgg
+     2521 gccaccgccg acctggtgga gctggttaag cagcgcattg aggtcacgga tggaaggcta
+     2581 caagcggcct ttgtcgtgtc gcgggcgatc aaaggcacgc gcatcggcgg tgaggttgcc
+     2641 gaggcgctgg ccgggtacga gctgcccatt cttgagtccc gtatcacgca gcgcgtgagc
+     2701 tacccaggca ctgccgccgc cggcacaacc gttcttgaat cagaacccga gggcgacgct
+     2761 gcccgcgagg tccaggcgct ggccgctgaa attaaatcaa aactcatttg agttaatgag
+     2821 gtaaagagaa aatgagcaaa agcacaaaca cgctaagtgc cggccgtccg agcgcacgca
+     2881 gcagcaaggc tgcaacgttg gccagcctgg cagacacgcc agccatgaag cgggtcaact
+     2941 ttcagttgcc ggcggaggat cacaccaagc tgaagatgta cgcggtacgc caaggcaaga
+     3001 ccattaccga gctgctatct gaatacatcg cgcagctacc agagtaaatg agcaaatgaa
+     3061 taaatgagta gatgaatttt agcggctaaa ggaggcggca tggaaaatca agaacaacca
+     3121 ggcaccgacg ccgtggaatg ccccatgtgt ggaggaacgg gcggttggcc aggcgtaagc
+     3181 ggctgggttg cctgccggcc ctgcaatggc actggaaccc ccaagcccga ggaatcggcg
+     3241 tgagcggtcg caaaccatcc ggcccggtac aaatcggcgc ggcgctgggt gatgacctgg
+     3301 tggagaagtt gaaggccgcg caggccgccc agcggcaacg catcgaggca gaagcacgcc
+     3361 ccggtgaatc gtggcaagcg gccgctgatc gaatccgcaa agaatcccgg caaccgccgg
+     3421 cagccggtgc gccgtcgatt aggaagccgc ccaagggcga cgagcaacca gattttttcg
+     3481 ttccgatgct ctatgacgtg ggcacccgcg atagtcgcag catcatggac gtggccgttt
+     3541 tccgtctgtc gaagcgtgac cgacgagctg gcgaggtgat ccgctacgag cttccagacg
+     3601 ggcacgtaga ggtttccgca gggccggccg gcatggccag tgtgtgggat tacgacctgg
+     3661 tactgatggc ggtttcccat ctaaccgaat ccatgaaccg ataccgggaa gggaagggag
+     3721 acaagcccgg ccgcgtgttc cgtccacacg ttgcggacgt actcaagttc tgccggcgag
+     3781 ccgatggcgg aaagcagaaa gacgacctgg tagaaacctg cattcggtta aacaccacgc
+     3841 acgttgccat gcagcgtacg aagaaggcca agaacggccg cctggtgacg gtatccgagg
+     3901 gtgaagcctt gattagccgc tacaagatcg taaagagcga aaccgggcgg ccggagtaca
+     3961 tcgagatcga gctagctgat tggatgtacc gcgagatcac agaaggcaag aacccggacg
+     4021 tgctgacggt tcaccccgat tactttttga tcgatcccgg catcggccgt tttctctacc
+     4081 gcctggcacg ccgcgccgca ggcaaggcag aagccagatg gttgttcaag acgatctacg
+     4141 aacgcagtgg cagcgccgga gagttcaaga agttctgttt caccgtgcgc aagctgatcg
+     4201 ggtcaaatga cctgccggag tacgatttga aggaggaggc ggggcaggct ggcccgatcc
+     4261 tagtcatgcg ctaccgcaac ctgatcgagg gcgaagcatc cgccggttcc taatgtacgg
+     4321 agcagatgct agggcaaatt gccctagcag gggaaaaagg tcgaaaaggc ctctttcctg
+     4381 tggatagcac gtacattggg aacccaaagc cgtacattgg gaaccggaac ccgtacattg
+     4441 ggaacccaaa gccgtacatt gggaaccggt cacacatgta agtgactgat ataaaagaga
+     4501 aaaaaggcga tttttccgcc taaaactctt taaaacttat taaaactctt aaaacccgcc
+     4561 tggcctgtgc ataactgtct ggccagcgca cagcccaaga gctgcaaaaa gcgcctaccc
+     4621 ttcggtcgct gcgctcccta cgccccgccg cttcgcgtcg gcctatcgcg gccgctggcc
+     4681 gctcaaaaat ggctggccta cggccaggca atctaccagg gcgcggacaa gcctgatcct
+     4741 tcaactcagc aaaagttcga tttattcaac aaagccacgt tgtgtctcaa aatctctgat
+     4801 gttacattgc acaagataaa aatatatcat catgaacaat aaaactgtct gcttacataa
+     4861 acagtaatac aaggggtgtt atgagccata ttcaacggga aacgtcttgc tccaggccgc
+     4921 gattaaattc caacatggat gctgatttat atgggtataa atgggctcgc gataatgtcg
+     4981 ggcaatcagg tgcgacaatc tatcgattgt atgggaagcc cgatgcgcca gagttgtttc
+     5041 tgaaacatgg caaaggtagc gttgccaatg atgttacaga tgagatggtc agactaaact
+     5101 ggctgacgga atttatgcct cttccgacca tcaagcattt tatccgtact cctgatgatg
+     5161 catggttact caccactgcg atccccggga aaacagcatt ccaggtatta gaagaatatc
+     5221 ctgattcagg tgaaaatatt gttgatgcgc tggcagtgtt cctgcgccgg ttgcattcga
+     5281 ttcctgtttg taattgtcct tttaacagcg atcgcgtatt tcgcctcgct caggcgcaat
+     5341 cacgaatgaa taacggtttg gttgatgcga gtgattttga tgacgagcgt aatggctggc
+     5401 ctgttgaaca agtctggaaa gaaatgcata agcttttgcc attctcaccg gattcagtcg
+     5461 tcactcatgg tgatttctca cttgataacc ttatttttga cgaggggaaa ttaataggtt
+     5521 gtattgatgt tggacgagtc ggaatcgcag accgatacca ggatcttgcc atcctatgga
+     5581 actgcctcgg tgagttttct ccttcattac agaaacggct ttttcaaaaa tatggtattg
+     5641 ataatcctga tatgaataaa ttgcagtttc atttgatgct cgatgagttt ttctaatcag
+     5701 aattggttaa ttggttgtaa cacaatc
 //
 LOCUS       pTKS_L1_002_Kan/pMB1_pVS_K599 5843 bp    DNA     circular UNA 20-OCT-2026
 DEFINITION  L2 Vector, compatible with the Marburg MoClo Standard, including
@@ -5664,20 +5822,27 @@ FEATURES             Location/Qualifiers
      source          1..5843
                      /mol_type="other DNA"
                      /organism="synthetic DNA construct"
-     misc_feature    complement(1..4)
-                     /standard_name="Backbone overhang"
-     misc_feature    5..1012
+     misc_feature    1..157
+                     /standard_name="T-DNA left border region (K599)"
+     misc_recomb     87..111
+                     /standard_name="T-DNA left border repeat"
+                     /note="T-DNA border; site of VirD1/VirD2 nicking and
+                     T-strand transfer"
+                     /recombination_class="other"
+     misc_feature    complement(158..161)
+                     /standard_name="Backbone Overhang"
+     misc_feature    162..1169
                      /standard_name="mScarlet-I dropout cassette"
                      /note="dropout cassette; replaced during assembly"
-     protein_bind    complement(6..11)
+     protein_bind    complement(163..168)
                      /bound_moiety="BsmBI"
                      /standard_name="BsmBI site"
-     promoter        15..144
+     promoter        172..301
                      /standard_name="BBa_J72163 GlpT Promoter"
-     regulatory      145..180
+     regulatory      302..337
                      /regulatory_class="ribosome_binding_site"
                      /standard_name="sfGFP Ribosome Binding Site"
-     CDS             181..876
+     CDS             338..1033
                      /product="mScarlet-I fluorescent protein"
                      /standard_name="mScarlet-I"
                      /codon_start=1
@@ -5687,34 +5852,37 @@ FEATURES             Location/Qualifiers
                      VTVTQDTSLEDGTLIYKVKLRGTNFPPDGPVMQKKTMGWEASTERLYPEDGVLKGDIKM
                      ALRLKDGGRYLADFKTTYKAKKPVQMPGAYNVDRKLDITSHNEDYTVVEQYERSEGRHS
                      TGGMDELYK"
-     regulatory      877..1005
+     regulatory      1034..1162
                      /regulatory_class="terminator"
                      /standard_name="BBa_B0015 Terminator"
-     protein_bind    1006..1011
+     protein_bind    1163..1168
                      /bound_moiety="BsmBI"
                      /standard_name="BsmBI site"
-     misc_feature    1013..1016
+     misc_feature    1170..1173
                      /standard_name="Backbone Overhang"
-     misc_feature    1018..1254
+     misc_feature    1175..1411
                      /standard_name="T-DNA right border region (K599)"
-     misc_recomb     1053..1072
+     misc_recomb     1210..1229
                      /standard_name="T-DNA right border repeat (K599)"
                      /note="T-DNA border; site of VirD1/VirD2 nicking and
                      T-strand transfer"
                      /note="border repeat predicted by BEAV"
                      /recombination_class="other"
-     repeat_region   1075..1210
+     repeat_region   1232..1367
                      /standard_name="AGTTCGTC tandem repeat"
                      /rpt_type=tandem
                      /rpt_unit_seq="agttcgtc"
                      /note="17 tandem copies"
-     rep_origin      1256..2019
-     misc_feature    2020..4691
+     rep_origin      1413..2176
+                     /standard_name="ori"
+                     /note="pMB1/pUC-type high-copy-number origin of
+                     replication"
+     misc_feature    2177..4848
                      /standard_name="pVS1 replicon"
-     promoter        2020..2140
+     promoter        2177..2297
                      /note="includes the staA ribosome binding site"
                      /standard_name="staA Promoter"
-     CDS             2141..2770
+     CDS             2298..2927
                      /gene="staA"
                      /product="plasmid stability protein StaA"
                      /standard_name="pVS1 staA CDS"
@@ -5724,15 +5892,15 @@ FEATURES             Location/Qualifiers
                      DWAAVREDQPLTVVGIDRPTIDRDVKAIGRRDFVVIDGAPQAADLAVSAIKAADFVLIP
                      VQPSPYDIWATADLVELVKQRIEVTDGRLQAAFVVSRAIKGTRIGGEVAEALAGYELPI
                      LESRITQRVSYPGTAAAGTTVLESEPEGDAAREVQALAAEIKSKLI"
-     regulatory      2771..2920
+     regulatory      2928..3077
                      /regulatory_class="terminator"
                      /standard_name="staA terminator"
-     promoter        2921..3185
+     promoter        3078..3342
                      /standard_name="repA Promoter"
-     regulatory      3186..3198
+     regulatory      3343..3355
                      /regulatory_class="ribosome_binding_site"
                      /standard_name="repA RBS"
-     CDS             3199..4272
+     CDS             3356..4429
                      /gene="repA"
                      /product="replication protein RepA"
                      /standard_name="pVS1 repA CDS"
@@ -5745,19 +5913,20 @@ FEATURES             Location/Qualifiers
                      ALISRYKIVKSETGRPEYIEIELADWMYREITEGKNPDVLTVHPDYFLIDPGIGRFLYR
                      LARRAAGKAEARWLFKTIYERSGSAGEFKKFCFTVRKLIGSNDLPEYDLKEEAGQAGPI
                      LVMRYRNLIEGEASAGS"
-     regulatory      4273..4337
+     regulatory      4430..4494
                      /regulatory_class="terminator"
                      /standard_name="repA terminator"
-     misc_feature    4328..4355
+     misc_feature    4485..4512
                      /standard_name="Ori2"
                      /note="pVS1 oriV subregion"
-     rep_origin      complement(4338..4532)
-     misc_feature    4398..4440
+     rep_origin      complement(4495..4689)
+                     /standard_name="pVS1 oriV"
+     misc_feature    4555..4597
                      /standard_name="Ori1"
                      /note="pVS1 oriV subregion"
-     promoter        4692..4839
+     promoter        4849..4996
                      /standard_name="KanR Promoter"
-     CDS             4840..5655
+     CDS             4997..5812
                      /gene="nptII"
                      /product="aminoglycoside 3'-phosphotransferase"
                      /standard_name="KanR"
@@ -5768,113 +5937,106 @@ FEATURES             Location/Qualifiers
                      TAFQVLEEYPDSGENIVDALAVFLRRLHSIPVCNCPFNSDRVFRLAQAQSRMNNGLVDA
                      SDFDDERNGWPVEQVWKEMHKLLPFSPDSVVTHGDFSLDNLIFDEGKLIGCIDVGRVGI
                      ADRYQDLAILWNCLGEFSPSLQKRLFQKYGIDNPDMNKLQFHLMLDEFF"
-     regulatory      5656..5686
+     regulatory      5813..5843
                      /regulatory_class="terminator"
                      /standard_name="KanR terminator"
-     misc_feature    5687..5843
-                     /standard_name="T-DNA left border region (K599)"
-     misc_recomb     5773..5797
-                     /standard_name="T-DNA left border repeat"
-                     /note="T-DNA border; site of VirD1/VirD2 nicking and
-                     T-strand transfer"
-                     /recombination_class="other"
 ORIGIN
-        1 aacatgagac gagagaaagt gaaacgtgat ttcatgcgtc attttgaaca ttttgtaaat
-       61 cttatttaat aatgtgtgcg gcaattcaca tttaatttat gaatgttttc ttaacatcgc
-      121 ggcaactcaa gaaacggcag gttcggatct tagctactag agaaagagga gaaatactag
-      181 atgcgtaaag gcgaagcagt gatcaaagaa tttatgcgct tcaaagttca catggaaggt
-      241 tctatgaacg gccacgaatt tgaaattgaa ggtgaaggcg aaggtcgtcc atacgaaggt
-      301 actcaaaccg caaaactgaa agttaccaaa ggtggtccac tgccattttc ttgggatatt
-      361 ctgtctccac aatttatgta cggttctcgt gcatttatca aacacccagc agatattcca
-      421 gactactaca aacaatcttt tccggaaggt ttcaaatggg aacgtgttat gaattttgaa
-      481 gatggtggtg cagttacggt tacccaagat acctctctgg aagatggtac tctgatctac
-      541 aaagttaaac tgcgtggtac taactttcca ccagatggtc cagttatgca gaaaaaaacc
-      601 atgggttggg aagcatctac cgaacgtctg tacccagaag atggcgttct gaaaggtgat
-      661 atcaaaatgg cactgcgtct gaaagatggc ggtcgttacc tggcagattt caaaaccacc
-      721 tacaaagcga aaaaaccagt tcaaatgcca ggtgcataca acgttgatcg taaactggat
-      781 attaccagcc acaacgaaga ttacaccgtt gttgaacaat acgaacgttc tgaaggccgt
-      841 cactctaccg gtggtatgga tgaactgtac aaataaccag gcatcaaata aaacgaaagg
-      901 ctcagtcgaa agactgggcc tttcgtttta tctgttgttt gtcggtgaac gctctctact
-      961 agagtcacac tggctcacct tcgggtgggc ctttctgcgt ttatacgtct caagactggg
-     1021 tgatattatt acctaacatg agattgttat ttgacaggat atatcccctt gtctagttcg
-     1081 tcagttcgtc agttcgtcag ttcgtcagtt cgtcagttcg tcagttcgtc agttcgtcag
-     1141 ttcgtcagtt cgtcagttcg tcagttcgtc agttcgtcag ttcgtcagtt cgtcagttcg
-     1201 tcagttcgtc agttcattaa cattgctccg cgcttgcctg atttgagagg ttgtctcatg
-     1261 accaaaatcc cttaacgtga gttttcgttc cactgagcgt cagaccccgt agaaaagatc
-     1321 aaaggatctt cttgagatcc tttttttctg cgcgtaatct gctgcttgca aacaaaaaaa
-     1381 ccaccgctac cagcggtggt ttgtttgccg gatcaagagc taccaactct ttttccgaag
-     1441 gtaactggct tcagcagagc gcagatacca aatactgttc ttctagtgta gccgtagtta
-     1501 ggccaccact tcaagaactc tgtagcaccg cctacatacc tcgctctgct aatcctgtta
-     1561 ccagtggctg ctgccagtgg cgataagtcg tgtcttaccg ggttggactc aagacgatag
-     1621 ttaccggata aggcgcagcg gtcgggctga acggggggtt cgtgcacaca gcccagcttg
-     1681 gagcgaacga cctacaccga actgagatac ctacagcgtg agctatgaga aagcgccacg
-     1741 cttcccgaag ggagaaaggc ggacaggtat ccggtaagcg gcagggtcgg aacaggagag
-     1801 cgcacgaggg agcttccagg gggaaacgcc tggtatcttt atagtcctgt cgggtttcgc
-     1861 cacctctgac ttgagcgtcg atttttgtga tgctcgtcag gggggcggag cctatggaaa
-     1921 aacgccagca acgcggcctt tttacggttc ctggcctttt gctggccttt tgctcacatg
-     1981 ttctttcctg cgttatcccc tgattctgtg gataaccgtc tgaagaaacc gagcgccgcc
-     2041 gtctaaaaag gtgatgtgta tttgagtaaa acagcttgcg tcatgcggtc gctgcgtata
-     2101 tgatgcgatg agtaaataaa caaatacgca aggggaacgc atgaaggtta tcgctgtact
-     2161 taaccagaaa ggcgggtcag gcaagacgac catcgcaacc catctagccc gcgccctgca
-     2221 actcgccggg gccgatgttc tgttagtcga ttccgatccc cagggcagtg cccgcgattg
-     2281 ggcggccgtg cgggaagatc aaccgctaac cgttgtcggc atcgaccgcc cgacgattga
-     2341 ccgcgacgtg aaggccatcg gccggcgcga cttcgtagtg atcgacggag cgccccaggc
-     2401 ggcggacttg gctgtgtccg cgatcaaggc agccgacttc gtgctgattc cggtgcagcc
-     2461 aagcccttac gacatatggg ccaccgccga cctggtggag ctggttaagc agcgcattga
-     2521 ggtcacggat ggaaggctac aagcggcctt tgtcgtgtcg cgggcgatca aaggcacgcg
-     2581 catcggcggt gaggttgccg aggcgctggc cgggtacgag ctgcccattc ttgagtcccg
-     2641 tatcacgcag cgcgtgagct acccaggcac tgccgccgcc ggcacaaccg ttcttgaatc
-     2701 agaacccgag ggcgacgctg cccgcgaggt ccaggcgctg gccgctgaaa ttaaatcaaa
-     2761 actcatttga gttaatgagg taaagagaaa atgagcaaaa gcacaaacac gctaagtgcc
-     2821 ggccgtccga gcgcacgcag cagcaaggct gcaacgttgg ccagcctggc agacacgcca
-     2881 gccatgaagc gggtcaactt tcagttgccg gcggaggatc acaccaagct gaagatgtac
-     2941 gcggtacgcc aaggcaagac cattaccgag ctgctatctg aatacatcgc gcagctacca
-     3001 gagtaaatga gcaaatgaat aaatgagtag atgaatttta gcggctaaag gaggcggcat
-     3061 ggaaaatcaa gaacaaccag gcaccgacgc cgtggaatgc cccatgtgtg gaggaacggg
-     3121 cggttggcca ggcgtaagcg gctgggttgc ctgccggccc tgcaatggca ctggaacccc
-     3181 caagcccgag gaatcggcgt gagcggtcgc aaaccatccg gcccggtaca aatcggcgcg
-     3241 gcgctgggtg atgacctggt ggagaagttg aaggccgcgc aggccgccca gcggcaacgc
-     3301 atcgaggcag aagcacgccc cggtgaatcg tggcaagcgg ccgctgatcg aatccgcaaa
-     3361 gaatcccggc aaccgccggc agccggtgcg ccgtcgatta ggaagccgcc caagggcgac
-     3421 gagcaaccag attttttcgt tccgatgctc tatgacgtgg gcacccgcga tagtcgcagc
-     3481 atcatggacg tggccgtttt ccgtctgtcg aagcgtgacc gacgagctgg cgaggtgatc
-     3541 cgctacgagc ttccagacgg gcacgtagag gtttccgcag ggccggccgg catggccagt
-     3601 gtgtgggatt acgacctggt actgatggcg gtttcccatc taaccgaatc catgaaccga
-     3661 taccgggaag ggaagggaga caagcccggc cgcgtgttcc gtccacacgt tgcggacgta
-     3721 ctcaagttct gccggcgagc cgatggcgga aagcagaaag acgacctggt agaaacctgc
-     3781 attcggttaa acaccacgca cgttgccatg cagcgtacga agaaggccaa gaacggccgc
-     3841 ctggtgacgg tatccgaggg tgaagccttg attagccgct acaagatcgt aaagagcgaa
-     3901 accgggcggc cggagtacat cgagatcgag ctagctgatt ggatgtaccg cgagatcaca
-     3961 gaaggcaaga acccggacgt gctgacggtt caccccgatt actttttgat cgatcccggc
-     4021 atcggccgtt ttctctaccg cctggcacgc cgcgccgcag gcaaggcaga agccagatgg
-     4081 ttgttcaaga cgatctacga acgcagtggc agcgccggag agttcaagaa gttctgtttc
-     4141 accgtgcgca agctgatcgg gtcaaatgac ctgccggagt acgatttgaa ggaggaggcg
-     4201 gggcaggctg gcccgatcct agtcatgcgc taccgcaacc tgatcgaggg cgaagcatcc
-     4261 gccggttcct aatgtacgga gcagatgcta gggcaaattg ccctagcagg ggaaaaaggt
-     4321 cgaaaaggcc tctttcctgt ggatagcacg tacattggga acccaaagcc gtacattggg
-     4381 aaccggaacc cgtacattgg gaacccaaag ccgtacattg ggaaccggtc acacatgtaa
-     4441 gtgactgata taaaagagaa aaaaggcgat ttttccgcct aaaactcttt aaaacttatt
-     4501 aaaactctta aaacccgcct ggcctgtgca taactgtctg gccagcgcac agcccaagag
-     4561 ctgcaaaaag cgcctaccct tcggtcgctg cgctccctac gccccgccgc ttcgcgtcgg
-     4621 cctatcgcgg ccgctggccg ctcaaaaatg gctggcctac ggccaggcaa tctaccaggg
-     4681 cgcggacaag cctgatcctt caactcagca aaagttcgat ttattcaaca aagccacgtt
-     4741 gtgtctcaaa atctctgatg ttacattgca caagataaaa atatatcatc atgaacaata
-     4801 aaactgtctg cttacataaa cagtaataca aggggtgtta tgagccatat tcaacgggaa
-     4861 acgtcttgct ccaggccgcg attaaattcc aacatggatg ctgatttata tgggtataaa
-     4921 tgggctcgcg ataatgtcgg gcaatcaggt gcgacaatct atcgattgta tgggaagccc
-     4981 gatgcgccag agttgtttct gaaacatggc aaaggtagcg ttgccaatga tgttacagat
-     5041 gagatggtca gactaaactg gctgacggaa tttatgcctc ttccgaccat caagcatttt
-     5101 atccgtactc ctgatgatgc atggttactc accactgcga tccccgggaa aacagcattc
-     5161 caggtattag aagaatatcc tgattcaggt gaaaatattg ttgatgcgct ggcagtgttc
-     5221 ctgcgccggt tgcattcgat tcctgtttgt aattgtcctt ttaacagcga tcgcgtattt
-     5281 cgcctcgctc aggcgcaatc acgaatgaat aacggtttgg ttgatgcgag tgattttgat
-     5341 gacgagcgta atggctggcc tgttgaacaa gtctggaaag aaatgcataa gcttttgcca
-     5401 ttctcaccgg attcagtcgt cactcatggt gatttctcac ttgataacct tatttttgac
-     5461 gaggggaaat taataggttg tattgatgtt ggacgagtcg gaatcgcaga ccgataccag
-     5521 gatcttgcca tcctatggaa ctgcctcggt gagttttctc cttcattaca gaaacggctt
-     5581 tttcaaaaat atggtattga taatcctgat atgaataaat tgcagtttca tttgatgctc
-     5641 gatgagtttt tctaatcaga attggttaat tggttgtaac acaatccgaa taggttgcgg
-     5701 ctatcatcgc tcttgatcat ggcgcacctc ataagcgacc caaggcaaag cacgatgtcg
-     5761 ccttatgtgg ggtggcagga tatattgtgg tgtaaacgag ctaagtacaa gagctttgaa
-     5821 gcgatttttg agcacgtttt tgc
+        1 cgaataggtt gcggctatca tcgctcttga tcatggcgca cctcataagc gacccaaggc
+       61 aaagcacgat gtcgccttat gtggggtggc aggatatatt gtggtgtaaa cgagctaagt
+      121 acaagagctt tgaagcgatt tttgagcacg tttttgcaac atgagacgag agaaagtgaa
+      181 acgtgatttc atgcgtcatt ttgaacattt tgtaaatctt atttaataat gtgtgcggca
+      241 attcacattt aatttatgaa tgttttctta acatcgcggc aactcaagaa acggcaggtt
+      301 cggatcttag ctactagaga aagaggagaa atactagatg cgtaaaggcg aagcagtgat
+      361 caaagaattt atgcgcttca aagttcacat ggaaggttct atgaacggcc acgaatttga
+      421 aattgaaggt gaaggcgaag gtcgtccata cgaaggtact caaaccgcaa aactgaaagt
+      481 taccaaaggt ggtccactgc cattttcttg ggatattctg tctccacaat ttatgtacgg
+      541 ttctcgtgca tttatcaaac acccagcaga tattccagac tactacaaac aatcttttcc
+      601 ggaaggtttc aaatgggaac gtgttatgaa ttttgaagat ggtggtgcag ttacggttac
+      661 ccaagatacc tctctggaag atggtactct gatctacaaa gttaaactgc gtggtactaa
+      721 ctttccacca gatggtccag ttatgcagaa aaaaaccatg ggttgggaag catctaccga
+      781 acgtctgtac ccagaagatg gcgttctgaa aggtgatatc aaaatggcac tgcgtctgaa
+      841 agatggcggt cgttacctgg cagatttcaa aaccacctac aaagcgaaaa aaccagttca
+      901 aatgccaggt gcatacaacg ttgatcgtaa actggatatt accagccaca acgaagatta
+      961 caccgttgtt gaacaatacg aacgttctga aggccgtcac tctaccggtg gtatggatga
+     1021 actgtacaaa taaccaggca tcaaataaaa cgaaaggctc agtcgaaaga ctgggccttt
+     1081 cgttttatct gttgtttgtc ggtgaacgct ctctactaga gtcacactgg ctcaccttcg
+     1141 ggtgggcctt tctgcgttta tacgtctcaa gactgggtga tattattacc taacatgaga
+     1201 ttgttatttg acaggatata tccccttgtc tagttcgtca gttcgtcagt tcgtcagttc
+     1261 gtcagttcgt cagttcgtca gttcgtcagt tcgtcagttc gtcagttcgt cagttcgtca
+     1321 gttcgtcagt tcgtcagttc gtcagttcgt cagttcgtca gttcgtcagt tcattaacat
+     1381 tgctccgcgc ttgcctgatt tgagaggttg tctcatgacc aaaatccctt aacgtgagtt
+     1441 ttcgttccac tgagcgtcag accccgtaga aaagatcaaa ggatcttctt gagatccttt
+     1501 ttttctgcgc gtaatctgct gcttgcaaac aaaaaaacca ccgctaccag cggtggtttg
+     1561 tttgccggat caagagctac caactctttt tccgaaggta actggcttca gcagagcgca
+     1621 gataccaaat actgttcttc tagtgtagcc gtagttaggc caccacttca agaactctgt
+     1681 agcaccgcct acatacctcg ctctgctaat cctgttacca gtggctgctg ccagtggcga
+     1741 taagtcgtgt cttaccgggt tggactcaag acgatagtta ccggataagg cgcagcggtc
+     1801 gggctgaacg gggggttcgt gcacacagcc cagcttggag cgaacgacct acaccgaact
+     1861 gagataccta cagcgtgagc tatgagaaag cgccacgctt cccgaaggga gaaaggcgga
+     1921 caggtatccg gtaagcggca gggtcggaac aggagagcgc acgagggagc ttccaggggg
+     1981 aaacgcctgg tatctttata gtcctgtcgg gtttcgccac ctctgacttg agcgtcgatt
+     2041 tttgtgatgc tcgtcagggg ggcggagcct atggaaaaac gccagcaacg cggccttttt
+     2101 acggttcctg gccttttgct ggccttttgc tcacatgttc tttcctgcgt tatcccctga
+     2161 ttctgtggat aaccgtctga agaaaccgag cgccgccgtc taaaaaggtg atgtgtattt
+     2221 gagtaaaaca gcttgcgtca tgcggtcgct gcgtatatga tgcgatgagt aaataaacaa
+     2281 atacgcaagg ggaacgcatg aaggttatcg ctgtacttaa ccagaaaggc gggtcaggca
+     2341 agacgaccat cgcaacccat ctagcccgcg ccctgcaact cgccggggcc gatgttctgt
+     2401 tagtcgattc cgatccccag ggcagtgccc gcgattgggc ggccgtgcgg gaagatcaac
+     2461 cgctaaccgt tgtcggcatc gaccgcccga cgattgaccg cgacgtgaag gccatcggcc
+     2521 ggcgcgactt cgtagtgatc gacggagcgc cccaggcggc ggacttggct gtgtccgcga
+     2581 tcaaggcagc cgacttcgtg ctgattccgg tgcagccaag cccttacgac atatgggcca
+     2641 ccgccgacct ggtggagctg gttaagcagc gcattgaggt cacggatgga aggctacaag
+     2701 cggcctttgt cgtgtcgcgg gcgatcaaag gcacgcgcat cggcggtgag gttgccgagg
+     2761 cgctggccgg gtacgagctg cccattcttg agtcccgtat cacgcagcgc gtgagctacc
+     2821 caggcactgc cgccgccggc acaaccgttc ttgaatcaga acccgagggc gacgctgccc
+     2881 gcgaggtcca ggcgctggcc gctgaaatta aatcaaaact catttgagtt aatgaggtaa
+     2941 agagaaaatg agcaaaagca caaacacgct aagtgccggc cgtccgagcg cacgcagcag
+     3001 caaggctgca acgttggcca gcctggcaga cacgccagcc atgaagcggg tcaactttca
+     3061 gttgccggcg gaggatcaca ccaagctgaa gatgtacgcg gtacgccaag gcaagaccat
+     3121 taccgagctg ctatctgaat acatcgcgca gctaccagag taaatgagca aatgaataaa
+     3181 tgagtagatg aattttagcg gctaaaggag gcggcatgga aaatcaagaa caaccaggca
+     3241 ccgacgccgt ggaatgcccc atgtgtggag gaacgggcgg ttggccaggc gtaagcggct
+     3301 gggttgcctg ccggccctgc aatggcactg gaacccccaa gcccgaggaa tcggcgtgag
+     3361 cggtcgcaaa ccatccggcc cggtacaaat cggcgcggcg ctgggtgatg acctggtgga
+     3421 gaagttgaag gccgcgcagg ccgcccagcg gcaacgcatc gaggcagaag cacgccccgg
+     3481 tgaatcgtgg caagcggccg ctgatcgaat ccgcaaagaa tcccggcaac cgccggcagc
+     3541 cggtgcgccg tcgattagga agccgcccaa gggcgacgag caaccagatt ttttcgttcc
+     3601 gatgctctat gacgtgggca cccgcgatag tcgcagcatc atggacgtgg ccgttttccg
+     3661 tctgtcgaag cgtgaccgac gagctggcga ggtgatccgc tacgagcttc cagacgggca
+     3721 cgtagaggtt tccgcagggc cggccggcat ggccagtgtg tgggattacg acctggtact
+     3781 gatggcggtt tcccatctaa ccgaatccat gaaccgatac cgggaaggga agggagacaa
+     3841 gcccggccgc gtgttccgtc cacacgttgc ggacgtactc aagttctgcc ggcgagccga
+     3901 tggcggaaag cagaaagacg acctggtaga aacctgcatt cggttaaaca ccacgcacgt
+     3961 tgccatgcag cgtacgaaga aggccaagaa cggccgcctg gtgacggtat ccgagggtga
+     4021 agccttgatt agccgctaca agatcgtaaa gagcgaaacc gggcggccgg agtacatcga
+     4081 gatcgagcta gctgattgga tgtaccgcga gatcacagaa ggcaagaacc cggacgtgct
+     4141 gacggttcac cccgattact ttttgatcga tcccggcatc ggccgttttc tctaccgcct
+     4201 ggcacgccgc gccgcaggca aggcagaagc cagatggttg ttcaagacga tctacgaacg
+     4261 cagtggcagc gccggagagt tcaagaagtt ctgtttcacc gtgcgcaagc tgatcgggtc
+     4321 aaatgacctg ccggagtacg atttgaagga ggaggcgggg caggctggcc cgatcctagt
+     4381 catgcgctac cgcaacctga tcgagggcga agcatccgcc ggttcctaat gtacggagca
+     4441 gatgctaggg caaattgccc tagcagggga aaaaggtcga aaaggcctct ttcctgtgga
+     4501 tagcacgtac attgggaacc caaagccgta cattgggaac cggaacccgt acattgggaa
+     4561 cccaaagccg tacattggga accggtcaca catgtaagtg actgatataa aagagaaaaa
+     4621 aggcgatttt tccgcctaaa actctttaaa acttattaaa actcttaaaa cccgcctggc
+     4681 ctgtgcataa ctgtctggcc agcgcacagc ccaagagctg caaaaagcgc ctacccttcg
+     4741 gtcgctgcgc tccctacgcc ccgccgcttc gcgtcggcct atcgcggccg ctggccgctc
+     4801 aaaaatggct ggcctacggc caggcaatct accagggcgc ggacaagcct gatccttcaa
+     4861 ctcagcaaaa gttcgattta ttcaacaaag ccacgttgtg tctcaaaatc tctgatgtta
+     4921 cattgcacaa gataaaaata tatcatcatg aacaataaaa ctgtctgctt acataaacag
+     4981 taatacaagg ggtgttatga gccatattca acgggaaacg tcttgctcca ggccgcgatt
+     5041 aaattccaac atggatgctg atttatatgg gtataaatgg gctcgcgata atgtcgggca
+     5101 atcaggtgcg acaatctatc gattgtatgg gaagcccgat gcgccagagt tgtttctgaa
+     5161 acatggcaaa ggtagcgttg ccaatgatgt tacagatgag atggtcagac taaactggct
+     5221 gacggaattt atgcctcttc cgaccatcaa gcattttatc cgtactcctg atgatgcatg
+     5281 gttactcacc actgcgatcc ccgggaaaac agcattccag gtattagaag aatatcctga
+     5341 ttcaggtgaa aatattgttg atgcgctggc agtgttcctg cgccggttgc attcgattcc
+     5401 tgtttgtaat tgtcctttta acagcgatcg cgtatttcgc ctcgctcagg cgcaatcacg
+     5461 aatgaataac ggtttggttg atgcgagtga ttttgatgac gagcgtaatg gctggcctgt
+     5521 tgaacaagtc tggaaagaaa tgcataagct tttgccattc tcaccggatt cagtcgtcac
+     5581 tcatggtgat ttctcacttg ataaccttat ttttgacgag gggaaattaa taggttgtat
+     5641 tgatgttgga cgagtcggaa tcgcagaccg ataccaggat cttgccatcc tatggaactg
+     5701 cctcggtgag ttttctcctt cattacagaa acggcttttt caaaaatatg gtattgataa
+     5761 tcctgatatg aataaattgc agtttcattt gatgctcgat gagtttttct aatcagaatt
+     5821 ggttaattgg ttgtaacaca atc
 //
