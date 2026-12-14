@@ -16,41 +16,73 @@ Contains underlying data that was used to generate Figures or raw data that is t
 ### Leaf infiltration
  **Agro Strain Comparison**  
   > __Data used in Figure 2 a,b:__ *Betalain_measurements_Agro_Strain_Comparison.xlsx* <br>
-  Jupyter notebook: Agro_Strain_Comp_Betalain_calc.ipynb
+  __Jupyter notebook:__ Agro_Strain_Comp_Betalain_calc.ipynb
 
   **Endogenous Promoters TKS**  
   > __Data used in Figure 6 a,b:__ *Betalain_measurements_endogenous_promoters_tks.xlsx* <br>
-  Jupyter notebook: Endogenous_Promoters_TKS_Betalain_calc.ipynb
+  __Jupyter notebook:__ Endogenous_Promoters_TKS_Betalain_calc.ipynb
 
   **Lactuca**  
   > Data used in Figure S8: *Lactuca_measurement.xlsx* <br>
-  Jupyter notebook: Lactuca_Betalain_calc.ipynb
+  __Jupyter notebook:__ Lactuca_Betalain_calc.ipynb
 
   **Method Comparison**  
-  > Data used in Figure 2 c,d: *Method_Comparison_measurement.xlsx* <br>
-  Jupyter notebook: Method_Comparison_Betalain_calc.ipynb
+  > __Data used in Figure 2 c,d:__ *Method_Comparison_measurement.xlsx* <br>
+  __Jupyter notebook:__ Method_Comparison_Betalain_calc.ipynb
 
   **NahG-P19 Comparison**
-  > Data used in Figure 2 e,f: *NahG-P19_Comparison_measurement.xlsx* <br>
-  Jupyter notebook: NahG-P19_Comparison_Betalain_calc.ipynb
+  > __Data used in Figure 2 e,f:__ *NahG-P19_Comparison_measurement.xlsx* <br>
+  __J__upyter notebook:__ NahG-P19_Comparison_Betalain_calc.ipynb
 
   **UBQ Promoter Fluorescence**  
-  > Data used in Figure 7 c: *Fluorescence_UBQ_measurement.xlsx* <br>
-  Jupyter notebook: UBQ_Fluorescence_calc.ipynb
+  > __Data used in Figure 7 c:__ *Fluorescence_UBQ_measurement.xlsx* <br>
+  __Jupyter notebook:__ UBQ_Fluorescence_calc.ipynb
 
   **Whole Leaf Fluorescence**  
-  > Data used in Figure 2 h: *Fluorescence_measurement.xlsx* <br>
-  Jupyter notebook: Fluorescence_calc.ipynb
+  > __Data used in Figure 2 h:__ *Fluorescence_measurement.xlsx* <br>
+  __Jupyter notebook:__ Fluorescence_calc.ipynb
 
 ### Protoplast
 **FDA Stain**  
-  > Data used in Figure 3 a,b: *FDA_stain.xlsx* <br>
-  Jupyter notebook: FDA_Stain_calc.ipynb
+  > __Data used in Figure 3 a,b:__ *FDA_stain.xlsx* <br>
+  __Jupyter notebook:__ FDA_Stain_calc.ipynb
 
-**Fluorescence_calc**  
-  > Data used in Figure 3 i: *Transformation_Efficiency.xlsx* <br> 
-  > Data used in Figure S1: *Fluorescence_Protoplast.xlsx*
-  Jupyter notebook: Fluorescence_Protoplast_calc.ipynb
+**Fluorescence**  
+  > __Data used in Figure 3 i:__ *Transformation_Efficiency.xlsx* <br> 
+  > __Data used in Figure S1:__ *Fluorescence_Protoplast.xlsx* <br>
+  __Jupyter notebook:__ Fluorescence_Protoplast_calc.ipynb
+
+#### Toolbox 
+**Promoter-5'UTR**  
+  > __Data used in Figure 5 a:__ *Promoter-5'UTR_Protoplast_measurement.xlsx* <br>
+  __Jupyter notebook:__ Promoter-5'UTR_Ratio_calc.ipynb
+
+  **3'UTR**  
+  > __Data used in Figure 5 b:__ *3'UTR_Protoplast_measurement.xlsx* <br>
+  __Jupyter notebook:__ 3'UTR_Ratio_calc.ipynb
+
+
+#### Transfection Optimization 
+  **DNA Concentration**
+  > __Data used in Figure 3 c:__ ** <br>
+  __Jupyter notebook:__ .ipynb
+
+  **Incubation Time**
+  > __Data used in Figure 3 f:__ ** <br>
+
+  ** PEG Concentration**
+  > __Data used in Figure 3 e:__ ** <br>
+
+  **Protoplast Concentration**
+  > __Data used in Figure 3 d:__ ** <br>
+
+
+**UBQ Luciferase**
+  > __Data used in Figure 7 a:__ *
+
+
+
+
 
 ### Transcriptomics
 
