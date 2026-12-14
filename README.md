@@ -6,8 +6,8 @@
 
 # Overview:
 ## Constructs
-All plasmid sequences used in this study in genbank format.
-Same file that is provided in Data S1.
+All plasmid sequences used in this study in genbank format. <br>
+Note: This is the same file that is provided in Data S1.
 
 ## Data
 ### Leaf infiltration
@@ -31,7 +31,7 @@ Figures/Transcriptomics: graphs used in Figure 4; Figure S1/S2
 
 
 ## Citation
-Cite [this work](https://doi.org/10.1101/2024.05.08.593163)
+Cite [this work](http://dx.doi.org/10.1101/2024.05.08.593163)
 ```bibtex
 @article{Burgis2026,
   title     = {Building the experimental foundations for rubber dandelion as a
