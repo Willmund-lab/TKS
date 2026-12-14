@@ -55,12 +55,12 @@ Contains underlying data that was used to generate Figures or raw data that is t
 #### Toolbox 
   >
   **Promoter-5'UTR**  
-    __Data used in Figure 5 a:__ *Promoter-5'UTR_Protoplast_measurement.xlsx* <br>
-    __Jupyter notebook:__ Promoter-5'UTR_Ratio_calc.ipynb
+  __Data used in Figure 5 a:__ *Promoter-5'UTR_Protoplast_measurement.xlsx* <br>
+  __Jupyter notebook:__ Promoter-5'UTR_Ratio_calc.ipynb
 
-    **3'UTR**  
-    __Data used in Figure 5 b:__ *3'UTR_Protoplast_measurement.xlsx* <br>
-    __Jupyter notebook:__ 3'UTR_Ratio_calc.ipynb
+  **3'UTR**  
+  __Data used in Figure 5 b:__ *3'UTR_Protoplast_measurement.xlsx* <br>
+  __Jupyter notebook:__ 3'UTR_Ratio_calc.ipynb
 
 
 #### Transfection Optimization 
