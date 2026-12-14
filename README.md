@@ -1,5 +1,5 @@
+[![DOI](https://img.shields.io/badge/bioRxiv-2026-B31B1B)](https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1)
 # Building the experimental foundations for rubber dandelion as a plant model system
-Preprint: <https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1>
 
 ![Tks plant showing RUBY expression](Figures/Tks_RUBY_pot.jpg)
 
