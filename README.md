@@ -18,6 +18,22 @@ Contains underlying data that was used to generate Figures or raw data that is t
   > Data used in Figure 2 a,b *Betalain_measurements_Agro_Strain_Comparison.xlsx* <br>
   Jupyter notebook: Agro_Strain_Comp_Betalain_calc.ipynb
 
+  **Endogenous Promoters TKS**  
+  > Data used in Figure 6 a,b *Betalain_measurements_endogenous_promoters_tks.xlsx* <br>
+  Jupyter notebook: Endogenous_Promoters_TKS_Betalain_calc.ipynb
+
+  **Lactuca**  
+  > Data used in Figure S8 *Lactuca_measurement.xlsx* <br>
+  Jupyter notebook: Lactuca_Betalain_calc.ipynb
+
+  **Lactuca**  
+  > Data used in Figure S8 *Lactuca_measurement.xlsx* <br>
+  Jupyter notebook: Lactuca_Betalain_calc.ipynb
+
+  **Whole Leaf Fluorescence Promoters TKS**  
+  > Data used in Figure 6 a,b *Fluorescence_measurement.xlsx* <br>
+  Jupyter notebook: Fluorescence_calc.ipynb
+
 
 ## Figures
 ![TKS plant showing betalain accumulation](Figures/Tks_RUBY_pot.jpg)
