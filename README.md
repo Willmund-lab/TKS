@@ -86,10 +86,24 @@ Contains underlying data that was used to generate Figures or raw data that is t
   __Jupyter notebook:__ UQB_Ratio_calc.ipynb
 
 
-
-
-
 ### Transcriptomics
+>**analysis**
+> Downstream R and Python analysis of the quantifications: the DESeq2 quality-control report (DESeq2_analysis.Rmd and its rendered .html), the sample metadata (meta.csv), the transcript-to-gene table (tx2gene_geneid.txt), mapping.ipynb for looking up related protein records in the genome annotation, and plotting_figures.ipynb, which selects the stably expressed genes by mean and variance and draws the transcriptome figures.
+
+>**annotation_transfer**
+>AlphaFold 3 structure predictions for 24 proteins (five models, confidence summaries and MSAs per protein under AF3/results/, with the top model converted to PDB under AF3/pdb/), used for annotation transfer.
+
+>**DGE**
+> Differential-expression output for 12 tissue and stage groups plus pooled leaf and root groups: gene lists per group (reports/*.xlsx), interactive MD-plot reports (MA_reports/), and the annotation files they rely on (external/: genome GFF and eggNOG-mapper annotations).
+
+>**external**
+>The genome-annotation protein FASTA (GWHBCHF00000000.Protein.faa) used for ID lookups in analysis/mapping.ipynb.
+
+>**pipeline**
+>Nextflow (DSL2) workflow (main.nf, nextflow.config, multiqc_config.yaml, and modules/ for SRA download, Falco QC before and after trimming, fastp, Salmon and MultiQC) with containerised tools, plus results/ holding per-sample QC reports, trimmed-read statistics and Salmon quantifications for the 36 public RNA-seq runs (CRR258985 to CRR259020).
+
+>**processed_data**
+>Intermediate tables produced by the analysis: the gene-by-sample count matrix (counts.csv), PCA and UMAP coordinates with sample metadata, and per-gene mean and standard deviation of VST- and rlog-transformed expression.
 
 ## Figures
 ![TKS plant showing betalain accumulation](Figures/Tks_RUBY_pot.jpg)
