@@ -64,25 +64,26 @@ Contains underlying data that was used to generate Figures or raw data that is t
 
 
 #### Transfection Optimization 
-      **DNA Concentration**
-      > __Data used in Figure 3 c:__ *DNA_Concentration_measurement.xlsx* <br>
-      __Jupyter notebook:__ DNA_Concentartion_calc.ipynb
-
-      **Incubation Time**
-      > __Data used in Figure 3 f:__ *Incubation_Time_measurement.xlsx* <br>
-      __Jupyter notebook:__ Incubation_Time_calc.ipynb
-
-      **PEG Concentration**
-      > __Data used in Figure 3 e:__ *PEG_Concentration_measurement.xlsx* <br>
-      __Jupyter notebook:__ PEG_Concentration_calc.ipynb
-
-      **Protoplast Concentration**
-      > __Data used in Figure 3 d:__ *Protoplast_Concentration_measurement.xlsx* <br>
-      __Jupyter notebook:__ Protoplast_Concentration_calc.ipynb
+  >
+  >**DNA Concentration**
+  > __Data used in Figure 3 c:__ *DNA_Concentration_measurement.xlsx* <br>
+  >__Jupyter notebook:__ DNA_Concentartion_calc.ipynb
+  >
+  >**Incubation Time**
+  > __Data used in Figure 3 f:__ *Incubation_Time_measurement.xlsx* <br>
+  __Jupyter notebook:__ Incubation_Time_calc.ipynb
+  >
+  >**PEG Concentration**
+  > __Data used in Figure 3 e:__ *PEG_Concentration_measurement.xlsx* <br>
+  >__Jupyter notebook:__ PEG_Concentration_calc.ipynb
+  >
+  >**Protoplast Concentration**
+  >__Data used in Figure 3 d:__ *Protoplast_Concentration_measurement.xlsx* <br>
+  >__Jupyter notebook:__ Protoplast_Concentration_calc.ipynb
 
 **UBQ Luciferase**
-  > __Data used in Figure 7 a:__ ** <br>
-  __Jupyter notebook:__ 
+  > __Data used in Figure 7 a:__ *UBQ_Protoplast_measurement.xlsx* <br>
+  __Jupyter notebook:__ UQB_Ratio_calc.ipynb
 
 
 
