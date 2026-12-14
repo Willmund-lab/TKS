@@ -26,12 +26,20 @@ Contains underlying data that was used to generate Figures or raw data that is t
   > Data used in Figure S8 *Lactuca_measurement.xlsx* <br>
   Jupyter notebook: Lactuca_Betalain_calc.ipynb
 
-  **Lactuca**  
-  > Data used in Figure S8 *Lactuca_measurement.xlsx* <br>
-  Jupyter notebook: Lactuca_Betalain_calc.ipynb
+  **Method Comparison**  
+  > Data used in Figure 2 c,d *Method_Comparison_measurement.xlsx* <br>
+  Jupyter notebook: Method_Comparison_Betalain_calc.ipynb
 
-  **Whole Leaf Fluorescence Promoters TKS**  
-  > Data used in Figure 6 a,b *Fluorescence_measurement.xlsx* <br>
+  **NahG-P19 Comparison**
+  > Data used in Figure 2 e,f *NahG-P19_Comparison_measurement.xlsx* <br>
+  Jupyter notebook: NahG-P19_Comparison_Betalain_calc.ipynb
+
+  **UBQ Promoter Fluorescence**  
+  > Data used in Figure 7 c *Fluorescence_UBQ_measurement.xlsx* <br>
+  Jupyter notebook: UBQ_Fluorescence_calc.ipynb
+
+  **Whole Leaf Fluorescence**  
+  > Data used in Figure 2 h *Fluorescence_measurement.xlsx* <br>
   Jupyter notebook: Fluorescence_calc.ipynb
 
 
