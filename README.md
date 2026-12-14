@@ -108,18 +108,45 @@ Contains underlying data that was used to generate Figures or raw data that is t
 ## Figures
 ![TKS plant showing betalain accumulation](Figures/Tks_RUBY_pot.jpg)
 
-Figures/Leaf infiltration:
-Figures/Protoplast:
-Figures/Hairy roots:
-All images that were used for Figure generation
 
-Figures/jpg: Figures in jpg format (smaller in size; compression)
-Figures/pdf: Figures in pdf format (as used in the manuscript)
+**graphs**
+> The individual plot panels (17 PDFs: betalain and fluorescence plots, protoplast viability and transfection efficiency, and promoter-ratio plots) that were assembled into the figures. PDFs were edited using Affinity.
 
-Figures/raw: Raw images of everything
 
-Figures/Transcriptomics: graphs used in Figure 4; Figure S1/S2
+**Hairy roots**
+> Figure-ready photographs of hairy roots expressing RUBY under the endogenous (Figure 6) and UBQ (Figure 7) promoters.
 
+**jpg**
+>JPG renderings of Figure 1 to 7 and Figure S1-S9.
+
+**Leaf infiltration**
+> Figure-ready leaf photographs and fluorescence images, one subfolder per figure panel set (strain comparison, old versus new method, NahG-p19 comparison, mStayGold/mScarlet3 fluorescence, endogenous promoters, UBQ promoter fluorescence, and the Lactuca serriola leaves).
+
+**pdf**
+> The assembled main figures (Figure 1 to 7) and supplementary figures S1 to S6 as vector PDFs.
+
+**Protoplast**
+> Plots for each protoplast optimisation step (DNA amount, protoplast density, PEG concentration, incubation time), the promoter and 3'UTR part-measurement plots, FDA viability plots, single-protoplast channel images, and the raw confocal images with their ImageJ ROI sets.
+
+**raw**
+> Unprocessed leaf-infiltration photographs (JPG), zipped by experiment and day.
+
+
+**Transcriptomics**
+> The Figure 4 PDF, the quality-control plots (PCA, UMAP, hierarchical clustering) and two supplementary transcriptome figures.
+
+## Protocols
+**Method S1 Leaf Infiltration**
+> Detailed protocol of the leaf infiltration protocol adapted from [Zhang et al., 2020](https://doi.org/10.1016/j.xplc.2020.100028)
+
+**Method S2 Protoplast**
+> Detailed protocol of the protoplast preparation and transfection
+
+**Method S3 Non-sterile Hairy Roots**
+> Detailed protocol of the non-sterile hairy root protocols (CDB and eCDB) adapted from [Cao, Xie, Song, Lu, et al., 2023](https://doi.org/10.1016/j.xinn.2022.100345) and [Cao, Xie, Song, Zhao, et al., 2023](https://doi.org/10.59717/j.xinn-life.2023.100040)
+
+**Method S4**
+> Further details of the methods that were not included in Material and Methods
 
 
 
