@@ -15,33 +15,44 @@ Contains underlying data that was used to generate Figures or raw data that is t
 
 ### Leaf infiltration
  **Agro Strain Comparison**  
-  > Data used in Figure 2 a,b *Betalain_measurements_Agro_Strain_Comparison.xlsx* <br>
+  > __Data used in Figure 2 a,b:__ *Betalain_measurements_Agro_Strain_Comparison.xlsx* <br>
   Jupyter notebook: Agro_Strain_Comp_Betalain_calc.ipynb
 
   **Endogenous Promoters TKS**  
-  > Data used in Figure 6 a,b *Betalain_measurements_endogenous_promoters_tks.xlsx* <br>
+  > __Data used in Figure 6 a,b:__ *Betalain_measurements_endogenous_promoters_tks.xlsx* <br>
   Jupyter notebook: Endogenous_Promoters_TKS_Betalain_calc.ipynb
 
   **Lactuca**  
-  > Data used in Figure S8 *Lactuca_measurement.xlsx* <br>
+  > Data used in Figure S8: *Lactuca_measurement.xlsx* <br>
   Jupyter notebook: Lactuca_Betalain_calc.ipynb
 
   **Method Comparison**  
-  > Data used in Figure 2 c,d *Method_Comparison_measurement.xlsx* <br>
+  > Data used in Figure 2 c,d: *Method_Comparison_measurement.xlsx* <br>
   Jupyter notebook: Method_Comparison_Betalain_calc.ipynb
 
   **NahG-P19 Comparison**
-  > Data used in Figure 2 e,f *NahG-P19_Comparison_measurement.xlsx* <br>
+  > Data used in Figure 2 e,f: *NahG-P19_Comparison_measurement.xlsx* <br>
   Jupyter notebook: NahG-P19_Comparison_Betalain_calc.ipynb
 
   **UBQ Promoter Fluorescence**  
-  > Data used in Figure 7 c *Fluorescence_UBQ_measurement.xlsx* <br>
+  > Data used in Figure 7 c: *Fluorescence_UBQ_measurement.xlsx* <br>
   Jupyter notebook: UBQ_Fluorescence_calc.ipynb
 
   **Whole Leaf Fluorescence**  
-  > Data used in Figure 2 h *Fluorescence_measurement.xlsx* <br>
+  > Data used in Figure 2 h: *Fluorescence_measurement.xlsx* <br>
   Jupyter notebook: Fluorescence_calc.ipynb
 
+### Protoplast
+**FDA Stain**  
+  > Data used in Figure 3 a,b: *FDA_stain.xlsx* <br>
+  Jupyter notebook: FDA_Stain_calc.ipynb
+
+**Fluorescence_calc**  
+  > Data used in Figure 3 i: *Transformation_Efficiency.xlsx* <br> 
+  > Data used in Figure S1: *Fluorescence_Protoplast.xlsx*
+  Jupyter notebook: Fluorescence_Protoplast_calc.ipynb
+
+### Transcriptomics
 
 ## Figures
 ![TKS plant showing betalain accumulation](Figures/Tks_RUBY_pot.jpg)
