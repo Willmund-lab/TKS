@@ -23,7 +23,7 @@ Contains underlying data that was used to generate Figures or raw data that is t
   __Jupyter notebook:__ Endogenous_Promoters_TKS_Betalain_calc.ipynb
 
   **Lactuca**  
-  > Data used in Figure S8: *Lactuca_measurement.xlsx* <br>
+  > __Data used in Figure S8:__ *Lactuca_measurement.xlsx* <br>
   __Jupyter notebook:__ Lactuca_Betalain_calc.ipynb
 
   **Method Comparison**  
@@ -32,7 +32,7 @@ Contains underlying data that was used to generate Figures or raw data that is t
 
   **NahG-P19 Comparison**
   > __Data used in Figure 2 e,f:__ *NahG-P19_Comparison_measurement.xlsx* <br>
-  __J__upyter notebook:__ NahG-P19_Comparison_Betalain_calc.ipynb
+  __Jupyter notebook:__ NahG-P19_Comparison_Betalain_calc.ipynb
 
   **UBQ Promoter Fluorescence**  
   > __Data used in Figure 7 c:__ *Fluorescence_UBQ_measurement.xlsx* <br>
@@ -53,32 +53,35 @@ Contains underlying data that was used to generate Figures or raw data that is t
   __Jupyter notebook:__ Fluorescence_Protoplast_calc.ipynb
 
 #### Toolbox 
-**Promoter-5'UTR**  
-  > __Data used in Figure 5 a:__ *Promoter-5'UTR_Protoplast_measurement.xlsx* <br>
-  __Jupyter notebook:__ Promoter-5'UTR_Ratio_calc.ipynb
+    **Promoter-5'UTR**  
+      > __Data used in Figure 5 a:__ *Promoter-5'UTR_Protoplast_measurement.xlsx* <br>
+      __Jupyter notebook:__ Promoter-5'UTR_Ratio_calc.ipynb
 
-  **3'UTR**  
-  > __Data used in Figure 5 b:__ *3'UTR_Protoplast_measurement.xlsx* <br>
-  __Jupyter notebook:__ 3'UTR_Ratio_calc.ipynb
+      **3'UTR**  
+      > __Data used in Figure 5 b:__ *3'UTR_Protoplast_measurement.xlsx* <br>
+      __Jupyter notebook:__ 3'UTR_Ratio_calc.ipynb
 
 
 #### Transfection Optimization 
-  **DNA Concentration**
-  > __Data used in Figure 3 c:__ ** <br>
-  __Jupyter notebook:__ .ipynb
+      **DNA Concentration**
+      > __Data used in Figure 3 c:__ *DNA_Concentration_measurement.xlsx* <br>
+      __Jupyter notebook:__ DNA_Concentartion_calc.ipynb
 
-  **Incubation Time**
-  > __Data used in Figure 3 f:__ ** <br>
+      **Incubation Time**
+      > __Data used in Figure 3 f:__ *Incubation_Time_measurement.xlsx* <br>
+      __Jupyter notebook:__ Incubation_Time_calc.ipynb
 
-  ** PEG Concentration**
-  > __Data used in Figure 3 e:__ ** <br>
+      **PEG Concentration**
+      > __Data used in Figure 3 e:__ *PEG_Concentration_measurement.xlsx* <br>
+      __Jupyter notebook:__ PEG_Concentration_calc.ipynb
 
-  **Protoplast Concentration**
-  > __Data used in Figure 3 d:__ ** <br>
-
+      **Protoplast Concentration**
+      > __Data used in Figure 3 d:__ *Protoplast_Concentration_measurement.xlsx* <br>
+      __Jupyter notebook:__ Protoplast_Concentration_calc.ipynb
 
 **UBQ Luciferase**
-  > __Data used in Figure 7 a:__ *
+  > __Data used in Figure 7 a:__ ** <br>
+  __Jupyter notebook:__ 
 
 
 
