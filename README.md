@@ -31,14 +31,14 @@ Figures/Transcriptomics: graphs used in Figure 4; Figure S1/S2
 
 
 ## Citation
-Cite [this work](http://dx.doi.org/10.1101/2024.05.08.593163)
+Cite [this work](https://doi.org/10.64898/2026.12.05.771388)
 ```bibtex
 @article{Burgis2026,
   title     = {Building the experimental foundations for rubber dandelion as a
                  plant model system},
   ISSN      = {2055-0278},
-  url       = {http://dx.doi.org/10.1101/2024.05.08.593163},
-  DOI       = {10.1101/2024.05.08.593163},
+  url       = {https://doi.org/10.64898/2026.12.05.771388},
+  DOI       = {10.64898/2026.12.05.771388},
   journal   = {bioRxiv},
   institution = {biorxiv},
   author    = {Burgis, Michael and Schmitt, Anne and Wagner, Merle and
