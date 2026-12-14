@@ -1,20 +1,27 @@
 [![DOI](https://img.shields.io/badge/bioRxiv-2026-B31B1B)](https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1)
 # Building the experimental foundations for rubber dandelion as a plant model system
 
-![Tks plant showing RUBY expression](Figures/Tks_RUBY_pot.jpg)
+![Graphical Abstract](Figures/jpg/Figure_1.jpg)
 
 
 # Overview:
 ## Constructs
-All plasmid sequences used in this study in genbank format. <br>
-Note: This is the same file that is provided in Data S1.
+All plasmid sequences used in this study in genbank format. <br> <br>
+
+*Note*: This is the same file that is provided in Data S1.
 
 ## Data
-### Leaf infiltration
+Contains underlying data that was used to generate Figures or raw data that is too big to be submitted.
 
+### Leaf infiltration
+ **Agro Strain Comparison**  
+  > Data used in Figure 2 a,b *Betalain_measurements_Agro_Strain_Comparison.xlsx* <br>
+  Jupyter notebook: Agro_Strain_Comp_Betalain_calc.ipynb
 
 
 ## Figures
+![TKS plant showing betalain accumulation](Figures/Tks_RUBY_pot.jpg)
+
 Figures/Leaf infiltration:
 Figures/Protoplast:
 Figures/Hairy roots:
